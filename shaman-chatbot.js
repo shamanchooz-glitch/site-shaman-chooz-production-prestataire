@@ -145,8 +145,9 @@
     var m = mergedMemory();
     note(adminStatus, '⚙️ Moteur : ' + engineName + (engineName === 'Kotlin' ? ' ✅ (compilé par GitHub)' : ' — version JavaScript (le build Kotlin se met à jour)') +
       '\n💬 Messages possibles : ' + n(s.combinations) + ' M (emploi et recrutement) + ' + n(s.lifeCombinations) + ' M (vie courante) = ' + (n(s.combinations) + n(s.lifeCombinations)) + ' M' +
-      (s.moteurs ? '\n🧠 ' + Object.keys(s.moteurs.moteurs).length + ' moteurs thématiques (travail, perso, famille, couple, social, argent, recrutement, actualité, casting, études, numérique, démarches, business, logement, image, management) : ' + (Math.round(s.moteurs.total / 1e8) / 10) + ' milliards de messages complets possibles' : '\n🧠 8 moteurs thématiques : actifs au prochain build Kotlin') +
+      (s.moteurs ? '\n🧠 ' + Object.keys(s.moteurs.moteurs).length + ' moteurs thématiques (travail, perso, famille, couple, social, argent, recrutement, actualité, casting, études, numérique, démarches, business, logement, image, management, cours universitaires) : ' + (Math.round(s.moteurs.total / 1e8) / 10).toLocaleString('fr-FR') + ' milliards de messages complets possibles' : '\n🧠 8 moteurs thématiques : actifs au prochain build Kotlin') +
       (s.moteurs && typeof engine.journal === 'function' ? '\n🔎 Dernier routage : ' + (JSON.parse(engine.journal()).filter(function (l) { return l.indexOf('ÉTAPES 4-5') >= 0; }).slice(-1)[0] || 'aucun message pour l\'instant') + '  (journal complet : ShamanDebug() dans la console)' : '') +
+      (s.moteurs && s.moteurs.moteurs.COURS && s.moteurs.moteurs.COURS.matieres ? '\n🎓 ' + s.moteurs.moteurs.COURS.matieres + ' moteurs de matières universitaires (' + s.moteurs.moteurs.COURS.themes + ' chapitres) : ' + Math.round(s.moteurs.moteurs.COURS.combinaisons / s.moteurs.moteurs.COURS.matieres / 1e9) + ' milliards de messages possibles par matière, ' + Math.round(s.moteurs.moteurs.COURS.combinaisons / 1e9).toLocaleString('fr-FR') + ' milliards au total' : '') +
       '\n🧭 Sujets de vie courante : ' + s.lifeTopics + ' · Intentions du site : ' + s.intents +
       '\n🎓 Cours : ' + s.chapters + ' chapitres dans ' + s.subjects + ' matières' +
       '\n🌐 Fichier du site (shaman-memoire.json) : ' + fileMem.qa.length + ' question(s), ' + fileMem.courses.length + ' cours, ' + (fileMem.instructions ? fileMem.instructions.split('\n').filter(function (x) { return x.trim(); }).length : 0) + ' consigne(s)' +
@@ -305,11 +306,24 @@
     engineName = 'JavaScript'; return window.ShamanEngineJS.create(lex, cours, 0);
   }
   Promise.all([getText(BASE + 'shaman-lexicon.json'), getText(BASE + 'shaman-cours.json'), loadScript(BASE + 'shaman-engine.js'),
-    getText(BASE + 'shaman-memoire.json').catch(function () { return '{}'; }), loadScript(BASE + 'shaman-moteurs.js')])
+    getText(BASE + 'shaman-memoire.json').catch(function () { return '{}'; }), loadScript(BASE + 'shaman-moteurs.js'),
+    getText(BASE + 'shaman-matieres.json').catch(function () { return ''; })])
     .then(function (r) { return loadScript(BASE + 'shaman-engine-kotlin.js').then(function () { return r; }); })
     .then(function (r) {
       try { var fm = JSON.parse(r[3]); fileMem = { instructions: String(fm.instructions || ''), qa: fm.qa || [], courses: fm.courses || [], actualite_url: String(fm.actualite_url || '') }; } catch (e) { console.warn('[Shaman] shaman-memoire.json illisible', e); }
-      engine = makeEngine(r[0], r[1]);
+      /* Cours universitaires : les 119 moteurs de matières (shaman-matieres.json) rejoignent les moteurs thématiques du lexique. */
+      var lexique = r[0];
+      try {
+        if (r[5]) {
+          var L = JSON.parse(r[0]), MAT = JSON.parse(r[5]);
+          if (L.moteurs && MAT.domaine && MAT.matieres) {
+            L.moteurs.domaines = L.moteurs.domaines.filter(function (d) { return d.id !== 'COURS'; });
+            L.moteurs.domaines.push(MAT.domaine); L.moteurs.matieres = MAT.matieres;
+            lexique = JSON.stringify(L);
+          }
+        }
+      } catch (e) { console.warn('[Shaman] shaman-matieres.json illisible : moteurs de matières ignorés', e); lexique = r[0]; }
+      engine = makeEngine(lexique, r[1]);
       applyEngine();
       /* Actualité (sports, infos, international) : fichier shaman-actualite.json, mis à jour toutes les heures par GitHub (actualite-flux.cjs). */
       var live = String(window.SHAMAN_ACTUALITE_URL || fileMem.actualite_url || (BASE + 'shaman-actualite.json'));

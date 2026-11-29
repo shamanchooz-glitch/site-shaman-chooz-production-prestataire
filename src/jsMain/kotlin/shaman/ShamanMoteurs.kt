@@ -66,7 +66,8 @@ enum class Domaine(val libelleDe: String, val libelleCourt: String) {
     BUSINESS("du business", "business"),
     LOGEMENT("du logement", "logement"),
     IMAGE("de l'image et de la prise de parole", "image"),
-    MANAGEMENT("du management", "management")
+    MANAGEMENT("du management", "management"),
+    COURS("des cours universitaires", "cours")
 }
 
 /** Les 8 blocs qui composent une réponse. */
@@ -396,7 +397,9 @@ class DonneesMoteurs(
     /** « Ponts » : boutons qui renvoient vers les réponses de l'agence (profil, documents, contact…), par domaine. */
     val ponts: Map<String, List<String>> = emptyMap(),
     /** Boutons proposés à l'accueil et quand le sujet est à préciser. */
-    val chips: List<String> = emptyList()
+    val chips: List<String> = emptyList(),
+    /** Matières universitaires (domaine COURS) : fusionnées dans le lexique par shaman-chatbot.js depuis shaman-matieres.json. */
+    val matieres: List<DonneesMatiere> = emptyList()
 )
 
 /** Lit la clé « moteurs » du lexique (objet JSON déjà analysé). */
@@ -447,7 +450,21 @@ object ChargeurDonnees {
         val ponts = HashMap<String, List<String>>()
         if (m.ponts != undefined && m.ponts != null) for (k in cles(m.ponts)) ponts[k] = chaines(m.ponts[k])
         val chips: List<String> = if (m.chips != undefined && m.chips != null) chaines(m.chips) else emptyList()
-        return DonneesMoteurs(domaines, analyse, messages, cfg, ponts, chips)
+        val matieres = ArrayList<DonneesMatiere>()
+        if (m.matieres != undefined && m.matieres != null) {
+            val ma = m.matieres
+            for (i in 0 until (ma.length as Int)) {
+                val x = ma[i]
+                val chapitres = ArrayList<DonneesTheme>()
+                val ca = x.chapitres
+                for (j in 0 until (ca.length as Int)) {
+                    val t = ca[j]
+                    chapitres.add(DonneesTheme(t.id as String, t.libelle as String, t.mots as String, chaines(t.conseils), chaines(t.actions)))
+                }
+                matieres.add(DonneesMatiere(x.id as String, x.nom as String, texte(x.lot, ""), x.mots as String, chapitres))
+            }
+        }
+        return DonneesMoteurs(domaines, analyse, messages, cfg, ponts, chips, matieres)
     }
 }
 
@@ -704,7 +721,7 @@ open class MoteurThematique(
     }
 
     /** Calcule domaine/thème/confiance/éléments à partir des mots du message. */
-    fun evaluer(jetons: List<Jeton>, norm: String, themeVerrouille: String?): Intention {
+    open fun evaluer(jetons: List<Jeton>, norm: String, themeVerrouille: String?): Intention {
         val vus = HashSet<String>()
         val corr = ArrayList<Correspondance>()
         var meilleur: ThemeDef? = null
@@ -1547,7 +1564,15 @@ class RouteurDeMoteurs(
 
     private fun arrondi2(x: Double): Double = floor(x * 100.0 + 0.5) / 100.0
 
+    /** Sur un cours, seul le moteur « vie perso » peut intervenir en secondaire (stress d'examen) : pas de « Côté argent » sur la comptabilité. */
     fun router(an: AnalyseMessage, etat: EtatConversation, message: String): Decision {
+        val dec = routerBrut(an, etat, message)
+        val sec = dec.secondaire
+        if (dec.principal == Domaine.COURS && sec != null && sec != Domaine.PERSONNEL) dec.secondaire = null
+        return dec
+    }
+
+    private fun routerBrut(an: AnalyseMessage, etat: EtatConversation, message: String): Decision {
         val scores = HashMap<Domaine, Double>()
         for (x in an.candidats) scores[x.domaine] = arrondi2(x.confiance)
         val dec = Decision(scores = scores)
@@ -1771,6 +1796,7 @@ class AssistantSmsOrchestrateur(
                 Domaine.LOGEMENT -> LogementMoteur(d, hasard)
                 Domaine.IMAGE -> ImageMoteur(d, hasard)
                 Domaine.MANAGEMENT -> ManagementMoteur(d, hasard)
+                Domaine.COURS -> CoursMoteur(d, hasard, donnees.matieres)
             }
         }
         moteurs = m
@@ -1816,7 +1842,7 @@ class AssistantSmsOrchestrateur(
             total += c
             if (!premier) sb.append(",")
             premier = false
-            sb.append(jsonChaine(d.name)).append(":{\"themes\":").append(m.themes.size).append(",\"combinaisons\":").append(c.toLong()).append("}")
+            sb.append(jsonChaine(d.name)).append(":{\"themes\":").append(m.themes.size).append(",\"combinaisons\":").append(c.toLong()).append(if (m is CoursMoteur) ",\"matieres\":" + m.nombreMatieres() + "}" else "}")
         }
         sb.append("},\"total\":").append(total.toLong()).append("}")
         return sb.toString()

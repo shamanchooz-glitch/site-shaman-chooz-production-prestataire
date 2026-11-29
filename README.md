@@ -158,3 +158,17 @@ d'information récente ; il n'invente jamais.
 
 **Journal de debug** : `ShamanDebug()` dans la console du navigateur (pourquoi tel moteur, score, sujet verrouillé, contrôle qualité) ;
 le dernier routage s'affiche aussi dans l'onglet d'administration.
+
+## Moteurs de matières universitaires (119 matières)
+
+- **119 moteurs, un par matière** (liste = les matières de `shaman-cours.json`), regroupés derrière un 17e domaine, `COURS`.
+- Chaque moteur de matière a ses chapitres (les 357 cours existants + un thème « général ») et ses **8 blocs de 25 variantes** :
+  25⁸ = **152 587 890 625 réponses complètes possibles par matière** (≈ 18 158 milliards pour les 119).
+- Données : `shaman-matieres.json` (`domaine` = blocs et mots de cours, `matieres` = matières et chapitres). Le fichier est fusionné
+  dans le lexique par `shaman-chatbot.js` ; s'il manque, le chatbot fonctionne comme avant.
+- Code : `src/jsMain/kotlin/shaman/ShamanMatieres.kt` (`MatiereMoteur`, `CoursMoteur`) et son port JavaScript (`MoteurCours` dans `shaman-moteurs.js`).
+- Une matière est retenue si le message la nomme, si la conversation est déjà dans cette matière, ou si un mot de cours accompagne un chapitre reconnu ;
+  sinon le moteur reste muet (aucune phrase de la vie courante ne part dans un cours). Sur un cours, seul le moteur « vie perso » peut intervenir en secondaire.
+- Les cours structurés (`shaman-cours.json`, séances guidées avec quiz) gardent la priorité ; les moteurs de matières prennent le relais pour la conversation libre.
+- Tests : `node test-matieres.cjs shaman-moteurs.js [messages_par_matiere]` (structure, capacité, détection des 119 matières et 357 chapitres, faux positifs, simulation de masse : 119 000 messages sans erreur ni hors-sujet).
+- Ajouter ou enrichir un chapitre : modifier `shaman-matieres.json` (champs `conseils` et `actions` du chapitre ; `mots` = mots-clés), sans toucher au code.

@@ -357,6 +357,62 @@
   };
 
   /* ---------- Orchestrateur ---------- */
+  /* ---------- Cours universitaires : un moteur par matière (119), choisi d'après le message ---------- */
+  function MoteurCours(d, matieres, rng) {
+    var themes = []; (matieres || []).forEach(function (m) { themes = themes.concat(m.chapitres); });
+    Moteur.call(this, { id: d.id, de: d.de, court: d.court, mots: d.mots, themes: themes, blocs: d.blocs }, rng);
+    this.cue = csv(d.mots);
+    var self = this; this.parId = {};
+    this.matieres = (matieres || []).map(function (m) {
+      var mm = new Moteur({ id: d.id, de: d.de, court: d.court, mots: m.mots + ', ' + d.mots, themes: m.chapitres, blocs: d.blocs }, rng);
+      mm.idMat = m.id; mm.nomMat = m.nom; mm.motsMat = csv(m.mots); mm.motsNom = csv(m.nom); mm.nomMulti = String(m.nom).indexOf(' ') >= 0; mm.general = m.id + '|general';
+      self.parId[m.id] = mm; return mm;
+    });
+  }
+  MoteurCours.prototype = Object.create(Moteur.prototype);
+  MoteurCours.prototype.constructor = MoteurCours;
+  MoteurCours.prototype.nombreMatieres = function () { return this.matieres.length; };
+  MoteurCours.prototype.nombreCombinaisons = function () { var t = 0; this.matieres.forEach(function (m) { t += m.nombreCombinaisons(); }); return t; };
+  MoteurCours.prototype.matiereDe = function (themeId) {
+    if (!themeId) return null; var i = themeId.indexOf('|'); return i > 0 ? (this.parId[themeId.slice(0, i)] || null) : null;
+  };
+  /* Une matière est retenue si le message la nomme (mot-clé de matière), si la conversation est déjà dans cette matière,
+     ou si un mot de cours (« cours », « chapitre », « explique »…) accompagne un chapitre reconnu. Sinon : confiance 0. */
+  MoteurCours.prototype.evaluer = function (toks, texte, themeVerrouille) {
+    var self = this, verrou = this.matiereDe(themeVerrouille), cueVu = chercher(this.cue, toks, texte).length > 0, best = null, bestMat = null, bestScore = 0;
+    for (var i = 0; i < this.matieres.length; i++) {
+      var m = this.matieres[i], estVerrou = m === verrou;
+      var nomVu = cueVu && chercher(m.motsNom, toks, texte).length > 0;   // son nom seul suffit, avec un mot de cours
+      var matVu = chercher(m.motsMat, toks, texte).length > 0 || nomVu;
+      if (!matVu && !estVerrou && !cueVu) continue;
+      var it = Moteur.prototype.evaluer.call(m, toks, texte, estVerrou ? themeVerrouille : null);
+      if (!matVu && !estVerrou && !it.theme) continue;
+      var bonus = (matVu || (estVerrou && it.confiance > 0)) ? 1 : 0;   // matière nommée, ou chapitre reconnu dans la matière en cours : +1 point
+      if (bonus) it.confiance = 1 - Math.pow(0.5, (it.confiance >= 1 ? 30 : -Math.log(1 - it.confiance) / Math.LN2) + 1);
+      var score = it.confiance + bonus + (nomVu ? (m.nomMulti ? 2 : 1) : 0);   // une matière nommée l'emporte sur un chapitre reconnu grâce à un simple mot de cours
+      if (!best || score > bestScore + 1e-9 || (estVerrou && score >= bestScore - 1e-9)) { best = it; bestMat = m; bestScore = score; }
+    }
+    if (!best) return { domaine: this.id, theme: null, confiance: 0, elements: [] };
+    if (!best.theme) best.theme = bestMat.general;
+    best.domaine = this.id;
+    best.elements = (best.elements || []).filter(function (e) { return chercher(self.cue, tokens(e), norm(e)).length === 0; });
+    return best;
+  };
+  /* Libellé court du chapitre (« dérivation », « analyse mathématique »…), tiré du gabarit « <ton|votre> chapitre de … ». */
+  MoteurCours.prototype.etiquette = function (themeId) {
+    var t = this.themeDe(themeId), r = t ? /^<ton\|votre> (?:chapitre|cours) d(?:e |')(.+)$/.exec(t.libelle) : null;
+    return r ? r[1] : '';
+  };
+  MoteurCours.prototype.repondre = function (msg, ctx) {
+    var it = this.evaluer(tokens(msg), norm(msg), ctx.theme), m = this.matiereDe(it.theme);
+    if (!m) return Moteur.prototype.repondre.call(this, msg, ctx);
+    var c = {}; for (var k in ctx) c[k] = ctx[k]; c.theme = it.theme;
+    var els = (ctx.elements && ctx.elements.length) ? ctx.elements : it.elements;
+    if (!els.length && this.etiquette(it.theme)) els = [this.etiquette(it.theme)];
+    c.elements = els;
+    return m.repondre(msg, c);
+  };
+
   function liste(a, b) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' ou ' + a[a.length - 1]; }
   function Orchestrateur(lm, opts) {
     opts = opts || {};
@@ -366,7 +422,7 @@
     var self = this;
     var fetchFn = opts.fetch || (typeof fetch === 'function' ? function (u) { return fetch(u); } : null);
     lm.domaines.forEach(function (d) {
-      var m = d.id === 'ACTUALITE' ? new MoteurActualite(d, self.rng, lm.actualite, { now: self.now, fetch: fetchFn }) : new Moteur(d, self.rng);
+      var m = d.id === 'ACTUALITE' ? new MoteurActualite(d, self.rng, lm.actualite, { now: self.now, fetch: fetchFn }) : d.id === 'COURS' ? new MoteurCours(d, lm.matieres || [], self.rng) : new Moteur(d, self.rng);
       self.moteurs[d.id] = m; self.ordre.push(d.id);
     });
     var A = lm.analyse; this.lex = {};
@@ -483,6 +539,13 @@
   };
 
   /* ÉTAPE 7 : contrôle qualité avant envoi. */
+  /* Sur un cours, seul le moteur « vie perso » peut intervenir en secondaire (stress d'examen) : pas de « Côté argent » sur la comptabilité. */
+  Orchestrateur.prototype.routerBrut = Orchestrateur.prototype.router;
+  Orchestrateur.prototype.router = function (an, etat, message) {
+    var dec = this.routerBrut(an, etat, message);
+    if (dec.principal === 'COURS' && dec.secondaire && dec.secondaire !== 'PERSONNEL') dec.secondaire = null;
+    return dec;
+  };
   var DIAG = ['vous avez une depression', 'tu as une depression', 'vous souffrez de', 'tu souffres de', 'c est une maladie', 'vous etes malade', 'tu es malade',
     'vous allez gagner votre proces', 'tu vas gagner ton proces', 'c est illegal', 'vous devez porter plainte', 'tu dois porter plainte', 'vous etes coupable', 'tu es coupable'];
   Orchestrateur.prototype.controle = function (rep, an, dec, conv, etat) {
@@ -667,7 +730,7 @@
   };
   Orchestrateur.prototype.stats = function () {
     var out = { moteurs: {}, total: 0 }, self = this;
-    this.ordre.forEach(function (id) { var m = self.moteurs[id]; out.moteurs[id] = { themes: m.themes.length, combinaisons: m.nombreCombinaisons() }; out.total += m.nombreCombinaisons(); });
+    this.ordre.forEach(function (id) { var m = self.moteurs[id]; out.moteurs[id] = { themes: m.themes.length, combinaisons: m.nombreCombinaisons() }; if (m.nombreMatieres) out.moteurs[id].matieres = m.nombreMatieres(); out.total += m.nombreCombinaisons(); });
     return out;
   };
 

@@ -1,10 +1,25 @@
 {
- "updated": "2026-11-29T13:15:11.572Z",
+ "updated": "2026-11-29T21:41:59.898Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-11-29T13:15:11.572Z",
+   "updated": "2026-11-29T21:41:59.898Z",
    "items": [
+    {
+     "title": "Football: Arsenal et Manchester City se quittent dos à dos",
+     "date": "Sun, 29 Nov 2026 20:54:18 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue 1: l'attaquant sénégalais Abdallah Sima s'offre un quintuplé et donne la victoire à Lens",
+     "date": "Sun, 29 Nov 2026 19:56:31 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Rugby: la France gagne son combat face à l’Afrique du Sud et remporte le premier Championnat des nations",
+     "date": "Sun, 29 Nov 2026 18:50:44 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Voile : retour sur la Route du Rhum 2026 !",
      "date": "Sun, 29 Nov 2026 09:00:46 GMT",
@@ -29,28 +44,33 @@
      "title": "Ligue 1 : Haise, première victime de la sempiternelle crise rennaise",
      "date": "Fri, 27 Nov 2026 20:07:38 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Le Café des Sports : Marseille-Levski Sofia, de violents affrontements entre supporters au Vélodrome",
-     "date": "Fri, 27 Nov 2026 18:04:39 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ligue des Champions : Lille renverse le Bayern, la Roma freine Paris !",
-     "date": "Thu, 26 Nov 2026 17:49:32 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "En France, le sport amateur pèse près de 1,9 milliard d’euros par an",
-     "date": "Thu, 26 Nov 2026 15:27:33 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-11-29T13:15:11.572Z",
+   "updated": "2026-11-29T21:41:59.898Z",
    "items": [
+    {
+     "title": "Rugby: la France gagne son combat face à l’Afrique du Sud et remporte le premier Championnat des nations",
+     "date": "Sun, 29 Nov 2026 18:50:44 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Le Niger sanctionne trois sociétés pétrolières chinoises",
+     "date": "Sun, 29 Nov 2026 18:49:15 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La Guinée se dote pour la première fois de son histoire de conseillers régionaux",
+     "date": "Sun, 29 Nov 2026 18:32:00 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: l'épidémie d'Ebola franchit le seuil des 6000 morts",
+     "date": "Sun, 29 Nov 2026 18:20:57 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Guinée-Bissau: la Cédéao exprime sa «profonde préoccupation» après le report des élections de deux ans",
      "date": "Sun, 29 Nov 2026 03:10:46 GMT",
@@ -62,41 +82,26 @@
      "source": "RFI"
     },
     {
+     "title": "Menakao, une pépite de cacao fin malgache",
+     "date": "Sun, 29 Nov 2026 14:25:38 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Côte d'Ivoire: Charles Blé Goudé célèbre les quatre ans de son retour au pays lors d'un meeting à Yopougon",
      "date": "Sun, 29 Nov 2026 05:26:36 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: l'Assemblée nationale veut enquêter sur 22 ans de gestion de plusieurs institutions",
-     "date": "Sun, 29 Nov 2026 04:01:39 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: l'Assemblée nationale reporte l'examen des réformes envisagées du processus électoral",
-     "date": "Sun, 29 Nov 2026 05:45:29 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "La CEEAC confirme le départ du Rwanda de l’organisation régionale",
-     "date": "Sun, 29 Nov 2026 04:01:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Guinée: le FMI veut rassurer sur une éventuelle réduction des subventions aux carburants",
-     "date": "Sun, 29 Nov 2026 03:45:17 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Madagascar: les paysans de Laniera poursuivent leur combat contre la spoliation de leurs terres",
-     "date": "Sun, 29 Nov 2026 10:03:14 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-11-29T13:15:11.572Z",
+   "updated": "2026-11-29T21:41:59.898Z",
    "items": [
+    {
+     "title": "Ukraine/Russie: des eaux libyennes à la mer Baltique, la guerre au-delà des frontières",
+     "date": "Sun, 29 Nov 2026 19:00:05 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Comment se manifeste le soutien à la cause palestinienne en Afrique du Sud, en Irlande, en Malaisie et au Sénégal",
      "date": "Sun, 29 Nov 2026 08:06:50 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "À la Une: veille d'élections législatives en Espagne",
      "date": "Sat, 28 Nov 2026 09:52:48 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Évian Summit: «On va avoir de moins en moins d'eau qui vient des glaciers», alerte Heidi Sevestre",
-     "date": "Sat, 28 Nov 2026 09:07:02 GMT",
      "source": "RFI"
     }
    ]

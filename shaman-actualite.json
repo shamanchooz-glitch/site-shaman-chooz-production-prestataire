@@ -1,10 +1,15 @@
 {
- "updated": "2026-11-29T03:41:27.731Z",
+ "updated": "2026-11-29T13:15:11.572Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-11-29T03:41:27.731Z",
+   "updated": "2026-11-29T13:15:11.572Z",
    "items": [
+    {
+     "title": "Voile : retour sur la Route du Rhum 2026 !",
+     "date": "Sun, 29 Nov 2026 09:00:46 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Angleterre: Manchester United prend l’eau à domicile contre Brentford",
      "date": "Sat, 28 Nov 2026 17:24:19 GMT",
@@ -39,64 +44,79 @@
      "title": "En France, le sport amateur pèse près de 1,9 milliard d’euros par an",
      "date": "Thu, 26 Nov 2026 15:27:33 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Ligue des champions: le PSG accroché par la Roma, Lille s’offre le Bayern",
-     "date": "Wed, 25 Nov 2026 22:00:10 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-11-29T03:41:27.731Z",
+   "updated": "2026-11-29T13:15:11.572Z",
    "items": [
     {
-     "title": "Le football ivoirien en deuil après la mort de deux joueurs de l'Atlantis FC de Dimbokro dans un accident",
-     "date": "Sat, 28 Nov 2026 20:18:58 GMT",
+     "title": "Guinée-Bissau: la Cédéao exprime sa «profonde préoccupation» après le report des élections de deux ans",
+     "date": "Sun, 29 Nov 2026 03:10:46 GMT",
      "source": "RFI"
     },
     {
-     "title": "Congo-Brazzaville: le président Sassou-Nguesso explique les raisons de la pénurie de carburant",
-     "date": "Sat, 28 Nov 2026 18:45:35 GMT",
+     "title": "Burkina Faso: plusieurs positions de l’armée et des VDP attaquées en une semaine",
+     "date": "Sun, 29 Nov 2026 04:01:33 GMT",
      "source": "RFI"
     },
     {
-     "title": "Coupe de la Confédération: l’AS FAR Rabat dispose de Durban City, le Raja Club Athletic et Asko Kara se quittent sur un match nul",
-     "date": "Sat, 28 Nov 2026 21:57:18 GMT",
+     "title": "Côte d'Ivoire: Charles Blé Goudé célèbre les quatre ans de son retour au pays lors d'un meeting à Yopougon",
+     "date": "Sun, 29 Nov 2026 05:26:36 GMT",
      "source": "RFI"
     },
     {
-     "title": "«On existe et on résiste»: en Angola, une marche des LGBT pour appeler à la fin des discriminations",
-     "date": "Sat, 28 Nov 2026 18:28:36 GMT",
+     "title": "Sénégal: l'Assemblée nationale veut enquêter sur 22 ans de gestion de plusieurs institutions",
+     "date": "Sun, 29 Nov 2026 04:01:39 GMT",
      "source": "RFI"
     },
     {
-     "title": "Ligue des champions CAF: l’Espérance de Tunis en patron, le Pyramids FC et Zamalek assurent",
-     "date": "Sat, 28 Nov 2026 21:14:04 GMT",
+     "title": "RDC: l'Assemblée nationale reporte l'examen des réformes envisagées du processus électoral",
+     "date": "Sun, 29 Nov 2026 05:45:29 GMT",
      "source": "RFI"
     },
     {
-     "title": "Au Off de la Biennale de Dakar, le monde de la pêche photographié",
-     "date": "Sat, 28 Nov 2026 23:05:46 GMT",
+     "title": "La CEEAC confirme le départ du Rwanda de l’organisation régionale",
+     "date": "Sun, 29 Nov 2026 04:01:46 GMT",
      "source": "RFI"
     },
     {
-     "title": "Rugby: la France retrouve l’Afrique du Sud en finale du premier Championnat des nations",
-     "date": "Sat, 28 Nov 2026 15:47:42 GMT",
+     "title": "Guinée: le FMI veut rassurer sur une éventuelle réduction des subventions aux carburants",
+     "date": "Sun, 29 Nov 2026 03:45:17 GMT",
      "source": "RFI"
     },
     {
-     "title": "Soudan du Sud: le recensement électoral pour les premières élections depuis l'indépendance prolongé",
-     "date": "Sat, 28 Nov 2026 15:24:34 GMT",
+     "title": "Madagascar: les paysans de Laniera poursuivent leur combat contre la spoliation de leurs terres",
+     "date": "Sun, 29 Nov 2026 10:03:14 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-11-29T03:41:27.731Z",
+   "updated": "2026-11-29T13:15:11.572Z",
    "items": [
+    {
+     "title": "Comment se manifeste le soutien à la cause palestinienne en Afrique du Sud, en Irlande, en Malaisie et au Sénégal",
+     "date": "Sun, 29 Nov 2026 08:06:50 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Le Club RFI Gonaïves (Haïti) mise sur la formation des jeunes",
+     "date": "Sun, 29 Nov 2026 06:00:49 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Nous les minuscules» d’Ahmed Madani, quand la relève se lève",
+     "date": "Sun, 29 Nov 2026 06:00:47 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Le supplément du dimanche» du 29 novembre 2026",
+     "date": "Sun, 29 Nov 2026 06:00:46 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Canada: hausse record des taxes résidentielles",
      "date": "Sat, 28 Nov 2026 12:08:31 GMT",
@@ -115,26 +135,6 @@
     {
      "title": "Évian Summit: «On va avoir de moins en moins d'eau qui vient des glaciers», alerte Heidi Sevestre",
      "date": "Sat, 28 Nov 2026 09:07:02 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Meilleur pâtissier : Benoît Castel a fait des gâteaux et de la gourmandise son métier",
-     "date": "Sat, 28 Nov 2026 06:00:53 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Au bord du monde» de Bernard Werber, et si la vérité ne tournait plus rond?",
-     "date": "Sat, 28 Nov 2026 06:00:50 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Le supplément du samedi» du 28 novembre 2026",
-     "date": "Sat, 28 Nov 2026 06:00:48 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Les devenirs en jeu des juifs maghrébins - destins entrelacés (1/2)",
-     "date": "Sat, 28 Nov 2026 06:00:46 GMT",
      "source": "RFI"
     }
    ]

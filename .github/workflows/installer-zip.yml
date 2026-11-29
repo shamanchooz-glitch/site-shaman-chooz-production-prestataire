@@ -1,0 +1,49 @@
+name: Installer la mise à jour (zip)
+
+# Mode d'emploi : déposez le fichier « mise-a-jour.zip » à la racine du dépôt (Add file > Upload files).
+# Ce workflow le décompresse sur le dépôt (les fichiers du même nom sont remplacés), vérifie les tests,
+# enregistre le résultat, supprime le zip, puis lance le build du moteur Kotlin.
+
+on:
+  push:
+    paths:
+      - 'mise-a-jour.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  installer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Décompresser mise-a-jour.zip sur le dépôt
+        run: |
+          if [ ! -f mise-a-jour.zip ]; then echo "mise-a-jour.zip introuvable à la racine du dépôt"; exit 1; fi
+          unzip -o mise-a-jour.zip -d . -x '.github/*' '__MACOSX/*'
+          rm -f mise-a-jour.zip
+
+      - name: Vérifier avant d'enregistrer (tests JavaScript)
+        run: |
+          node test-moteurs.cjs
+          if [ -f test-matieres.cjs ]; then node test-matieres.cjs shaman-moteurs.js 50; fi
+
+      - name: Enregistrer la mise à jour
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Mise à jour installée depuis mise-a-jour.zip" || echo "Rien à enregistrer"
+          git push
+
+      - name: Lancer le build du moteur Kotlin
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-kotlin-engine.yml

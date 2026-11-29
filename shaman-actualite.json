@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T22:44:37.620Z",
+ "updated": "2026-11-29T03:41:27.731Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-11-28T22:44:37.620Z",
+   "updated": "2026-11-29T03:41:27.731Z",
    "items": [
     {
      "title": "Angleterre: Manchester United prend l’eau à domicile contre Brentford",
@@ -49,7 +49,7 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-11-28T22:44:37.620Z",
+   "updated": "2026-11-29T03:41:27.731Z",
    "items": [
     {
      "title": "Le football ivoirien en deuil après la mort de deux joueurs de l'Atlantis FC de Dimbokro dans un accident",
@@ -77,6 +77,11 @@
      "source": "RFI"
     },
     {
+     "title": "Au Off de la Biennale de Dakar, le monde de la pêche photographié",
+     "date": "Sat, 28 Nov 2026 23:05:46 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Rugby: la France retrouve l’Afrique du Sud en finale du premier Championnat des nations",
      "date": "Sat, 28 Nov 2026 15:47:42 GMT",
      "source": "RFI"
@@ -85,17 +90,12 @@
      "title": "Soudan du Sud: le recensement électoral pour les premières élections depuis l'indépendance prolongé",
      "date": "Sat, 28 Nov 2026 15:24:34 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Un imposant trafic de baobabs d'Afrique du Sud vers l'Europe de l'Est saisi par la police",
-     "date": "Sat, 28 Nov 2026 16:50:43 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-11-28T22:44:37.620Z",
+   "updated": "2026-11-29T03:41:27.731Z",
    "items": [
     {
      "title": "Canada: hausse record des taxes résidentielles",

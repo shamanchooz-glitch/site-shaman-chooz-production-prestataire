@@ -1,18 +1,28 @@
 {
- "updated": "2026-11-30T03:22:10.895Z",
+ "updated": "2026-11-30T15:16:07.377Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-11-30T03:22:10.895Z",
+   "updated": "2026-11-30T15:16:07.377Z",
    "items": [
     {
-     "title": "Football: Arsenal et Manchester City se quittent dos à dos",
-     "date": "Sun, 29 Nov 2026 20:54:18 GMT",
+     "title": "Natation: aux Mondiaux en petit bassin, Léon Marchand plonge dans un nouveau défi à Pékin",
+     "date": "Mon, 30 Nov 2026 15:00:20 GMT",
      "source": "RFI"
     },
     {
-     "title": "Ligue 1: l'attaquant sénégalais Abdallah Sima s'offre un quintuplé et donne la victoire à Lens",
-     "date": "Sun, 29 Nov 2026 19:56:31 GMT",
+     "title": "Boxe: décès à 77 ans de l'ancien champion du monde vénézuélien Betulio Gonzalez",
+     "date": "Mon, 30 Nov 2026 09:11:10 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "NBA: grâce à Wembanyama, San Antonio étouffe Boston",
+     "date": "Mon, 30 Nov 2026 00:41:37 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Football: Arsenal et Manchester City se quittent dos à dos",
+     "date": "Sun, 29 Nov 2026 20:54:18 GMT",
      "source": "RFI"
     },
     {
@@ -34,26 +44,41 @@
      "title": "Rugby: la France retrouve l’Afrique du Sud en finale du premier Championnat des nations",
      "date": "Sat, 28 Nov 2026 15:47:42 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Rugby : nouveau trophée pour l'Afrique du Sud?",
-     "date": "Sat, 28 Nov 2026 09:00:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ligue 1 : Haise, première victime de la sempiternelle crise rennaise",
-     "date": "Fri, 27 Nov 2026 20:07:38 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-11-30T03:22:10.895Z",
+   "updated": "2026-11-30T15:16:07.377Z",
    "items": [
     {
      "title": "Niger: trois mois après sa disparition, Moussa Kaka toujours détenu au secret",
      "date": "Mon, 30 Nov 2026 03:17:30 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Mali: les jihadistes du Jnim amorcent le blocus de Tonka, près de Tombouctou",
+     "date": "Mon, 30 Nov 2026 11:47:23 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Éthiopie: l'armée fédérale se rapproche toujours plus de la frontière avec l'Érythrée",
+     "date": "Mon, 30 Nov 2026 04:13:37 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ebola: les certitudes des scientifiques sur une maladie qui n'a pas révélé tous ses secrets",
+     "date": "Mon, 30 Nov 2026 08:29:28 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Le Niger ne nous laissera pas revenir»: dans l'ouest du Tchad, le fatalisme de communautés arabes poussées à l'exode",
+     "date": "Mon, 30 Nov 2026 10:39:02 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: le bras de fer entre la Cédéao et la Guinée-Bissau",
+     "date": "Mon, 30 Nov 2026 08:07:12 GMT",
      "source": "RFI"
     },
     {
@@ -62,41 +87,26 @@
      "source": "RFI"
     },
     {
-     "title": "La Guinée se dote pour la première fois de son histoire de conseillers régionaux",
-     "date": "Sun, 29 Nov 2026 18:32:00 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: l'épidémie d'Ebola franchit le seuil des 6000 morts",
-     "date": "Sun, 29 Nov 2026 18:20:57 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Rugby: la France gagne son combat face à l’Afrique du Sud et remporte le premier Championnat des nations",
-     "date": "Sun, 29 Nov 2026 18:50:44 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "La Chine va-t-elle consommer davantage d'arachides d'Afrique cette année?",
-     "date": "Sun, 29 Nov 2026 23:03:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Kenya: à Moyale, des conditions difficiles pour les dizaines de milliers de réfugiés éthiopiens",
-     "date": "Sun, 29 Nov 2026 23:05:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Nécessaires à l’économie mauricienne, les travailleurs étrangers sont encore très vulnérables",
-     "date": "Sun, 29 Nov 2026 23:01:46 GMT",
+     "title": "Algérie: la justice requiert deux ans de prison ferme à l'encontre de la journaliste Hadda Hazem",
+     "date": "Mon, 30 Nov 2026 04:57:59 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-11-30T03:22:10.895Z",
+   "updated": "2026-11-30T15:16:07.377Z",
    "items": [
+    {
+     "title": "À la Une: la droite et l’extrême-droite au pouvoir en Espagne",
+     "date": "Mon, 30 Nov 2026 08:17:02 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Reportage à Antananarivo : comment penser la ville avec ses habitants",
+     "date": "Mon, 30 Nov 2026 06:00:46 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ukraine/Russie: des eaux libyennes à la mer Baltique, la guerre au-delà des frontières",
      "date": "Sun, 29 Nov 2026 19:00:05 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Canada: hausse record des taxes résidentielles",
      "date": "Sat, 28 Nov 2026 12:08:31 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "L'ONU alerte sur une aggravation de la faim dans le monde en raison des conflit et d'El Niño",
-     "date": "Sat, 28 Nov 2026 10:25:58 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: veille d'élections législatives en Espagne",
-     "date": "Sat, 28 Nov 2026 09:52:48 GMT",
      "source": "RFI"
     }
    ]

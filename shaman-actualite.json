@@ -1,10 +1,20 @@
 {
- "updated": "2026-11-30T15:16:07.377Z",
+ "updated": "2026-12-01T06:45:59.413Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-11-30T15:16:07.377Z",
+   "updated": "2026-12-01T06:45:59.413Z",
    "items": [
+    {
+     "title": "Bundesliga, Dortmund rate une occasion de distancer le Bayern Munich",
+     "date": "Mon, 30 Nov 2026 16:48:45 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Rugby: faut-il s’inquiéter pour les Springboks à un an de la Coupe du monde ?",
+     "date": "Mon, 30 Nov 2026 16:10:28 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Natation: aux Mondiaux en petit bassin, Léon Marchand plonge dans un nouveau défi à Pékin",
      "date": "Mon, 30 Nov 2026 15:00:20 GMT",
@@ -34,69 +44,64 @@
      "title": "Voile : retour sur la Route du Rhum 2026 !",
      "date": "Sun, 29 Nov 2026 09:00:46 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Angleterre: Manchester United prend l’eau à domicile contre Brentford",
-     "date": "Sat, 28 Nov 2026 17:24:19 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Rugby: la France retrouve l’Afrique du Sud en finale du premier Championnat des nations",
-     "date": "Sat, 28 Nov 2026 15:47:42 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-11-30T15:16:07.377Z",
+   "updated": "2026-12-01T06:45:59.413Z",
    "items": [
     {
-     "title": "Niger: trois mois après sa disparition, Moussa Kaka toujours détenu au secret",
-     "date": "Mon, 30 Nov 2026 03:17:30 GMT",
+     "title": "Financement libyen: ce qu'il faut retenir de la condamnation de Nicolas Sarkozy par la cour d'appel",
+     "date": "Mon, 30 Nov 2026 19:25:28 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mali: les jihadistes du Jnim amorcent le blocus de Tonka, près de Tombouctou",
-     "date": "Mon, 30 Nov 2026 11:47:23 GMT",
+     "title": "Est de la RDC: situation tendue à Uvira après une avancée du FRN",
+     "date": "Mon, 30 Nov 2026 20:35:19 GMT",
      "source": "RFI"
     },
     {
-     "title": "Éthiopie: l'armée fédérale se rapproche toujours plus de la frontière avec l'Érythrée",
-     "date": "Mon, 30 Nov 2026 04:13:37 GMT",
+     "title": "Le Rwanda déploie le lénacapavir dans sa lutte contre le VIH",
+     "date": "Tue, 01 Dec 2026 03:14:29 GMT",
      "source": "RFI"
     },
     {
-     "title": "Ebola: les certitudes des scientifiques sur une maladie qui n'a pas révélé tous ses secrets",
-     "date": "Mon, 30 Nov 2026 08:29:28 GMT",
+     "title": "Journée mondiale de lutte contre le VIH: «Nous travaillons beaucoup avec les association de défense des droits des femmes»",
+     "date": "Tue, 01 Dec 2026 06:32:49 GMT",
      "source": "RFI"
     },
     {
-     "title": "«Le Niger ne nous laissera pas revenir»: dans l'ouest du Tchad, le fatalisme de communautés arabes poussées à l'exode",
-     "date": "Mon, 30 Nov 2026 10:39:02 GMT",
+     "title": "La raffinerie Dangote lève 2 milliards de dollars lors de la plus grande introduction en bourse d'Afrique",
+     "date": "Tue, 01 Dec 2026 01:49:20 GMT",
      "source": "RFI"
     },
     {
-     "title": "À la Une: le bras de fer entre la Cédéao et la Guinée-Bissau",
-     "date": "Mon, 30 Nov 2026 08:07:12 GMT",
+     "title": "Tanzanie: après un an et demi de suspension, le réseau social X est de nouveau accessible",
+     "date": "Tue, 01 Dec 2026 05:16:23 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le Niger sanctionne trois sociétés pétrolières chinoises",
-     "date": "Sun, 29 Nov 2026 18:49:15 GMT",
+     "title": "Ghana: le système bancaire perturbé par des cyberattaques",
+     "date": "Tue, 01 Dec 2026 02:57:15 GMT",
      "source": "RFI"
     },
     {
-     "title": "Algérie: la justice requiert deux ans de prison ferme à l'encontre de la journaliste Hadda Hazem",
-     "date": "Mon, 30 Nov 2026 04:57:59 GMT",
+     "title": "Les États-Unis et l'Algérie veulent intensifier leur coopération dans la lutte contre le trafic de drogue",
+     "date": "Tue, 01 Dec 2026 01:50:07 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-11-30T15:16:07.377Z",
+   "updated": "2026-12-01T06:45:59.413Z",
    "items": [
+    {
+     "title": "Le sida aux Fidji, un cas d'urgence nationale",
+     "date": "Mon, 30 Nov 2026 17:28:06 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: la droite et l’extrême-droite au pouvoir en Espagne",
      "date": "Mon, 30 Nov 2026 08:17:02 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "«Le supplément du dimanche» du 29 novembre 2026",
      "date": "Sun, 29 Nov 2026 06:00:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Canada: hausse record des taxes résidentielles",
-     "date": "Sat, 28 Nov 2026 12:08:31 GMT",
      "source": "RFI"
     }
    ]

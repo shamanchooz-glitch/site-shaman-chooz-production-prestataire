@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-02T04:20:28.999Z",
+ "updated": "2026-12-03T04:52:38.735Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-02T04:20:28.999Z",
+   "updated": "2026-12-03T04:52:38.735Z",
    "items": [
+    {
+     "title": "Manchester United, la descente aux enfers",
+     "date": "Wed, 02 Dec 2026 17:00:00 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Le breakdance fait son retour à Paris avec les Championnats du monde",
+     "date": "Wed, 02 Dec 2026 16:13:16 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Liga : Alavés met fin à la série d'invincibilité du Real Madrid",
      "date": "Tue, 01 Dec 2026 17:12:50 GMT",
@@ -34,69 +44,79 @@
      "title": "Boxe: décès à 77 ans de l'ancien champion du monde vénézuélien Betulio Gonzalez",
      "date": "Mon, 30 Nov 2026 09:11:10 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "NBA: grâce à Wembanyama, San Antonio étouffe Boston",
-     "date": "Mon, 30 Nov 2026 00:41:37 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Football: Arsenal et Manchester City se quittent dos à dos",
-     "date": "Sun, 29 Nov 2026 20:54:18 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-02T04:20:28.999Z",
+   "updated": "2026-12-03T04:52:38.735Z",
    "items": [
     {
-     "title": "Neuf membres de l’UE demandent à la Commission européenne de renouer avec les pays de l’AES",
-     "date": "Tue, 01 Dec 2026 13:01:45 GMT",
+     "title": "CAF Awards 2026: Temwa Chawinga et Achraf Hakimi, élus Meilleure joueuse et Meilleur joueur de l'année",
+     "date": "Wed, 02 Dec 2026 21:09:47 GMT",
      "source": "RFI"
     },
     {
-     "title": "Plus de 200 morts après le naufrage d'une embarcation de migrants au large de la Mauritanie",
-     "date": "Tue, 01 Dec 2026 22:16:59 GMT",
+     "title": "Gambie: dernière ligne droite et ultimes meetings avant l'élection présidentielle",
+     "date": "Thu, 03 Dec 2026 03:29:41 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le lanceur d’alerte centrafricain Ephrem Yalike obtient finalement l'asile en France",
-     "date": "Wed, 02 Dec 2026 02:25:23 GMT",
+     "title": "RDC: nouvelles attaques des ADF dans le territoire de Mambasa",
+     "date": "Thu, 03 Dec 2026 03:34:06 GMT",
      "source": "RFI"
     },
     {
-     "title": "La justice suisse alourdit en appel la peine de l'ex-ministre gambien Ousman Sonko pour crimes contre l'humanité",
-     "date": "Wed, 02 Dec 2026 03:46:16 GMT",
+     "title": "Fuite de documents militaires: l'armée sénégalaise nie toute fuite de sa part et ouvre une enquête",
+     "date": "Thu, 03 Dec 2026 03:33:46 GMT",
      "source": "RFI"
     },
     {
-     "title": "«Les rebelles n’ont pas reculé»: des combats signalés au nord d'Uvira, à l'est de la RDC",
-     "date": "Wed, 02 Dec 2026 01:53:34 GMT",
+     "title": "Côte d'Ivoire: six mois après le déguerpissement de Koumassi, les familles de victimes vivent toujours dans une école",
+     "date": "Thu, 03 Dec 2026 03:31:38 GMT",
      "source": "RFI"
     },
     {
-     "title": "Espagne: après la victoire de la droite aux législatives, quel avenir pour les relations avec le Maroc?",
-     "date": "Wed, 02 Dec 2026 01:56:33 GMT",
+     "title": "L'OIM suspend son aide aux migrants expulsés des USA vers le Cameroun",
+     "date": "Thu, 03 Dec 2026 03:30:26 GMT",
      "source": "RFI"
     },
     {
-     "title": "Kenya: à Moyale, la solidarité transfrontalière à l’épreuve du conflit [3/3]",
-     "date": "Tue, 01 Dec 2026 23:03:25 GMT",
+     "title": "Tchad: Idriss Youssouf Boy, ancien bras droit du président, est sorti de prison",
+     "date": "Wed, 02 Dec 2026 18:57:53 GMT",
      "source": "RFI"
     },
     {
-     "title": "Massacre de tirailleurs à Thiaroye: le président du Sénégal réclame «l’ouverture de l'intégralité des archives»",
-     "date": "Tue, 01 Dec 2026 13:25:32 GMT",
+     "title": "Guerre au Soudan : les Émirats arabes unis se retirent du «Quad»",
+     "date": "Wed, 02 Dec 2026 16:34:44 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-02T04:20:28.999Z",
+   "updated": "2026-12-03T04:52:38.735Z",
    "items": [
+    {
+     "title": "La Cour pénale internationale dans la tourmente",
+     "date": "Wed, 02 Dec 2026 17:33:43 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La mode éthique est-elle possible?",
+     "date": "Wed, 02 Dec 2026 16:58:00 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: en Israël, Gadi Eisenkot en route vers le pouvoir",
+     "date": "Wed, 02 Dec 2026 07:55:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Reed Brody: «Sauver la CPI en faisant des concessions aux États-Unis, ce serait la dénaturer»",
+     "date": "Wed, 02 Dec 2026 07:33:29 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Un navire marchand russe aurait sombré au large de l'Égypte",
      "date": "Wed, 02 Dec 2026 01:55:38 GMT",
@@ -108,33 +128,13 @@
      "source": "RFI"
     },
     {
+     "title": "IA : la bulle peut-elle éclater?",
+     "date": "Tue, 01 Dec 2026 16:55:16 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Succession d’Antonio Guterres: le blocage peut-il menacer la survie de l’ONU?",
      "date": "Tue, 01 Dec 2026 16:34:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Lutte contre le VIH: «Il y a moins de campagnes de prévention, moins d'attention, le virus est toujours là!»",
-     "date": "Tue, 01 Dec 2026 08:55:44 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
-     "date": "Tue, 01 Dec 2026 08:21:56 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le sida aux Fidji, un cas d'urgence nationale",
-     "date": "Mon, 30 Nov 2026 17:28:06 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: la droite et l’extrême-droite au pouvoir en Espagne",
-     "date": "Mon, 30 Nov 2026 08:17:02 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Reportage à Antananarivo : comment penser la ville avec ses habitants",
-     "date": "Mon, 30 Nov 2026 06:00:46 GMT",
      "source": "RFI"
     }
    ]

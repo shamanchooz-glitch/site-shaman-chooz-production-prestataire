@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-05T04:15:13.001Z",
+ "updated": "2026-12-05T14:15:29.317Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-05T04:15:13.001Z",
+   "updated": "2026-12-05T14:15:29.317Z",
    "items": [
+    {
+     "title": "Tennis : Djokovic est-il le GOAT?",
+     "date": "Sat, 05 Dec 2026 09:00:42 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Le Café des Sports : CAF Awards 2026: le Maroc rafle la mise !",
      "date": "Fri, 04 Dec 2026 17:05:42 GMT",
@@ -39,21 +44,36 @@
      "title": "CAF Awards : Hakimi et le Maroc raflent la mise !",
      "date": "Thu, 03 Dec 2026 17:32:30 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Mondiaux petit bassin: Léon Marchand sacré sur 200 m papillon avec le record du monde",
-     "date": "Thu, 03 Dec 2026 12:01:52 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-05T04:15:13.001Z",
+   "updated": "2026-12-05T14:15:29.317Z",
    "items": [
     {
      "title": "Gambie: les électeurs se rendent aux urnes pour élire leur président lors d'un scrutin test pour la démocratie",
      "date": "Sat, 05 Dec 2026 04:07:52 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Festival Zamane au Maroc: «Quand l'oasis disparaît, tout disparaît»",
+     "date": "Sat, 05 Dec 2026 05:50:45 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Cameroun: Radio Balafon victime de «bashing» sur fond de polarisation politique du pays",
+     "date": "Sat, 05 Dec 2026 06:38:03 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Tunisie: un an en prison pour le militant d'opposition Ahmed Nejib Chebbi, âgé de 82 ans",
+     "date": "Sat, 05 Dec 2026 07:34:14 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: l'opération de recensement pour établir des cartes d'identité commence à Kinshasa en décembre",
+     "date": "Sat, 05 Dec 2026 06:18:05 GMT",
      "source": "RFI"
     },
     {
@@ -62,79 +82,59 @@
      "source": "RFI"
     },
     {
-     "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
-     "date": "Fri, 04 Dec 2026 21:08:13 GMT",
+     "title": "Nigeria: l'opposition cherche à faire front commun en vue des élections de janvier 2027",
+     "date": "Sat, 05 Dec 2026 05:10:52 GMT",
      "source": "RFI"
     },
     {
-     "title": "Gabon: le parti présidentiel UDB organise son premier congrès ordinaire",
-     "date": "Sat, 05 Dec 2026 04:06:11 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
-     "date": "Fri, 04 Dec 2026 22:00:28 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
-     "date": "Fri, 04 Dec 2026 12:43:24 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«La parenté et l’alliance à plaisanterie», pratique sociale ouest-africaine qui intègre le patrimoine de l’Unesco",
-     "date": "Fri, 04 Dec 2026 12:40:28 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Éthiopie: une réforme constitutionnelle propulse Abiy Ahmed vers la présidence",
-     "date": "Fri, 04 Dec 2026 00:05:39 GMT",
+     "title": "À la Une: Doudou Fwamba et le grand chantier de la réforme fiscale, le régime apaise les tensions avec l'Église",
+     "date": "Sat, 05 Dec 2026 05:53:15 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-05T04:15:13.001Z",
+   "updated": "2026-12-05T14:15:29.317Z",
    "items": [
     {
-     "title": "L'économie mondiale lourdement impactée par la désinformation en ligne, dopée par les IA",
-     "date": "Fri, 04 Dec 2026 18:05:41 GMT",
+     "title": "Journée mondiale des sols: «Le mauvais usage des sols est la principale cause responsable» de leur dégradation",
+     "date": "Sat, 05 Dec 2026 12:49:55 GMT",
      "source": "RFI"
     },
     {
-     "title": "Flotte fantôme: «La Russie s’adapte de plus en plus aux sanctions mises en place par les Occidentaux»",
-     "date": "Fri, 04 Dec 2026 17:46:04 GMT",
+     "title": "De Sénégal à la Suisse, tour d'actualité des médias francophones",
+     "date": "Sat, 05 Dec 2026 10:50:25 GMT",
      "source": "RFI"
     },
     {
-     "title": "Parler du Transguinéen : journalisme ou coup de com?",
-     "date": "Fri, 04 Dec 2026 17:00:42 GMT",
+     "title": "À la Une: l’hommage rendu aux victimes de l’attentat raciste de Trappes",
+     "date": "Sat, 05 Dec 2026 07:58:12 GMT",
      "source": "RFI"
     },
     {
-     "title": "Fleuron de la défense russe, le S-400 est devenu le cauchemar d’Erdogan",
-     "date": "Fri, 04 Dec 2026 12:51:43 GMT",
+     "title": "Forum de Doha: «Doha est peut-être le dernier médiateur crédible dans la région»",
+     "date": "Sat, 05 Dec 2026 07:46:00 GMT",
      "source": "RFI"
     },
     {
-     "title": "À la Une: l’Europe tente de résister face aux provocations russes",
-     "date": "Fri, 04 Dec 2026 08:46:47 GMT",
+     "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+     "date": "Sat, 05 Dec 2026 06:22:29 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le Pen et Meloni: le rapport à la Russie, «une ligne de fracture difficilement franchissable»",
-     "date": "Fri, 04 Dec 2026 07:28:30 GMT",
+     "title": "«De bois et d’os», la résistance existentielle des Penan contre la déforestation",
+     "date": "Sat, 05 Dec 2026 06:00:50 GMT",
      "source": "RFI"
     },
     {
-     "title": "L'engagement des femmes francophones",
-     "date": "Fri, 04 Dec 2026 06:00:42 GMT",
+     "title": "«Le supplément du samedi» du 5 décembre 2026",
+     "date": "Sat, 05 Dec 2026 06:00:50 GMT",
      "source": "RFI"
     },
     {
-     "title": "La Cour pénale internationale dans la tourmente (2è volet)",
-     "date": "Thu, 03 Dec 2026 17:33:42 GMT",
+     "title": "Nourrir les mères",
+     "date": "Sat, 05 Dec 2026 06:00:49 GMT",
      "source": "RFI"
     }
    ]

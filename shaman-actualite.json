@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T22:27:27.186Z",
+ "updated": "2026-12-05T04:15:13.001Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-04T22:27:27.186Z",
+   "updated": "2026-12-05T04:15:13.001Z",
    "items": [
     {
      "title": "Le Café des Sports : CAF Awards 2026: le Maroc rafle la mise !",
@@ -49,11 +49,26 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-04T22:27:27.186Z",
+   "updated": "2026-12-05T04:15:13.001Z",
    "items": [
+    {
+     "title": "Gambie: les électeurs se rendent aux urnes pour élire leur président lors d'un scrutin test pour la démocratie",
+     "date": "Sat, 05 Dec 2026 04:07:52 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Madagascar: l'ex-président Andry Rajoelina visé par un mandat d'arrêt international",
+     "date": "Sat, 05 Dec 2026 04:06:32 GMT",
+     "source": "RFI"
+    },
     {
      "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
      "date": "Fri, 04 Dec 2026 21:08:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Gabon: le parti présidentiel UDB organise son premier congrès ordinaire",
+     "date": "Sat, 05 Dec 2026 04:06:11 GMT",
      "source": "RFI"
     },
     {
@@ -75,27 +90,12 @@
      "title": "Éthiopie: une réforme constitutionnelle propulse Abiy Ahmed vers la présidence",
      "date": "Fri, 04 Dec 2026 00:05:39 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?",
-     "date": "Fri, 04 Dec 2026 03:51:00 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Centrafrique: plusieurs migrants expulsés des États-Unis blessés dans un incendie",
-     "date": "Fri, 04 Dec 2026 07:44:33 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "MMA: face à Roman Kopylov, le Nigérian Israël Adesanya veut faire taire les appels à la retraite",
-     "date": "Fri, 04 Dec 2026 15:47:41 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-04T22:27:27.186Z",
+   "updated": "2026-12-05T04:15:13.001Z",
    "items": [
     {
      "title": "L'économie mondiale lourdement impactée par la désinformation en ligne, dopée par les IA",

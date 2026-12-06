@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-06T13:18:44.918Z",
+ "updated": "2026-12-06T21:47:57.608Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-06T13:18:44.918Z",
+   "updated": "2026-12-06T21:47:57.608Z",
    "items": [
+    {
+     "title": "Éliminatoires de l’Euro 2028: la France dans le groupe de la Pologne ou de l’Irlande",
+     "date": "Sun, 06 Dec 2026 20:23:22 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Football: Tottenham et Arsenal dos à dos dans le derby du nord de Londres",
+     "date": "Sun, 06 Dec 2026 18:55:30 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Football: décès de Robert Nouzaret, ancien entraîneur de la Côte d’Ivoire et de la Guinée",
+     "date": "Sun, 06 Dec 2026 16:15:51 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Boxe et MMA : le calendrier de l'Avent !",
      "date": "Sun, 06 Dec 2026 09:00:42 GMT",
@@ -29,28 +44,23 @@
      "title": "Tennis : Djokovic est-il le GOAT?",
      "date": "Sat, 05 Dec 2026 09:00:42 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Le Café des Sports : CAF Awards 2026: le Maroc rafle la mise !",
-     "date": "Fri, 04 Dec 2026 17:05:42 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "MMA: face à Roman Kopylov, le Nigérian Israël Adesanya veut faire taire les appels à la retraite",
-     "date": "Fri, 04 Dec 2026 15:47:41 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Tour de France 2028: Reims, Epernay, Verdun et Thionville, premières villes d'arrivée",
-     "date": "Fri, 04 Dec 2026 14:52:15 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-06T13:18:44.918Z",
+   "updated": "2026-12-06T21:47:57.608Z",
    "items": [
+    {
+     "title": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
+     "date": "Sun, 06 Dec 2026 18:08:38 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Donnez-nous des visas!»: des Sénégalais réclament des procédures moins opaques pour accéder à l’UE",
+     "date": "Sun, 06 Dec 2026 18:18:18 GMT",
+     "source": "RFI"
+    },
     {
      "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
      "date": "Sun, 06 Dec 2026 12:06:06 GMT",
@@ -80,22 +90,12 @@
      "title": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
      "date": "Sun, 06 Dec 2026 03:49:10 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "L'Algérie et l'Allemagne poursuivent le renforcement de leur partenariat économique",
-     "date": "Sun, 06 Dec 2026 03:48:31 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Congélation d'ovocytes en Tunisie: médecins et associations féministes réclament un changement de la loi",
-     "date": "Sun, 06 Dec 2026 09:07:12 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-06T13:18:44.918Z",
+   "updated": "2026-12-06T21:47:57.608Z",
    "items": [
     {
      "title": "À la Une: le passé africain du milliardaire français Vincent Bolloré",

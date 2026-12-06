@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T22:16:10.062Z",
+ "updated": "2026-12-06T03:53:19.609Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-05T22:16:10.062Z",
+   "updated": "2026-12-06T03:53:19.609Z",
    "items": [
     {
      "title": "MMA: le Russe Roman Kopylov crée la surprise en faisant tomber Israël Adesanya",
@@ -49,11 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-05T22:16:10.062Z",
+   "updated": "2026-12-06T03:53:19.609Z",
    "items": [
     {
      "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
      "date": "Sat, 05 Dec 2026 21:28:12 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
+     "date": "Sun, 06 Dec 2026 03:48:50 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
+     "date": "Sun, 06 Dec 2026 03:49:10 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L'Algérie et l'Allemagne poursuivent le renforcement de leur partenariat économique",
+     "date": "Sun, 06 Dec 2026 03:48:31 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ghana: face à la multiplication des Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin",
+     "date": "Sun, 06 Dec 2026 03:47:55 GMT",
      "source": "RFI"
     },
     {
@@ -62,40 +82,20 @@
      "source": "RFI"
     },
     {
-     "title": "Festival Zamane au Maroc: «Quand l'oasis disparaît, tout disparaît»",
-     "date": "Sat, 05 Dec 2026 05:50:45 GMT",
+     "title": "Bénin: lors de son premier congrès ordinaire, le Bloc républicain tire un bilan positif de son action",
+     "date": "Sat, 05 Dec 2026 23:20:48 GMT",
      "source": "RFI"
     },
     {
      "title": "Cameroun: Radio Balafon victime de «bashing» sur fond de polarisation politique du pays",
      "date": "Sat, 05 Dec 2026 06:38:03 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Tunisie: un an en prison pour le militant d'opposition Ahmed Nejib Chebbi, âgé de 82 ans",
-     "date": "Sat, 05 Dec 2026 07:34:14 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: l'opération de recensement pour établir des cartes d'identité commence à Kinshasa en décembre",
-     "date": "Sat, 05 Dec 2026 06:18:05 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Madagascar: l'ex-président Andry Rajoelina visé par un mandat d'arrêt international",
-     "date": "Sat, 05 Dec 2026 04:06:32 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Nigeria: l'opposition cherche à faire front commun en vue des élections de janvier 2027",
-     "date": "Sat, 05 Dec 2026 05:10:52 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-05T22:16:10.062Z",
+   "updated": "2026-12-06T03:53:19.609Z",
    "items": [
     {
      "title": "Journée mondiale des sols: «Le mauvais usage des sols est la principale cause responsable» de leur dégradation",

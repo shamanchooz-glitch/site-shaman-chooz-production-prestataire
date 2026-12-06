@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-06T03:53:19.609Z",
+ "updated": "2026-12-06T13:18:44.918Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-06T03:53:19.609Z",
+   "updated": "2026-12-06T13:18:44.918Z",
    "items": [
+    {
+     "title": "Boxe et MMA : le calendrier de l'Avent !",
+     "date": "Sun, 06 Dec 2026 09:00:42 GMT",
+     "source": "RFI"
+    },
     {
      "title": "MMA: le Russe Roman Kopylov crée la surprise en faisant tomber Israël Adesanya",
      "date": "Sat, 05 Dec 2026 22:12:45 GMT",
@@ -39,18 +44,23 @@
      "title": "Tour de France 2028: Reims, Epernay, Verdun et Thionville, premières villes d'arrivée",
      "date": "Fri, 04 Dec 2026 14:52:15 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Grand Slam de Tokyo: Maxime Merlin ou le judo comme art de vivre",
-     "date": "Fri, 04 Dec 2026 14:07:37 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-06T03:53:19.609Z",
+   "updated": "2026-12-06T13:18:44.918Z",
    "items": [
+    {
+     "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+     "date": "Sun, 06 Dec 2026 12:06:06 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Gabon: «Un parti se mesure à la profondeur de ses racines», premier congrès de l'UDB à Libreville",
+     "date": "Sun, 06 Dec 2026 06:08:42 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
      "date": "Sat, 05 Dec 2026 21:28:12 GMT",
@@ -59,6 +69,11 @@
     {
      "title": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
      "date": "Sun, 06 Dec 2026 03:48:50 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Maurice et les Seychelles lancent une première étape d'exploration de leur potentiel pétrolier",
+     "date": "Sun, 06 Dec 2026 07:03:53 GMT",
      "source": "RFI"
     },
     {
@@ -72,69 +87,54 @@
      "source": "RFI"
     },
     {
-     "title": "Ghana: face à la multiplication des Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin",
-     "date": "Sun, 06 Dec 2026 03:47:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Sextorsion» en ligne: Meta supprime près de deux millions de comptes au Nigeria et en Côte d'Ivoire",
-     "date": "Sat, 05 Dec 2026 19:21:11 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Bénin: lors de son premier congrès ordinaire, le Bloc républicain tire un bilan positif de son action",
-     "date": "Sat, 05 Dec 2026 23:20:48 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Cameroun: Radio Balafon victime de «bashing» sur fond de polarisation politique du pays",
-     "date": "Sat, 05 Dec 2026 06:38:03 GMT",
+     "title": "Congélation d'ovocytes en Tunisie: médecins et associations féministes réclament un changement de la loi",
+     "date": "Sun, 06 Dec 2026 09:07:12 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-06T03:53:19.609Z",
+   "updated": "2026-12-06T13:18:44.918Z",
    "items": [
+    {
+     "title": "À la Une: le passé africain du milliardaire français Vincent Bolloré",
+     "date": "Sun, 06 Dec 2026 08:14:11 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Journée mondiale des sols: tour du monde d'une ressource en danger",
+     "date": "Sun, 06 Dec 2026 08:13:30 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Faire du sport avec les réseaux sociaux avec Abdullah depuis Dhahran",
+     "date": "Sun, 06 Dec 2026 06:12:02 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Le supplément du dimanche» du 6 décembre 2026",
+     "date": "Sun, 06 Dec 2026 06:00:47 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Comment le Pérou a façonné le pape Léon XIV?",
+     "date": "Sun, 06 Dec 2026 06:00:46 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Multinationales, ONG, diasporas : quel rôle jouent les acteurs non étatiques dans le monde?",
+     "date": "Sun, 06 Dec 2026 06:00:44 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Le Roi de la Kolyma» de Marc Nexon, l’or et le sang sous la neige",
+     "date": "Sun, 06 Dec 2026 06:00:42 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Journée mondiale des sols: «Le mauvais usage des sols est la principale cause responsable» de leur dégradation",
      "date": "Sat, 05 Dec 2026 12:49:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "De Sénégal à la Suisse, tour d'actualité des médias francophones",
-     "date": "Sat, 05 Dec 2026 10:50:25 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: l’hommage rendu aux victimes de l’attentat raciste de Trappes",
-     "date": "Sat, 05 Dec 2026 07:58:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Forum de Doha: «Doha est peut-être le dernier médiateur crédible dans la région»",
-     "date": "Sat, 05 Dec 2026 07:46:00 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
-     "date": "Sat, 05 Dec 2026 06:22:29 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«De bois et d’os», la résistance existentielle des Penan contre la déforestation",
-     "date": "Sat, 05 Dec 2026 06:00:50 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Le supplément du samedi» du 5 décembre 2026",
-     "date": "Sat, 05 Dec 2026 06:00:50 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Nourrir les mères",
-     "date": "Sat, 05 Dec 2026 06:00:49 GMT",
      "source": "RFI"
     }
    ]

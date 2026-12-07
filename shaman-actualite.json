@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-07T03:23:09.791Z",
+ "updated": "2026-12-07T15:06:10.109Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-07T03:23:09.791Z",
+   "updated": "2026-12-07T15:06:10.109Z",
    "items": [
+    {
+     "title": "Ligue des champions: le Paris Saint-Germain souhaite garder le rythme en dépit des blessures",
+     "date": "Mon, 07 Dec 2026 14:22:21 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Football: dans un match complètement fou, le Bétis Séville s’impose 6-5 face à l’Atlético Madrid grâce à un doublé du marocain Abde Ezzalzouli",
      "date": "Sun, 06 Dec 2026 22:18:52 GMT",
@@ -39,64 +44,79 @@
      "title": "Football: les joueurs de Manchester United bloqués au centre d’entraînement par leurs supporters, la rencontre face à Coventry retardée",
      "date": "Sat, 05 Dec 2026 17:02:36 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Mondiaux petit bassin: Léon Marchand rafle l’or sur le 400m quatre nages avec un nouveau record du monde",
-     "date": "Sat, 05 Dec 2026 15:26:08 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-07T03:23:09.791Z",
+   "updated": "2026-12-07T15:06:10.109Z",
    "items": [
     {
-     "title": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
-     "date": "Sun, 06 Dec 2026 18:08:38 GMT",
+     "title": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
+     "date": "Mon, 07 Dec 2026 05:08:50 GMT",
      "source": "RFI"
     },
     {
-     "title": "«Donnez-nous des visas!»: des Sénégalais réclament des procédures moins opaques pour accéder à l’UE",
-     "date": "Sun, 06 Dec 2026 18:18:18 GMT",
+     "title": "Procès Bolloré: qui est Michel Bosio, l'homme qui a giflé le milliardaire à son arrivée au tribunal de Paris?",
+     "date": "Mon, 07 Dec 2026 14:42:01 GMT",
      "source": "RFI"
     },
     {
-     "title": "Algérie: la justice condamne une journaliste à un an de prison pour avoir critiqué les prières d'enfants",
-     "date": "Sun, 06 Dec 2026 23:24:24 GMT",
+     "title": "Gambie: Adama Barrow réélu président plus difficilement qu’en 2021, mais sans grande contestation",
+     "date": "Mon, 07 Dec 2026 13:50:37 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
-     "date": "Sun, 06 Dec 2026 12:06:06 GMT",
+     "title": "Ouganda: les funérailles de Jose Chameleone ciblées par la désinformation",
+     "date": "Mon, 07 Dec 2026 14:03:19 GMT",
      "source": "RFI"
     },
     {
-     "title": "Gabon: «Un parti se mesure à la profondeur de ses racines», premier congrès de l'UDB à Libreville",
-     "date": "Sun, 06 Dec 2026 06:08:42 GMT",
+     "title": "RDC: le Groupe de contact international pour les Grands Lacs condamne l'offensive du groupe FRN dans l’Est",
+     "date": "Mon, 07 Dec 2026 12:47:35 GMT",
      "source": "RFI"
     },
     {
-     "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
-     "date": "Sat, 05 Dec 2026 21:28:12 GMT",
+     "title": "Côte d'Ivoire: une vingtaine de personnes arrêtées dans le cadre de la lutte contre la «sextorsion»",
+     "date": "Mon, 07 Dec 2026 12:45:53 GMT",
      "source": "RFI"
     },
     {
-     "title": "Au Kenya, SheDefense forme les femmes à se défendre face aux agressions",
-     "date": "Sun, 06 Dec 2026 23:00:45 GMT",
+     "title": "L'Algérie affirme avoir tué un Marocain accusé d'avoir introduit de la drogue dans le pays",
+     "date": "Mon, 07 Dec 2026 13:00:03 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
-     "date": "Sun, 06 Dec 2026 03:48:50 GMT",
+     "title": "Bénin: un an après le putsch manqué, «il faut espérer qu'on en tire les bonnes leçons»",
+     "date": "Mon, 07 Dec 2026 06:29:45 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-07T03:23:09.791Z",
+   "updated": "2026-12-07T15:06:10.109Z",
    "items": [
+    {
+     "title": "Extrêmes droites: l'alliance défendue par Marine Le Pen à Rome pourrait bouleverser l'Union européenne",
+     "date": "Mon, 07 Dec 2026 12:21:14 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: Benyamin Netanyahu poussé vers la sortie",
+     "date": "Mon, 07 Dec 2026 08:40:39 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Aminata Soucko, lauréate du prix Nansen: «Aucune tradition ne devrait justifier une violence contre le corps d'une enfant»",
+     "date": "Mon, 07 Dec 2026 06:55:22 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Gâteaux et desserts: l'autre plaisir des fêtes de fin d'année",
+     "date": "Mon, 07 Dec 2026 06:00:41 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: le passé africain du milliardaire français Vincent Bolloré",
      "date": "Sun, 06 Dec 2026 08:14:11 GMT",
@@ -115,26 +135,6 @@
     {
      "title": "«Le supplément du dimanche» du 6 décembre 2026",
      "date": "Sun, 06 Dec 2026 06:00:47 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Comment le Pérou a façonné le pape Léon XIV?",
-     "date": "Sun, 06 Dec 2026 06:00:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Multinationales, ONG, diasporas : quel rôle jouent les acteurs non étatiques dans le monde?",
-     "date": "Sun, 06 Dec 2026 06:00:44 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Le Roi de la Kolyma» de Marc Nexon, l’or et le sang sous la neige",
-     "date": "Sun, 06 Dec 2026 06:00:42 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Journée mondiale des sols: «Le mauvais usage des sols est la principale cause responsable» de leur dégradation",
-     "date": "Sat, 05 Dec 2026 12:49:55 GMT",
      "source": "RFI"
     }
    ]

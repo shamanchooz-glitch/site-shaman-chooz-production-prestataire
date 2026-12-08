@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-08T04:22:05.997Z",
+ "updated": "2026-12-08T16:35:44.495Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-08T04:22:05.997Z",
+   "updated": "2026-12-08T16:35:44.495Z",
    "items": [
+    {
+     "title": "L’athlète éthiopienne Firehiwot Gesese, retrouvée morte, victime d'un féminicide",
+     "date": "Tue, 08 Dec 2026 13:41:31 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue des champions: face au PSG, Ibrahim Mbaye veut montrer le chemin parcouru avec Aston Villa",
+     "date": "Tue, 08 Dec 2026 11:46:39 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Liga: le Real et l'Atlético perdent du terrain sur le FC Barcelone",
      "date": "Mon, 07 Dec 2026 17:35:48 GMT",
@@ -34,22 +44,12 @@
      "title": "Football: décès de Robert Nouzaret, ancien entraîneur de la Côte d’Ivoire et de la Guinée",
      "date": "Sun, 06 Dec 2026 16:15:51 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Boxe et MMA : le calendrier de l'Avent !",
-     "date": "Sun, 06 Dec 2026 09:00:42 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "MMA: le Russe Roman Kopylov crée la surprise en faisant tomber Israël Adesanya",
-     "date": "Sat, 05 Dec 2026 22:12:45 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-08T04:22:05.997Z",
+   "updated": "2026-12-08T16:35:44.495Z",
    "items": [
     {
      "title": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
@@ -57,18 +57,8 @@
      "source": "RFI"
     },
     {
-     "title": "Madagascar: les leaders étudiants de la Gen Z réclament la dissolution de l'Assemblée nationale",
-     "date": "Tue, 08 Dec 2026 02:00:33 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Chypre veut rejoindre le projet de «hub de retour» pour migrants au Rwanda porté par cinq pays européens",
-     "date": "Tue, 08 Dec 2026 04:00:51 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Procès Bolloré: qui est Michel Bosio, l'homme qui a giflé le milliardaire à son arrivée au tribunal de Paris?",
-     "date": "Mon, 07 Dec 2026 14:42:01 GMT",
+     "title": "Le Challenge App Afrique évolue: une nouvelle ère pour l’innovation africaine avec l’AfricaTech Prize",
+     "date": "Tue, 08 Dec 2026 16:31:02 GMT",
      "source": "RFI"
     },
     {
@@ -77,26 +67,46 @@
      "source": "RFI"
     },
     {
-     "title": "Somalie: de violents combats dans le Sud-Ouest, l'ancien président déchu revendique le contrôle d'une grande ville",
-     "date": "Mon, 07 Dec 2026 23:56:30 GMT",
+     "title": "Guinée: au procès «des trois tonnes d’or» disparues, un ex-adjoint à la Banque centrale passe de témoin à prévenu",
+     "date": "Tue, 08 Dec 2026 13:28:46 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mondial U17: le Sénégal écarte le Mali et s’offre une demi-finale",
-     "date": "Mon, 07 Dec 2026 17:32:52 GMT",
+     "title": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
+     "date": "Tue, 08 Dec 2026 13:20:59 GMT",
      "source": "RFI"
     },
     {
-     "title": "Gambie: Adama Barrow réélu président plus difficilement qu’en 2021, mais sans grande contestation",
-     "date": "Mon, 07 Dec 2026 13:50:37 GMT",
+     "title": "Algérie et Maroc continuent de se disputer la paternité du zellige, art décoratif reconnu par l'Unesco",
+     "date": "Tue, 08 Dec 2026 13:32:21 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Madagascar: les leaders étudiants de la Gen Z réclament la dissolution de l'Assemblée nationale",
+     "date": "Tue, 08 Dec 2026 02:00:33 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L’athlète éthiopienne Firehiwot Gesese, retrouvée morte, victime d'un féminicide",
+     "date": "Tue, 08 Dec 2026 13:41:31 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-08T04:22:05.997Z",
+   "updated": "2026-12-08T16:35:44.495Z",
    "items": [
+    {
+     "title": "À la Une: en France, le gouvernement tente de désamorcer la colère des jeunes",
+     "date": "Tue, 08 Dec 2026 07:53:39 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Trouver un emploi: conseils aux jeunes diplômés",
+     "date": "Tue, 08 Dec 2026 06:00:43 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Le Cambodge au défi de l’arnaque en ligne",
      "date": "Mon, 07 Dec 2026 16:57:59 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "À la Une: le passé africain du milliardaire français Vincent Bolloré",
      "date": "Sun, 06 Dec 2026 08:14:11 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Journée mondiale des sols: tour du monde d'une ressource en danger",
-     "date": "Sun, 06 Dec 2026 08:13:30 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Faire du sport avec les réseaux sociaux avec Abdullah depuis Dhahran",
-     "date": "Sun, 06 Dec 2026 06:12:02 GMT",
      "source": "RFI"
     }
    ]

@@ -1,13 +1,18 @@
 {
- "updated": "2026-12-09T02:31:39.727Z",
+ "updated": "2026-12-09T16:27:20.436Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-09T02:31:39.727Z",
+   "updated": "2026-12-09T16:27:20.436Z",
    "items": [
     {
      "title": "Ligue des champions: le PSG arrache le nul face à Aston Villa, le Bayern sombre à domicile",
      "date": "Tue, 08 Dec 2026 21:58:00 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue 1 : BeIN empoche les droits TV 2027-2032 pour 300 millions d'euros par saison en moyenne",
+     "date": "Tue, 08 Dec 2026 19:25:44 GMT",
      "source": "RFI"
     },
     {
@@ -39,64 +44,79 @@
      "title": "Ligue des champions: le Paris Saint-Germain souhaite garder le rythme en dépit des blessures",
      "date": "Mon, 07 Dec 2026 14:22:21 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Football: dans un match complètement fou, le Bétis Séville s’impose 6-5 face à l’Atlético Madrid grâce à un doublé du marocain Abde Ezzalzouli",
-     "date": "Sun, 06 Dec 2026 22:18:52 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-09T02:31:39.727Z",
+   "updated": "2026-12-09T16:27:20.436Z",
    "items": [
+    {
+     "title": "Paludisme en Afrique: les financements baissent quand le coût de la prévention augmente, alerte l'OMS",
+     "date": "Wed, 09 Dec 2026 14:37:59 GMT",
+     "source": "RFI"
+    },
     {
      "title": "En Côte d'Ivoire, la cheffe de la diplomatie européenne défend des relations «sur mesure» avec les pays de l'AES",
      "date": "Tue, 08 Dec 2026 22:37:23 GMT",
      "source": "RFI"
     },
     {
-     "title": "Cameroun: 94 partis politiques enregistrés pour les municipales, 84 pour les législatives de février 2027",
-     "date": "Tue, 08 Dec 2026 20:31:42 GMT",
+     "title": "Sénégal: d'anciens salariés du secteur public portent plainte contre Ousmane Sonko pour «licenciement abusif»",
+     "date": "Wed, 09 Dec 2026 13:14:34 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mali: un camion saute sur un engin explosif, dix personnes tuées près de Sévaré",
-     "date": "Tue, 08 Dec 2026 18:20:46 GMT",
+     "title": "Guinée: l'ancien ministre de la Défense Mohamed Diané libéré après plus de quatre ans de prison",
+     "date": "Wed, 09 Dec 2026 03:30:34 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le Challenge App Afrique évolue: une nouvelle ère pour l’innovation africaine avec l’AfricaTech Prize",
-     "date": "Tue, 08 Dec 2026 16:31:02 GMT",
+     "title": "Niger: «Les autorités soupçonnent une sorte de collusion des Mahamid avec Boko Haram»",
+     "date": "Wed, 09 Dec 2026 06:05:11 GMT",
      "source": "RFI"
     },
     {
-     "title": "Au Ghana, de nouveaux billets pour une nouvelle manière de raconter l'histoire nationale",
-     "date": "Tue, 08 Dec 2026 23:03:42 GMT",
+     "title": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
+     "date": "Wed, 09 Dec 2026 13:32:56 GMT",
      "source": "RFI"
     },
     {
-     "title": "«Nous avons toujours été des nomades», souligne l'artiste anglo-nigérian Yinka Shonibare",
-     "date": "Tue, 08 Dec 2026 23:01:42 GMT",
+     "title": "L'Éthiopie de nouveau accusée d'être une base arrière pour les paramilitaires FSR",
+     "date": "Wed, 09 Dec 2026 03:12:00 GMT",
      "source": "RFI"
     },
     {
-     "title": "La Tunisie tire les leçons des coupures d'électricité de l'été et prépare 2027",
-     "date": "Tue, 08 Dec 2026 23:02:42 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Guinée: au procès «des trois tonnes d’or» disparues, un ex-adjoint à la Banque centrale passe de témoin à prévenu",
-     "date": "Tue, 08 Dec 2026 13:28:46 GMT",
+     "title": "RDC: un deuxième footballeur meurt en plein match en moins d’une semaine",
+     "date": "Wed, 09 Dec 2026 12:24:44 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-09T02:31:39.727Z",
+   "updated": "2026-12-09T16:27:20.436Z",
    "items": [
+    {
+     "title": "RSF: «Si on a eu des années aussi meurtrières, c'est à cause des forces armées israéliennes» entre 2023 et 2025",
+     "date": "Wed, 09 Dec 2026 16:23:18 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Lucas Philippe : «Interpol va monter en puissance»",
+     "date": "Wed, 09 Dec 2026 16:17:22 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: l’extrême droite au pouvoir en Saxe-Anhalt",
+     "date": "Wed, 09 Dec 2026 08:49:24 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Comment l’école peut-elle favoriser l’accès à l’art et la culture?",
+     "date": "Wed, 09 Dec 2026 06:00:42 GMT",
+     "source": "RFI"
+    },
     {
      "title": "La Gen Z syrienne en quête d'avenir",
      "date": "Tue, 08 Dec 2026 18:47:16 GMT",
@@ -115,26 +135,6 @@
     {
      "title": "Trouver un emploi: conseils aux jeunes diplômés",
      "date": "Tue, 08 Dec 2026 06:00:43 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le Cambodge au défi de l’arnaque en ligne",
-     "date": "Mon, 07 Dec 2026 16:57:59 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Extrêmes droites: l'alliance défendue par Marine Le Pen à Rome pourrait bouleverser l'Union européenne",
-     "date": "Mon, 07 Dec 2026 12:21:14 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: Benyamin Netanyahu poussé vers la sortie",
-     "date": "Mon, 07 Dec 2026 08:40:39 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Aminata Soucko, lauréate du prix Nansen: «Aucune tradition ne devrait justifier une violence contre le corps d'une enfant»",
-     "date": "Mon, 07 Dec 2026 06:55:22 GMT",
      "source": "RFI"
     }
    ]

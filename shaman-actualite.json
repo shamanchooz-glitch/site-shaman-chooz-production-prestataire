@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-08T16:35:44.495Z",
+ "updated": "2026-12-09T02:31:39.727Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-08T16:35:44.495Z",
+   "updated": "2026-12-09T02:31:39.727Z",
    "items": [
+    {
+     "title": "Ligue des champions: le PSG arrache le nul face à Aston Villa, le Bayern sombre à domicile",
+     "date": "Tue, 08 Dec 2026 21:58:00 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue 1: les droits TV 2027-2032 attribués à beIN Sports",
+     "date": "Tue, 08 Dec 2026 18:27:28 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue des champions: retrouvailles entre Aston Villa et le PSG, le Barça affronte les Citizens",
+     "date": "Tue, 08 Dec 2026 18:09:00 GMT",
+     "source": "RFI"
+    },
     {
      "title": "L’athlète éthiopienne Firehiwot Gesese, retrouvée morte, victime d'un féminicide",
      "date": "Tue, 08 Dec 2026 13:41:31 GMT",
@@ -29,31 +44,26 @@
      "title": "Football: dans un match complètement fou, le Bétis Séville s’impose 6-5 face à l’Atlético Madrid grâce à un doublé du marocain Abde Ezzalzouli",
      "date": "Sun, 06 Dec 2026 22:18:52 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Éliminatoires de l’Euro 2028: la France dans le groupe de la Pologne ou de l’Irlande",
-     "date": "Sun, 06 Dec 2026 20:23:22 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Football: Tottenham et Arsenal dos à dos dans le derby du nord de Londres",
-     "date": "Sun, 06 Dec 2026 18:55:30 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Football: décès de Robert Nouzaret, ancien entraîneur de la Côte d’Ivoire et de la Guinée",
-     "date": "Sun, 06 Dec 2026 16:15:51 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-08T16:35:44.495Z",
+   "updated": "2026-12-09T02:31:39.727Z",
    "items": [
     {
-     "title": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
-     "date": "Tue, 08 Dec 2026 01:42:23 GMT",
+     "title": "En Côte d'Ivoire, la cheffe de la diplomatie européenne défend des relations «sur mesure» avec les pays de l'AES",
+     "date": "Tue, 08 Dec 2026 22:37:23 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Cameroun: 94 partis politiques enregistrés pour les municipales, 84 pour les législatives de février 2027",
+     "date": "Tue, 08 Dec 2026 20:31:42 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Mali: un camion saute sur un engin explosif, dix personnes tuées près de Sévaré",
+     "date": "Tue, 08 Dec 2026 18:20:46 GMT",
      "source": "RFI"
     },
     {
@@ -62,41 +72,41 @@
      "source": "RFI"
     },
     {
-     "title": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
-     "date": "Tue, 08 Dec 2026 00:42:07 GMT",
+     "title": "Au Ghana, de nouveaux billets pour une nouvelle manière de raconter l'histoire nationale",
+     "date": "Tue, 08 Dec 2026 23:03:42 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Nous avons toujours été des nomades», souligne l'artiste anglo-nigérian Yinka Shonibare",
+     "date": "Tue, 08 Dec 2026 23:01:42 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La Tunisie tire les leçons des coupures d'électricité de l'été et prépare 2027",
+     "date": "Tue, 08 Dec 2026 23:02:42 GMT",
      "source": "RFI"
     },
     {
      "title": "Guinée: au procès «des trois tonnes d’or» disparues, un ex-adjoint à la Banque centrale passe de témoin à prévenu",
      "date": "Tue, 08 Dec 2026 13:28:46 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
-     "date": "Tue, 08 Dec 2026 13:20:59 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Algérie et Maroc continuent de se disputer la paternité du zellige, art décoratif reconnu par l'Unesco",
-     "date": "Tue, 08 Dec 2026 13:32:21 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Madagascar: les leaders étudiants de la Gen Z réclament la dissolution de l'Assemblée nationale",
-     "date": "Tue, 08 Dec 2026 02:00:33 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "L’athlète éthiopienne Firehiwot Gesese, retrouvée morte, victime d'un féminicide",
-     "date": "Tue, 08 Dec 2026 13:41:31 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-08T16:35:44.495Z",
+   "updated": "2026-12-09T02:31:39.727Z",
    "items": [
+    {
+     "title": "La Gen Z syrienne en quête d'avenir",
+     "date": "Tue, 08 Dec 2026 18:47:16 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Vincent Bolloré est-il intouchable?",
+     "date": "Tue, 08 Dec 2026 16:56:36 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: en France, le gouvernement tente de désamorcer la colère des jeunes",
      "date": "Tue, 08 Dec 2026 07:53:39 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Aminata Soucko, lauréate du prix Nansen: «Aucune tradition ne devrait justifier une violence contre le corps d'une enfant»",
      "date": "Mon, 07 Dec 2026 06:55:22 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Gâteaux et desserts: l'autre plaisir des fêtes de fin d'année",
-     "date": "Mon, 07 Dec 2026 06:00:41 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: le passé africain du milliardaire français Vincent Bolloré",
-     "date": "Sun, 06 Dec 2026 08:14:11 GMT",
      "source": "RFI"
     }
    ]

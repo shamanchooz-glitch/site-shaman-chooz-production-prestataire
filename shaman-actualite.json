@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-11T00:00:04.202Z",
+ "updated": "2026-12-11T14:55:58.619Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-11T00:00:04.202Z",
+   "updated": "2026-12-11T14:55:58.619Z",
    "items": [
+    {
+     "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+     "date": "Fri, 11 Dec 2026 07:52:15 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Boxe: Fury-Joshua, le choc tant attendu entre deux géants sur le déclin",
+     "date": "Fri, 11 Dec 2026 07:51:55 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ligue des champions : Mbappé comme chez lui à Londres!",
      "date": "Thu, 10 Dec 2026 17:27:45 GMT",
@@ -34,22 +44,12 @@
      "title": "Ligue des champions: le Real Madrid déchaîné face à Arsenal, Lens enchante le stade Bollaert",
      "date": "Wed, 09 Dec 2026 22:02:34 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Le PSG mis en examen dans l'affaire dite des «barbouzeries» autour du club",
-     "date": "Wed, 09 Dec 2026 17:30:41 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ligue des champions: Barcelone passe en tête, le Bayern s'effondre à domicile",
-     "date": "Wed, 09 Dec 2026 16:55:41 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-11T00:00:04.202Z",
+   "updated": "2026-12-11T14:55:58.619Z",
    "items": [
     {
      "title": "Angola: le MPLA, parti au pouvoir, désigne Manuel Homem comme candidat à la présidentielle de 2027",
@@ -62,41 +62,51 @@
      "source": "RFI"
     },
     {
+     "title": "Le FRN annonce avoir été reçu par le président burundais Évariste Ndayishimiye",
+     "date": "Fri, 11 Dec 2026 02:54:43 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: après la mort de deux joueurs, les autorités veulent des moyens médicaux dans les stades",
+     "date": "Fri, 11 Dec 2026 13:28:54 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "France: à son procès, Vincent Bolloré nie toute corruption dans l'affaire des «ports africains»",
      "date": "Thu, 10 Dec 2026 20:38:26 GMT",
      "source": "RFI"
     },
     {
-     "title": "Visas: quels sont les pays africains les plus ouverts?",
-     "date": "Thu, 10 Dec 2026 21:14:30 GMT",
+     "title": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
+     "date": "Fri, 11 Dec 2026 05:17:36 GMT",
      "source": "RFI"
     },
     {
-     "title": "Soudan: le général Hemedti, chef des FSR, défend son action dans une rare interview",
-     "date": "Thu, 10 Dec 2026 14:58:44 GMT",
+     "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+     "date": "Fri, 11 Dec 2026 07:52:15 GMT",
      "source": "RFI"
     },
     {
-     "title": "Soudan: les États-Unis accentuent la pression sur les belligérants",
-     "date": "Thu, 10 Dec 2026 15:53:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Soudan du Sud: une structure unique prodigue des soins palliatifs à Malakal",
-     "date": "Thu, 10 Dec 2026 23:02:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Cameroun: le cacao face au règlement anti-déforestation de l'UE",
-     "date": "Thu, 10 Dec 2026 23:01:12 GMT",
+     "title": "Le FMI met la pression sur le Sénégal sur le vote de son budget 2027 pour débloquer son prêt",
+     "date": "Fri, 11 Dec 2026 13:36:50 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-11T00:00:04.202Z",
+   "updated": "2026-12-11T14:55:58.619Z",
    "items": [
+    {
+     "title": "À la Une: Gadi Eisenkot, le nouveau Premier ministre israélien, est très attendu",
+     "date": "Fri, 11 Dec 2026 08:44:59 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Femmes : l’argent gagné suffit-il à être libre",
+     "date": "Fri, 11 Dec 2026 06:00:12 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
      "date": "Thu, 10 Dec 2026 15:40:56 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "L'élection de Scott Colom dans le Mississippi, une nouvelle victoire pour les droits civiques",
      "date": "Wed, 09 Dec 2026 17:00:13 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RSF: «Si on a eu des années aussi meurtrières, c'est à cause des forces armées israéliennes» entre 2023 et 2025",
-     "date": "Wed, 09 Dec 2026 16:23:18 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Lucas Philippe: «Les notices argent sont un outil au service de la lutte contre le crime organisé»",
-     "date": "Wed, 09 Dec 2026 16:17:22 GMT",
      "source": "RFI"
     }
    ]

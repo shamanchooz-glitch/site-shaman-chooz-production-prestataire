@@ -1,10 +1,35 @@
 {
- "updated": "2026-12-12T07:39:30.854Z",
+ "updated": "2026-12-12T23:59:17.169Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-12T07:39:30.854Z",
+   "updated": "2026-12-12T23:59:17.169Z",
    "items": [
+    {
+     "title": "Football: Manchester City et Chelsea se quittent sur un match nul spectaculaire, Liverpool freiné par Leeds",
+     "date": "Sat, 12 Dec 2026 20:45:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue 1: le PSG remporte le derby parisien face au PFC",
+     "date": "Sat, 12 Dec 2026 18:24:58 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Boxe: Joshua s’impose aux points face à Fury, Bakola dompte Wilder par KO",
+     "date": "Sat, 12 Dec 2026 15:51:32 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Euro, CAN, Mondial : le handball à l’heure des grands rendez-vous",
+     "date": "Sat, 12 Dec 2026 09:00:12 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L'OL, l'OM, la Ligue 1 et le métier d'entraîneur, l'ex-international français Jean-Alain Boumsong se livre",
+     "date": "Sat, 12 Dec 2026 08:37:08 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Boxe: Anthony Joshua bat son rival Tyson Fury aux points par décision majoritaire",
      "date": "Sat, 12 Dec 2026 04:06:52 GMT",
@@ -19,41 +44,41 @@
      "title": "Le Café des Sports : le Real Madrid est sur une bonne dynamique",
      "date": "Fri, 11 Dec 2026 17:39:38 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
-     "date": "Fri, 11 Dec 2026 07:52:15 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Boxe: Fury-Joshua, le choc tant attendu entre deux géants sur le déclin",
-     "date": "Fri, 11 Dec 2026 07:51:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ligue des champions : Mbappé comme chez lui à Londres!",
-     "date": "Thu, 10 Dec 2026 17:27:45 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Mondial U17: battue par l’Italie, la France jouera la troisième place face au Sénégal",
-     "date": "Thu, 10 Dec 2026 17:09:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Football: le PSG mis en examen à son tour dans l'affaire dite des «barbouzeries»",
-     "date": "Thu, 10 Dec 2026 11:19:31 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-12T07:39:30.854Z",
+   "updated": "2026-12-12T23:59:17.169Z",
    "items": [
+    {
+     "title": "Football: le Mamelodi Sundowns affrontera le PSG en finale de la Coupe intercontinentale",
+     "date": "Sat, 12 Dec 2026 20:17:52 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Angola: premier test de popularité pour Manuel Homem, candidat du parti au pouvoir à la présidence",
+     "date": "Sat, 12 Dec 2026 19:38:41 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice",
      "date": "Fri, 11 Dec 2026 22:26:56 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Libertés civiques: en Afrique de l’Est, la répression fait école",
+     "date": "Sat, 12 Dec 2026 07:59:18 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Norbert Zongo, deux fois assassiné",
+     "date": "Sat, 12 Dec 2026 10:28:03 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L'OL, l'OM, la Ligue 1 et le métier d'entraîneur, l'ex-international français Jean-Alain Boumsong se livre",
+     "date": "Sat, 12 Dec 2026 08:37:08 GMT",
      "source": "RFI"
     },
     {
@@ -65,38 +90,23 @@
      "title": "L'impact des essais nucléaires français dans le Sahara algérien: «Il faut passer à l'action»",
      "date": "Sat, 12 Dec 2026 06:16:33 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Côte d'Ivoire: grève des agents des collectivités territoriales",
-     "date": "Sat, 12 Dec 2026 05:33:34 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
-     "date": "Sat, 12 Dec 2026 04:09:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le Nigeria confirme la présence de navires européens et américains dans le golfe de Guinée",
-     "date": "Sat, 12 Dec 2026 03:50:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Éthiopie: le débat sur les féminicides relancé après le meurtre de Firehiwot Gesese",
-     "date": "Sat, 12 Dec 2026 03:45:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Tchad: les évêques appellent à une «véritable cohésion sociale» face aux violences",
-     "date": "Fri, 11 Dec 2026 23:25:56 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-12T07:39:30.854Z",
+   "updated": "2026-12-12T23:59:17.169Z",
    "items": [
+    {
+     "title": "Fin du traité de partage des eaux du Gange: «Pas évident que l'Inde joue de sa suprématie sur le Bangladesh»",
+     "date": "Sat, 12 Dec 2026 14:07:03 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: des frappes russes meurtrières en Ukraine avant une possible trêve",
+     "date": "Sat, 12 Dec 2026 08:28:36 GMT",
+     "source": "RFI"
+    },
     {
      "title": "De la Suisse au Canada, tour d'actualité des médias francophones",
      "date": "Sat, 12 Dec 2026 07:14:37 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Livre: «Qui contrôle la mer contrôle le monde?», se demande l'économiste et historien Arnaud Orain",
      "date": "Fri, 11 Dec 2026 23:01:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Royaume-Uni : la Britannique Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
-     "date": "Fri, 11 Dec 2026 22:39:48 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
-     "date": "Fri, 11 Dec 2026 22:12:42 GMT",
      "source": "RFI"
     }
    ]

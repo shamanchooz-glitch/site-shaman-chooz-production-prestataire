@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-11T14:55:58.619Z",
+ "updated": "2026-12-12T07:39:30.854Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-11T14:55:58.619Z",
+   "updated": "2026-12-12T07:39:30.854Z",
    "items": [
+    {
+     "title": "Boxe: Anthony Joshua bat son rival Tyson Fury aux points par décision majoritaire",
+     "date": "Sat, 12 Dec 2026 04:06:52 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Mondial féminin 2027: la France affrontera l'Islande, la Jamaïque et le Cameroun selon le tirage au sort",
+     "date": "Fri, 11 Dec 2026 17:40:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Le Café des Sports : le Real Madrid est sur une bonne dynamique",
+     "date": "Fri, 11 Dec 2026 17:39:38 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
      "date": "Fri, 11 Dec 2026 07:52:15 GMT",
@@ -29,112 +44,97 @@
      "title": "Football: le PSG mis en examen à son tour dans l'affaire dite des «barbouzeries»",
      "date": "Thu, 10 Dec 2026 11:19:31 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Foot: pourquoi la Ligue 1 rapporte beaucoup moins que les grands championnats européens?",
-     "date": "Thu, 10 Dec 2026 09:53:05 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Fléchettes: Thibault Tricole, le Français qui défie l’hégémonie anglo-saxonne",
-     "date": "Thu, 10 Dec 2026 09:45:56 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ligue des champions: le Real Madrid déchaîné face à Arsenal, Lens enchante le stade Bollaert",
-     "date": "Wed, 09 Dec 2026 22:02:34 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-11T14:55:58.619Z",
+   "updated": "2026-12-12T07:39:30.854Z",
    "items": [
     {
-     "title": "Angola: le MPLA, parti au pouvoir, désigne Manuel Homem comme candidat à la présidentielle de 2027",
-     "date": "Thu, 10 Dec 2026 18:16:53 GMT",
+     "title": "Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice",
+     "date": "Fri, 11 Dec 2026 22:26:56 GMT",
      "source": "RFI"
     },
     {
-     "title": "La police espagnole pointe l'implication du Maroc dans la crise migratoire de Ceuta",
-     "date": "Thu, 10 Dec 2026 20:20:21 GMT",
+     "title": "Épidémie d'Ebola en RDC: faire face à la méfiance des communautés locales",
+     "date": "Sat, 12 Dec 2026 07:07:37 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le FRN annonce avoir été reçu par le président burundais Évariste Ndayishimiye",
-     "date": "Fri, 11 Dec 2026 02:54:43 GMT",
+     "title": "L'impact des essais nucléaires français dans le Sahara algérien: «Il faut passer à l'action»",
+     "date": "Sat, 12 Dec 2026 06:16:33 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: après la mort de deux joueurs, les autorités veulent des moyens médicaux dans les stades",
-     "date": "Fri, 11 Dec 2026 13:28:54 GMT",
+     "title": "Côte d'Ivoire: grève des agents des collectivités territoriales",
+     "date": "Sat, 12 Dec 2026 05:33:34 GMT",
      "source": "RFI"
     },
     {
-     "title": "France: à son procès, Vincent Bolloré nie toute corruption dans l'affaire des «ports africains»",
-     "date": "Thu, 10 Dec 2026 20:38:26 GMT",
+     "title": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
+     "date": "Sat, 12 Dec 2026 04:09:03 GMT",
      "source": "RFI"
     },
     {
-     "title": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
-     "date": "Fri, 11 Dec 2026 05:17:36 GMT",
+     "title": "Le Nigeria confirme la présence de navires européens et américains dans le golfe de Guinée",
+     "date": "Sat, 12 Dec 2026 03:50:12 GMT",
      "source": "RFI"
     },
     {
-     "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
-     "date": "Fri, 11 Dec 2026 07:52:15 GMT",
+     "title": "Éthiopie: le débat sur les féminicides relancé après le meurtre de Firehiwot Gesese",
+     "date": "Sat, 12 Dec 2026 03:45:12 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le FMI met la pression sur le Sénégal sur le vote de son budget 2027 pour débloquer son prêt",
-     "date": "Fri, 11 Dec 2026 13:36:50 GMT",
+     "title": "Tchad: les évêques appellent à une «véritable cohésion sociale» face aux violences",
+     "date": "Fri, 11 Dec 2026 23:25:56 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-11T14:55:58.619Z",
+   "updated": "2026-12-12T07:39:30.854Z",
    "items": [
     {
-     "title": "À la Une: Gadi Eisenkot, le nouveau Premier ministre israélien, est très attendu",
-     "date": "Fri, 11 Dec 2026 08:44:59 GMT",
+     "title": "De la Suisse au Canada, tour d'actualité des médias francophones",
+     "date": "Sat, 12 Dec 2026 07:14:37 GMT",
      "source": "RFI"
     },
     {
-     "title": "Femmes : l’argent gagné suffit-il à être libre",
-     "date": "Fri, 11 Dec 2026 06:00:12 GMT",
+     "title": "La mosaïque des identités tunisiennes",
+     "date": "Sat, 12 Dec 2026 06:00:18 GMT",
      "source": "RFI"
     },
     {
-     "title": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
-     "date": "Thu, 10 Dec 2026 15:40:56 GMT",
+     "title": "Avec «Le bureau des audacieuses», Mélanie Sadler met les femmes à la Une",
+     "date": "Sat, 12 Dec 2026 06:00:17 GMT",
      "source": "RFI"
     },
     {
-     "title": "A la Une: l’hommage à Ginette Kolinka",
-     "date": "Thu, 10 Dec 2026 08:39:07 GMT",
+     "title": "«Le supplément du samedi» du 12 décembre 2026",
+     "date": "Sat, 12 Dec 2026 06:00:15 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le Zouglou, plus qu'un genre musical en Côte d'Ivoire, une identité",
-     "date": "Thu, 10 Dec 2026 06:00:12 GMT",
+     "title": "Comment se reconstruire en expatriation quand on ne travaille plus?",
+     "date": "Fri, 11 Dec 2026 23:09:12 GMT",
      "source": "RFI"
     },
     {
-     "title": "Criminalité : « Interpol va monter en puissance », affirme son président Lucas Philippe",
-     "date": "Wed, 09 Dec 2026 20:52:35 GMT",
+     "title": "Livre: «Qui contrôle la mer contrôle le monde?», se demande l'économiste et historien Arnaud Orain",
+     "date": "Fri, 11 Dec 2026 23:01:12 GMT",
      "source": "RFI"
     },
     {
-     "title": "Un artiste peut-il s’approprier toutes les histoires?",
-     "date": "Wed, 09 Dec 2026 19:32:19 GMT",
+     "title": "Royaume-Uni : la Britannique Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
+     "date": "Fri, 11 Dec 2026 22:39:48 GMT",
      "source": "RFI"
     },
     {
-     "title": "L'élection de Scott Colom dans le Mississippi, une nouvelle victoire pour les droits civiques",
-     "date": "Wed, 09 Dec 2026 17:00:13 GMT",
+     "title": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+     "date": "Fri, 11 Dec 2026 22:12:42 GMT",
      "source": "RFI"
     }
    ]

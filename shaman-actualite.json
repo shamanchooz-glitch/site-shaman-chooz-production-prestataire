@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-13T13:15:48.773Z",
+ "updated": "2026-12-14T04:59:31.702Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-13T13:15:48.773Z",
+   "updated": "2026-12-14T04:59:31.702Z",
    "items": [
+    {
+     "title": "Mondial U17: l’Italie s’offre le titre face à l’Espagne",
+     "date": "Sun, 13 Dec 2026 18:53:00 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
+     "date": "Sun, 13 Dec 2026 17:32:50 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Imane Khelif : entretien exceptionnel avec la championne olympique algérienne",
      "date": "Sun, 13 Dec 2026 09:00:11 GMT",
@@ -34,69 +44,69 @@
      "title": "L'OL, l'OM, la Ligue 1 et le métier d'entraîneur, l'ex-international français Jean-Alain Boumsong se livre",
      "date": "Sat, 12 Dec 2026 08:37:08 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Boxe: Anthony Joshua bat son rival Tyson Fury aux points par décision majoritaire",
-     "date": "Sat, 12 Dec 2026 04:06:52 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Mondial féminin 2027: la France affrontera l'Islande, la Jamaïque et le Cameroun selon le tirage au sort",
-     "date": "Fri, 11 Dec 2026 17:40:07 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-13T13:15:48.773Z",
+   "updated": "2026-12-14T04:59:31.702Z",
    "items": [
     {
-     "title": "Les dirigeants de la Cédéao se retrouvent à Abuja pour la 70e session ordinaire de l'organisation",
-     "date": "Sun, 13 Dec 2026 03:58:55 GMT",
+     "title": "Présidentielle au Nigeria: l'opposition dénonce une «tentative d'assassinat» contre son candidat, Atiku Abubakar",
+     "date": "Sun, 13 Dec 2026 22:59:14 GMT",
      "source": "RFI"
     },
     {
-     "title": "Gabon: la hausse du prix des carburants au 1er janvier inquiète les transporteurs et les consommateurs",
-     "date": "Sun, 13 Dec 2026 11:25:50 GMT",
+     "title": "Madagascar: l'ex-président Andry Rajoelina conteste les poursuites engagées à son encontre",
+     "date": "Mon, 14 Dec 2026 04:02:43 GMT",
      "source": "RFI"
     },
     {
-     "title": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
-     "date": "Sun, 13 Dec 2026 03:59:26 GMT",
+     "title": "Le PAM, la FAO et la Croix-Rouge internationale s'inquiètent d'un risque de famine en Afrique de l'Est",
+     "date": "Mon, 14 Dec 2026 04:03:16 GMT",
      "source": "RFI"
     },
     {
-     "title": "Algérie: les États-Unis étudient le renforcement de leur implantation dans le secteur des hydrocarbures",
-     "date": "Sun, 13 Dec 2026 10:36:26 GMT",
+     "title": "Hongrie: la justice enquête sur le déploiement avorté de soldats au Tchad en 2023",
+     "date": "Mon, 14 Dec 2026 04:02:57 GMT",
      "source": "RFI"
     },
     {
-     "title": "Centrafrique: une ONG alerte sur le mauvais état des droits humains dans le pays",
-     "date": "Sun, 13 Dec 2026 11:30:21 GMT",
+     "title": "La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique",
+     "date": "Sun, 13 Dec 2026 19:59:24 GMT",
      "source": "RFI"
     },
     {
-     "title": "Sénégal: le député du Pastef Cheikh Bara Ndiaye placé en garde à vue",
-     "date": "Sun, 13 Dec 2026 04:00:28 GMT",
+     "title": "En Namibie, les plus pauvres sont les premiers touchés par la sécheresse [1/2]",
+     "date": "Sun, 13 Dec 2026 23:08:28 GMT",
      "source": "RFI"
     },
     {
-     "title": "Tunisie: une ONG dénonce la «torture invisible» des personnes fichées S",
-     "date": "Sun, 13 Dec 2026 08:33:55 GMT",
+     "title": "Maket, la plateforme sénégalaise de seconde main qui mise sur la mode africaine",
+     "date": "Sun, 13 Dec 2026 19:38:15 GMT",
      "source": "RFI"
     },
     {
-     "title": "Côte d'Ivoire: à Yopougon, des organisations féministes réclament une législation contre les féminicides",
-     "date": "Sun, 13 Dec 2026 07:08:24 GMT",
+     "title": "Le secteur aérien africain en forte croissance en 2026, mais peu rentable",
+     "date": "Sun, 13 Dec 2026 23:34:09 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-13T13:15:48.773Z",
+   "updated": "2026-12-14T04:59:31.702Z",
    "items": [
+    {
+     "title": "Pourquoi les compagnies minières hésitent à investir à long terme",
+     "date": "Sun, 13 Dec 2026 23:45:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza",
+     "date": "Sun, 13 Dec 2026 14:26:55 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Haïti: «Il y a une sorte de rupture du contrat de confiance entre le peuple et le pouvoir»",
      "date": "Sun, 13 Dec 2026 13:06:19 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Comprendre les religions à partir de l'Afrique",
      "date": "Sun, 13 Dec 2026 06:00:16 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le photoreporter Didier Lefèvre, prendre le temps de raconter l’humanité",
-     "date": "Sun, 13 Dec 2026 06:00:15 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Le supplément du dimanche» du 13 décembre 2026",
-     "date": "Sun, 13 Dec 2026 06:00:14 GMT",
      "source": "RFI"
     }
    ]

@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-14T22:24:38.114Z",
+ "updated": "2026-12-15T16:43:22.412Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-14T22:24:38.114Z",
+   "updated": "2026-12-15T16:43:22.412Z",
    "items": [
+    {
+     "title": "Ligue 1: Walid Regragui a «beaucoup d'énergie à donner» à Rennes",
+     "date": "Tue, 15 Dec 2026 14:10:31 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "NBA: Boston détrône Philadelphie en tête de la Conférence Est",
+     "date": "Tue, 15 Dec 2026 07:33:53 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ligue 1: Malgré les contraintes, l'OM est au rendez-vous",
      "date": "Mon, 14 Dec 2026 15:45:41 GMT",
@@ -34,71 +44,81 @@
      "title": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
      "date": "Sun, 13 Dec 2026 17:32:50 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Imane Khelif : entretien exceptionnel avec la championne olympique algérienne",
-     "date": "Sun, 13 Dec 2026 09:00:11 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Football: Manchester City et Chelsea se quittent sur un match nul spectaculaire, Liverpool freiné par Leeds",
-     "date": "Sat, 12 Dec 2026 20:45:13 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-14T22:24:38.114Z",
+   "updated": "2026-12-15T16:43:22.412Z",
    "items": [
     {
-     "title": "Procès Bolloré: le milliardaire s'explique sur le recrutement du demi-frère de Faure Gnassingbé",
-     "date": "Mon, 14 Dec 2026 20:16:51 GMT",
+     "title": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort»",
+     "date": "Tue, 15 Dec 2026 14:46:20 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
-     "date": "Mon, 14 Dec 2026 14:51:28 GMT",
+     "title": "Afrique du Sud: trois personnes soupçonnées d'avoir proposé de l'argent pour la libération de Kemi Seba ont été arrêtées",
+     "date": "Tue, 15 Dec 2026 11:55:10 GMT",
      "source": "RFI"
     },
     {
-     "title": "Sénégal: le député du Pastef Cheikh Bara Ndiaye libéré, à la demande de l'Assemblée nationale",
-     "date": "Mon, 14 Dec 2026 21:38:03 GMT",
+     "title": "Rwanda: une cadre rwandaise récemment sanctionnée par l'Union européenne nommée ministre",
+     "date": "Tue, 15 Dec 2026 13:34:59 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: dans son discours à la nation, Félix Tshisekedi dénonce le FRN et tend la main à l'opposition",
-     "date": "Mon, 14 Dec 2026 21:11:32 GMT",
+     "title": "Au Niger, la communauté Mahamid dans le collimateur de Niamey, cherche l'exil dans les pays voisins",
+     "date": "Tue, 15 Dec 2026 13:46:13 GMT",
      "source": "RFI"
     },
     {
-     "title": "Meurtre de Norbert Zongo: «Le procès sera l'occasion de réhabiliter son combat contre l'impunité»",
-     "date": "Mon, 14 Dec 2026 15:55:39 GMT",
+     "title": "Mali: les enseignants-chercheurs en grève, soutenir la Transition ne suffit pas",
+     "date": "Tue, 15 Dec 2026 16:02:38 GMT",
      "source": "RFI"
     },
     {
-     "title": "Tunisie: les Journées cinématographiques de Carthage fêtent le centenaire de la naissance de Youssef Chahine",
-     "date": "Mon, 14 Dec 2026 14:40:54 GMT",
+     "title": "Expulsion des Mahamid du Niger: «On est en train de créer une crise supplémentaire»",
+     "date": "Tue, 15 Dec 2026 15:27:53 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: à Bukavu, l'effondrement d'un immeuble fait plusieurs morts",
-     "date": "Mon, 14 Dec 2026 13:35:14 GMT",
+     "title": "Mauritanie: la police disperse une manifestation contre «l’arrestation arbitraire» de militants",
+     "date": "Tue, 15 Dec 2026 11:40:46 GMT",
      "source": "RFI"
     },
     {
-     "title": "Sénégal: à Dakar, les usagers des transports en commun paient les pots cassés de la grève",
-     "date": "Mon, 14 Dec 2026 13:00:51 GMT",
+     "title": "Les antennes et supports numériques de RFI perturbés par d'importants problèmes techniques",
+     "date": "Tue, 15 Dec 2026 13:07:35 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-14T22:24:38.114Z",
+   "updated": "2026-12-15T16:43:22.412Z",
    "items": [
     {
-     "title": "L’énergie nucléaire est-elle compatible avec le changement climatique ?",
+     "title": "Marzieh Hamidi: «Si les talibans viennent à Paris, ce sera la fin des valeurs de la France»",
+     "date": "Tue, 15 Dec 2026 13:19:20 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: l’ombre de Poutine au G20 de Miami",
+     "date": "Tue, 15 Dec 2026 09:08:46 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Au G20 de Miami, les Européens font front face à Vladimir Poutine",
+     "date": "Tue, 15 Dec 2026 07:10:22 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Les États-Unis, leaders mondiaux incontestés de la pistache",
+     "date": "Mon, 14 Dec 2026 23:02:12 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L’énergie nucléaire est-elle compatible avec le changement climatique?",
      "date": "Mon, 14 Dec 2026 20:33:06 GMT",
      "source": "RFI"
     },
@@ -115,26 +135,6 @@
     {
      "title": "Au Liban, le bras de fer entre le Hezbollah et le gouvernement ravive les craintes d’un affrontement armé",
      "date": "Mon, 14 Dec 2026 12:45:24 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Jean-Louis Bourlanges: «Donald Trump est passé du côté noir de la force dans l'affaire ukrainienne»",
-     "date": "Mon, 14 Dec 2026 08:00:25 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: le G20 en Floride, pour quoi faire?",
-     "date": "Mon, 14 Dec 2026 07:39:01 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Baisse du couple, du désir et déclin de la natalité: comment comprendre ces nouvelles tendances?",
-     "date": "Mon, 14 Dec 2026 06:00:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Pourquoi les compagnies minières hésitent à investir à long terme",
-     "date": "Sun, 13 Dec 2026 23:45:13 GMT",
      "source": "RFI"
     }
    ]

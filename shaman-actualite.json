@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-15T16:43:22.412Z",
+ "updated": "2026-12-16T08:00:00.518Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-15T16:43:22.412Z",
+   "updated": "2026-12-16T08:00:00.518Z",
    "items": [
+    {
+     "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
+     "date": "Tue, 15 Dec 2026 22:45:52 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Le FC Barcelone déroule en Liga, porté par son extraordinaire buteur Raphinha",
+     "date": "Tue, 15 Dec 2026 17:48:10 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ligue 1: Walid Regragui a «beaucoup d'énergie à donner» à Rennes",
      "date": "Tue, 15 Dec 2026 14:10:31 GMT",
@@ -34,69 +44,79 @@
      "title": "«L’Algérie, c’est le cœur, et Paris, c’est l’histoire»: la boxeuse Imane Khelif se confie avant ses débuts professionnels",
      "date": "Mon, 14 Dec 2026 07:28:05 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Mondial U17: l’Italie s’offre le titre face à l’Espagne",
-     "date": "Sun, 13 Dec 2026 18:53:00 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
-     "date": "Sun, 13 Dec 2026 17:32:50 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-15T16:43:22.412Z",
+   "updated": "2026-12-16T08:00:00.518Z",
    "items": [
     {
-     "title": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort»",
-     "date": "Tue, 15 Dec 2026 14:46:20 GMT",
+     "title": "Centrafrique: le pays a été «une sorte de laboratoire des techniques de manipulation informationnelle»",
+     "date": "Wed, 16 Dec 2026 06:15:03 GMT",
      "source": "RFI"
     },
     {
-     "title": "Afrique du Sud: trois personnes soupçonnées d'avoir proposé de l'argent pour la libération de Kemi Seba ont été arrêtées",
-     "date": "Tue, 15 Dec 2026 11:55:10 GMT",
+     "title": "RDC-Belgique: questions autour des perquisitions dans le cercle familial du président Tshisekedi",
+     "date": "Tue, 15 Dec 2026 20:47:05 GMT",
      "source": "RFI"
     },
     {
-     "title": "Rwanda: une cadre rwandaise récemment sanctionnée par l'Union européenne nommée ministre",
-     "date": "Tue, 15 Dec 2026 13:34:59 GMT",
+     "title": "Du Sénégal à l’Afrique du Sud, les démarches se multiplient pour tenter de faciliter le dialogue politique en RDC",
+     "date": "Wed, 16 Dec 2026 04:06:31 GMT",
      "source": "RFI"
     },
     {
-     "title": "Au Niger, la communauté Mahamid dans le collimateur de Niamey, cherche l'exil dans les pays voisins",
-     "date": "Tue, 15 Dec 2026 13:46:13 GMT",
+     "title": "Sénégal: les salariés des JOJ lancent une pétition pour protester contre le non-paiement de leur salaire de novembre",
+     "date": "Wed, 16 Dec 2026 04:06:03 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mali: les enseignants-chercheurs en grève, soutenir la Transition ne suffit pas",
-     "date": "Tue, 15 Dec 2026 16:02:38 GMT",
+     "title": "Le logiciel espion qui piste les recrues africaines de la Russie jusqu’au front",
+     "date": "Wed, 16 Dec 2026 05:59:04 GMT",
      "source": "RFI"
     },
     {
-     "title": "Expulsion des Mahamid du Niger: «On est en train de créer une crise supplémentaire»",
-     "date": "Tue, 15 Dec 2026 15:27:53 GMT",
+     "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
+     "date": "Tue, 15 Dec 2026 22:45:52 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mauritanie: la police disperse une manifestation contre «l’arrestation arbitraire» de militants",
-     "date": "Tue, 15 Dec 2026 11:40:46 GMT",
+     "title": "Éthiopie: dans les zones rurales occupées par les combattants Fano, une vie rythmée par la peur [1/2]",
+     "date": "Tue, 15 Dec 2026 23:25:18 GMT",
      "source": "RFI"
     },
     {
-     "title": "Les antennes et supports numériques de RFI perturbés par d'importants problèmes techniques",
-     "date": "Tue, 15 Dec 2026 13:07:35 GMT",
+     "title": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
+     "date": "Tue, 15 Dec 2026 18:02:52 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-15T16:43:22.412Z",
+   "updated": "2026-12-16T08:00:00.518Z",
    "items": [
+    {
+     "title": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
+     "date": "Wed, 16 Dec 2026 06:42:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Cyberattaques, Piratages en ligne et déstabilisations : comment s'en protéger",
+     "date": "Wed, 16 Dec 2026 06:00:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Street art: «Pour Banksy, une œuvre est belle parce qu'elle est politique»",
+     "date": "Tue, 15 Dec 2026 23:02:12 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Lana Nusseibeh, la candidate qui divise l'ONU",
+     "date": "Tue, 15 Dec 2026 19:23:53 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Marzieh Hamidi: «Si les talibans viennent à Paris, ce sera la fin des valeurs de la France»",
      "date": "Tue, 15 Dec 2026 13:19:20 GMT",
@@ -115,26 +135,6 @@
     {
      "title": "Les États-Unis, leaders mondiaux incontestés de la pistache",
      "date": "Mon, 14 Dec 2026 23:02:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "L’énergie nucléaire est-elle compatible avec le changement climatique?",
-     "date": "Mon, 14 Dec 2026 20:33:06 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sommet du G20 et terres rares: «Ces dernières années, la Maison Blanche a fortement relancé ses initiatives»",
-     "date": "Mon, 14 Dec 2026 17:31:24 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Colère lycéenne: le réveil de la GenZ française",
-     "date": "Mon, 14 Dec 2026 16:03:22 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Au Liban, le bras de fer entre le Hezbollah et le gouvernement ravive les craintes d’un affrontement armé",
-     "date": "Mon, 14 Dec 2026 12:45:24 GMT",
      "source": "RFI"
     }
    ]

@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-16T08:00:00.518Z",
+ "updated": "2026-12-16T18:53:17.572Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-16T08:00:00.518Z",
+   "updated": "2026-12-16T18:53:17.572Z",
    "items": [
+    {
+     "title": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
+     "date": "Wed, 16 Dec 2026 17:56:17 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La Premier League est-elle encore aussi passionnante?",
+     "date": "Wed, 16 Dec 2026 17:00:48 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Cyclisme: retour à la tradition avec le contre-la-montre du col d'Eze en 2027 sur Paris-Nice",
+     "date": "Wed, 16 Dec 2026 13:26:49 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
      "date": "Tue, 15 Dec 2026 22:45:52 GMT",
@@ -29,28 +44,43 @@
      "title": "Ligue 1: Malgré les contraintes, l'OM est au rendez-vous",
      "date": "Mon, 14 Dec 2026 15:45:41 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "F1: Ferrari tourne la page Frédéric Vasseur",
-     "date": "Mon, 14 Dec 2026 12:25:57 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Football: l'ex-sélectionneur marocain Walid Regragui nommé entraîneur de Rennes",
-     "date": "Mon, 14 Dec 2026 09:50:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«L’Algérie, c’est le cœur, et Paris, c’est l’histoire»: la boxeuse Imane Khelif se confie avant ses débuts professionnels",
-     "date": "Mon, 14 Dec 2026 07:28:05 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-16T08:00:00.518Z",
+   "updated": "2026-12-16T18:53:17.572Z",
    "items": [
+    {
+     "title": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
+     "date": "Wed, 16 Dec 2026 17:59:38 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Centrafrique: trois accusés écopent de peines de 30 à 40 ans de prison dans l'affaire dite «Guen»",
+     "date": "Wed, 16 Dec 2026 15:08:20 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
+     "date": "Wed, 16 Dec 2026 17:56:17 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: le pessimisme des Congolais n'efface pas la popularité de Félix Tshisekedi, selon un sondage",
+     "date": "Wed, 16 Dec 2026 14:36:10 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
+     "date": "Wed, 16 Dec 2026 13:33:17 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Soudan: les pays du G7 s’inquiètent de la présence de troupes à la frontière éthiopienne",
+     "date": "Wed, 16 Dec 2026 16:03:45 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Centrafrique: le pays a été «une sorte de laboratoire des techniques de manipulation informationnelle»",
      "date": "Wed, 16 Dec 2026 06:15:03 GMT",
@@ -60,81 +90,51 @@
      "title": "RDC-Belgique: questions autour des perquisitions dans le cercle familial du président Tshisekedi",
      "date": "Tue, 15 Dec 2026 20:47:05 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Du Sénégal à l’Afrique du Sud, les démarches se multiplient pour tenter de faciliter le dialogue politique en RDC",
-     "date": "Wed, 16 Dec 2026 04:06:31 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: les salariés des JOJ lancent une pétition pour protester contre le non-paiement de leur salaire de novembre",
-     "date": "Wed, 16 Dec 2026 04:06:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le logiciel espion qui piste les recrues africaines de la Russie jusqu’au front",
-     "date": "Wed, 16 Dec 2026 05:59:04 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
-     "date": "Tue, 15 Dec 2026 22:45:52 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Éthiopie: dans les zones rurales occupées par les combattants Fano, une vie rythmée par la peur [1/2]",
-     "date": "Tue, 15 Dec 2026 23:25:18 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
-     "date": "Tue, 15 Dec 2026 18:02:52 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-16T08:00:00.518Z",
+   "updated": "2026-12-16T18:53:17.572Z",
    "items": [
+    {
+     "title": "L’enjeu de la guerre hybride est-il suffisamment pris au sérieux?",
+     "date": "Wed, 16 Dec 2026 16:56:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Erwan Rolland: défendre l'armée face aux menaces numériques",
+     "date": "Wed, 16 Dec 2026 16:53:46 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Israël change de ton, l’Europe attend des actes",
+     "date": "Wed, 16 Dec 2026 12:12:44 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Acteurs, méthodes, cibles: journée spéciale «guerre hybride» sur RFI",
+     "date": "Wed, 16 Dec 2026 10:52:06 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Émission spéciale - Guerre hybride : nous répondons à toutes vos questions",
+     "date": "Wed, 16 Dec 2026 08:43:47 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
      "date": "Wed, 16 Dec 2026 06:42:07 GMT",
      "source": "RFI"
     },
     {
-     "title": "Cyberattaques, Piratages en ligne et déstabilisations : comment s'en protéger",
+     "title": "Cyberattaques, piratages en ligne et déstabilisations : comment s'en protéger",
      "date": "Wed, 16 Dec 2026 06:00:13 GMT",
      "source": "RFI"
     },
     {
      "title": "Street art: «Pour Banksy, une œuvre est belle parce qu'elle est politique»",
      "date": "Tue, 15 Dec 2026 23:02:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Lana Nusseibeh, la candidate qui divise l'ONU",
-     "date": "Tue, 15 Dec 2026 19:23:53 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Marzieh Hamidi: «Si les talibans viennent à Paris, ce sera la fin des valeurs de la France»",
-     "date": "Tue, 15 Dec 2026 13:19:20 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: l’ombre de Poutine au G20 de Miami",
-     "date": "Tue, 15 Dec 2026 09:08:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Au G20 de Miami, les Européens font front face à Vladimir Poutine",
-     "date": "Tue, 15 Dec 2026 07:10:22 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Les États-Unis, leaders mondiaux incontestés de la pistache",
-     "date": "Mon, 14 Dec 2026 23:02:12 GMT",
      "source": "RFI"
     }
    ]

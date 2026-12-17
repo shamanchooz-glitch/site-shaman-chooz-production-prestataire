@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T00:54:16.211Z",
+ "updated": "2026-12-17T07:10:35.884Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-17T00:54:16.211Z",
+   "updated": "2026-12-17T07:10:35.884Z",
    "items": [
     {
      "title": "Coupe Intercontinentale de la FIFA : le PSG conserve son titre !",
@@ -49,54 +49,64 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-17T00:54:16.211Z",
+   "updated": "2026-12-17T07:10:35.884Z",
    "items": [
+    {
+     "title": "Des centaines de Congolais exposés à une radioactivité trop élevée",
+     "date": "Thu, 17 Dec 2026 04:59:38 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
      "date": "Wed, 16 Dec 2026 23:46:21 GMT",
      "source": "RFI"
     },
     {
-     "title": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
-     "date": "Wed, 16 Dec 2026 17:59:38 GMT",
+     "title": "Côte d'Ivoire: le gouvernement révèle les contours de la nouvelle architecture électorale",
+     "date": "Thu, 17 Dec 2026 03:45:02 GMT",
      "source": "RFI"
     },
     {
-     "title": "Centrafrique: trois accusés écopent de peines de 30 à 40 ans de prison dans l'affaire dite «Guen»",
-     "date": "Wed, 16 Dec 2026 15:08:20 GMT",
+     "title": "Madagascar: plusieurs institutions publiques et financières visées par une vague de cyberattaques",
+     "date": "Thu, 17 Dec 2026 03:44:46 GMT",
      "source": "RFI"
     },
     {
-     "title": "Éthiopie: à Lalibela, les ravages sanitaires et psychologiques du conflit avec les combattants Fano [2/2]",
-     "date": "Thu, 17 Dec 2026 00:21:31 GMT",
+     "title": "Kenya: la plateforme TikTok accusée d'être devenue un outil structurant du «marché de la violence politique»",
+     "date": "Thu, 17 Dec 2026 03:45:50 GMT",
      "source": "RFI"
     },
     {
-     "title": "Décarbonation du secteur maritime: la Namibie, terrain d'expérimentation de solutions",
-     "date": "Wed, 16 Dec 2026 23:59:54 GMT",
+     "title": "Baisse des financements publics: «L'aide au développement est moins impactée que l'aide humanitaire»",
+     "date": "Thu, 17 Dec 2026 06:15:11 GMT",
      "source": "RFI"
     },
     {
-     "title": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
-     "date": "Wed, 16 Dec 2026 17:56:17 GMT",
+     "title": "L’UE approuve une mission de sécurité au Sahel avec un déploiement initial en Mauritanie et au Tchad",
+     "date": "Thu, 17 Dec 2026 05:10:47 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: le pessimisme des Congolais n'efface pas la popularité de Félix Tshisekedi, selon un sondage",
-     "date": "Wed, 16 Dec 2026 14:36:10 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
-     "date": "Wed, 16 Dec 2026 13:33:17 GMT",
+     "title": "RDC: l'insalubrité et les maladies infectieuses, autres fléaux des zones de conflit",
+     "date": "Thu, 17 Dec 2026 06:34:43 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-17T00:54:16.211Z",
+   "updated": "2026-12-17T07:10:35.884Z",
    "items": [
+    {
+     "title": "Vers une normalisation du marché du pétrole en 2027?",
+     "date": "Thu, 17 Dec 2026 06:59:28 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Les entreprises ont-elles un problème avec le management ?",
+     "date": "Thu, 17 Dec 2026 06:00:37 GMT",
+     "source": "RFI"
+    },
     {
      "title": "L’enjeu de la guerre hybride est-il suffisamment pris au sérieux?",
      "date": "Wed, 16 Dec 2026 16:56:07 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
      "date": "Wed, 16 Dec 2026 06:42:07 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Cyberattaques, piratages en ligne et déstabilisations : comment s'en protéger",
-     "date": "Wed, 16 Dec 2026 06:00:13 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Street art: «Pour Banksy, une œuvre est belle parce qu'elle est politique»",
-     "date": "Tue, 15 Dec 2026 23:02:12 GMT",
      "source": "RFI"
     }
    ]

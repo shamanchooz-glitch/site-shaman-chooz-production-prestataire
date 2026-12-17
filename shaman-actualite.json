@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T19:41:38.210Z",
+ "updated": "2026-12-17T23:34:57.249Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-17T19:41:38.210Z",
+   "updated": "2026-12-17T23:34:57.249Z",
    "items": [
     {
      "title": "Le PSG encore titré, Luis Enrique toujours au sommet !",
@@ -49,8 +49,13 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-17T19:41:38.210Z",
+   "updated": "2026-12-17T23:34:57.249Z",
    "items": [
+    {
+     "title": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
+     "date": "Thu, 17 Dec 2026 21:35:44 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Des centaines de Congolais exposés à une radioactivité trop élevée",
      "date": "Thu, 17 Dec 2026 04:59:38 GMT",
@@ -67,6 +72,11 @@
      "source": "RFI"
     },
     {
+     "title": "Rwanda: Kigali attend «d'ici la mi-2027» les premiers migrants expulsés par cinq pays européens",
+     "date": "Thu, 17 Dec 2026 21:52:49 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Mali: l'armée affirme avoir libéré dix-huit otages chinois, opération ou rançon?",
      "date": "Thu, 17 Dec 2026 12:36:52 GMT",
      "source": "RFI"
@@ -80,23 +90,18 @@
      "title": "Handball: en Guinée, une qualification au Mondial, mais des entraînements sur un parking",
      "date": "Thu, 17 Dec 2026 16:04:58 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "À Johannesburg, la fierté des supporters des Sundowns malgré la défaite face au PSG",
-     "date": "Thu, 17 Dec 2026 14:20:56 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Liberté de la presse: l’Afrique de l’Est surreprésentée dans les détentions de journalistes sur le continent",
-     "date": "Thu, 17 Dec 2026 16:12:26 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-17T19:41:38.210Z",
+   "updated": "2026-12-17T23:34:57.249Z",
    "items": [
+    {
+     "title": "Y a-t-il un choc des générations?",
+     "date": "Thu, 17 Dec 2026 16:07:02 GMT",
+     "source": "RFI"
+    },
     {
      "title": "G20 de Trump : l’Ukraine au cœur des débats, mais absente du texte final?",
      "date": "Thu, 17 Dec 2026 10:10:36 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "Israël change de ton, l’Europe attend des actes",
      "date": "Wed, 16 Dec 2026 12:12:44 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Acteurs, méthodes, cibles: journée spéciale «guerre hybride» sur RFI",
-     "date": "Wed, 16 Dec 2026 10:52:06 GMT",
      "source": "RFI"
     }
    ]

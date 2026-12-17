@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-16T18:53:17.572Z",
+ "updated": "2026-12-17T00:54:16.211Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-16T18:53:17.572Z",
+   "updated": "2026-12-17T00:54:16.211Z",
    "items": [
+    {
+     "title": "Coupe Intercontinentale de la FIFA : le PSG conserve son titre !",
+     "date": "Wed, 16 Dec 2026 19:12:01 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
      "date": "Wed, 16 Dec 2026 17:56:17 GMT",
@@ -39,18 +44,18 @@
      "title": "NBA: Boston détrône Philadelphie en tête de la Conférence Est",
      "date": "Tue, 15 Dec 2026 07:33:53 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Ligue 1: Malgré les contraintes, l'OM est au rendez-vous",
-     "date": "Mon, 14 Dec 2026 15:45:41 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-16T18:53:17.572Z",
+   "updated": "2026-12-17T00:54:16.211Z",
    "items": [
+    {
+     "title": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
+     "date": "Wed, 16 Dec 2026 23:46:21 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
      "date": "Wed, 16 Dec 2026 17:59:38 GMT",
@@ -59,6 +64,16 @@
     {
      "title": "Centrafrique: trois accusés écopent de peines de 30 à 40 ans de prison dans l'affaire dite «Guen»",
      "date": "Wed, 16 Dec 2026 15:08:20 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Éthiopie: à Lalibela, les ravages sanitaires et psychologiques du conflit avec les combattants Fano [2/2]",
+     "date": "Thu, 17 Dec 2026 00:21:31 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Décarbonation du secteur maritime: la Namibie, terrain d'expérimentation de solutions",
+     "date": "Wed, 16 Dec 2026 23:59:54 GMT",
      "source": "RFI"
     },
     {
@@ -75,27 +90,12 @@
      "title": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
      "date": "Wed, 16 Dec 2026 13:33:17 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Soudan: les pays du G7 s’inquiètent de la présence de troupes à la frontière éthiopienne",
-     "date": "Wed, 16 Dec 2026 16:03:45 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Centrafrique: le pays a été «une sorte de laboratoire des techniques de manipulation informationnelle»",
-     "date": "Wed, 16 Dec 2026 06:15:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC-Belgique: questions autour des perquisitions dans le cercle familial du président Tshisekedi",
-     "date": "Tue, 15 Dec 2026 20:47:05 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-16T18:53:17.572Z",
+   "updated": "2026-12-17T00:54:16.211Z",
    "items": [
     {
      "title": "L’enjeu de la guerre hybride est-il suffisamment pris au sérieux?",

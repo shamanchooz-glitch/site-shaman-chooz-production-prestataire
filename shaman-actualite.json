@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-17T15:01:27.818Z",
+ "updated": "2026-12-17T19:41:38.210Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-17T15:01:27.818Z",
+   "updated": "2026-12-17T19:41:38.210Z",
    "items": [
+    {
+     "title": "Le PSG encore titré, Luis Enrique toujours au sommet !",
+     "date": "Thu, 17 Dec 2026 17:26:10 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Handball: en Guinée, une qualification au Mondial, mais des entraînements sur un parking",
+     "date": "Thu, 17 Dec 2026 16:04:58 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Cyclisme: Pauline van Baarle vise le Tour des Flandres, le Tour de France Femmes et les Mondiaux",
      "date": "Thu, 17 Dec 2026 14:08:22 GMT",
@@ -34,26 +44,21 @@
      "title": "Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
      "date": "Wed, 16 Dec 2026 17:56:17 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "La Premier League est-elle encore aussi passionnante?",
-     "date": "Wed, 16 Dec 2026 17:00:48 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Cyclisme: retour à la tradition avec le contre-la-montre du col d'Eze en 2027 sur Paris-Nice",
-     "date": "Wed, 16 Dec 2026 13:26:49 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-17T15:01:27.818Z",
+   "updated": "2026-12-17T19:41:38.210Z",
    "items": [
     {
      "title": "Des centaines de Congolais exposés à une radioactivité trop élevée",
      "date": "Thu, 17 Dec 2026 04:59:38 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Radioactivité près des mines de cobalt en RDC: «Les populations exposées à ce risque ne sont pas informées»",
+     "date": "Thu, 17 Dec 2026 16:22:16 GMT",
      "source": "RFI"
     },
     {
@@ -72,30 +77,25 @@
      "source": "RFI"
     },
     {
-     "title": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
-     "date": "Wed, 16 Dec 2026 23:46:21 GMT",
+     "title": "Handball: en Guinée, une qualification au Mondial, mais des entraînements sur un parking",
+     "date": "Thu, 17 Dec 2026 16:04:58 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: les menaces du chef de l’armée ougandaise illustrent «un nouveau narratif autour de populations ougandophones»",
-     "date": "Thu, 17 Dec 2026 12:42:12 GMT",
+     "title": "À Johannesburg, la fierté des supporters des Sundowns malgré la défaite face au PSG",
+     "date": "Thu, 17 Dec 2026 14:20:56 GMT",
      "source": "RFI"
     },
     {
-     "title": "Madagascar: plusieurs institutions publiques et financières visées par une vague de cyberattaques",
-     "date": "Thu, 17 Dec 2026 03:44:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Kenya: la plateforme TikTok accusée d'être devenue un outil structurant du «marché de la violence politique»",
-     "date": "Thu, 17 Dec 2026 03:45:50 GMT",
+     "title": "Liberté de la presse: l’Afrique de l’Est surreprésentée dans les détentions de journalistes sur le continent",
+     "date": "Thu, 17 Dec 2026 16:12:26 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-17T15:01:27.818Z",
+   "updated": "2026-12-17T19:41:38.210Z",
    "items": [
     {
      "title": "G20 de Trump : l’Ukraine au cœur des débats, mais absente du texte final?",

@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-19T18:21:01.928Z",
+ "updated": "2026-12-19T22:02:50.345Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-19T18:21:01.928Z",
+   "updated": "2026-12-19T22:02:50.345Z",
    "items": [
+    {
+     "title": "MMA: les Français à la fête au PFL Lyon, avec une couronne pour Taylor Lapilus",
+     "date": "Sat, 19 Dec 2026 21:56:05 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Bundesliga: le Bayer Leverkusen prend les commandes devant Dortmund et le Bayern",
+     "date": "Sat, 19 Dec 2026 21:00:18 GMT",
+     "source": "RFI"
+    },
     {
      "title": "«Il n'y avait pas le choix»: la judokate française Romane Dicko obligée à passer un test de féminité en vue des JO 2028",
      "date": "Sat, 19 Dec 2026 18:18:43 GMT",
@@ -34,23 +44,23 @@
      "title": "Football: les matches des Mondiaux 2030 et 2034 en accès payant sur Netflix aux Etats-Unis",
      "date": "Fri, 18 Dec 2026 09:18:19 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Boxe: le Franco-Congolais Anaclet Wamba, ancien champion du monde, retrouvé mort en Bretagne",
-     "date": "Fri, 18 Dec 2026 08:55:37 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Boxe: Martin Bakolé accueilli en héros à Kinshasa après sa victoire face à Deontay Wilder",
-     "date": "Fri, 18 Dec 2026 08:30:44 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-19T18:21:01.928Z",
+   "updated": "2026-12-19T22:02:50.345Z",
    "items": [
+    {
+     "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
+     "date": "Sat, 19 Dec 2026 19:34:05 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Côte d'Ivoire: à Daoukro, le PDCI-RDA fait bloc derrière Tidjane Thiam après l'annulation de son élection",
+     "date": "Sat, 19 Dec 2026 21:03:41 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Football: en plein match, le gardien algérien Farid Chaâl porte secours à un joueur congolais victime d’un malaise",
      "date": "Sat, 19 Dec 2026 16:58:08 GMT",
@@ -80,22 +90,12 @@
      "title": "Législatives au Cameroun: la candidature de l'opposant Maurice Kamto rejetée",
      "date": "Sat, 19 Dec 2026 04:04:59 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Au Kenya, six Iraniens reconnus coupables de trafic de drogue",
-     "date": "Sat, 19 Dec 2026 07:37:25 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Auguste Bernard Kouemo Yanghu: «Je voulais montrer Yaoundé telle qu'elle se déploie»",
-     "date": "Sat, 19 Dec 2026 05:58:12 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-19T18:21:01.928Z",
+   "updated": "2026-12-19T22:02:50.345Z",
    "items": [
     {
      "title": "Entreprendre à l'étranger: comment choisir le bon visa?",

@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-19T01:13:43.014Z",
+ "updated": "2026-12-19T07:48:00.375Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-19T01:13:43.014Z",
+   "updated": "2026-12-19T07:48:00.375Z",
    "items": [
+    {
+     "title": "Euro de hand : héroïques, les Bleues s'offrent la Norvège et une place en finale",
+     "date": "Fri, 18 Dec 2026 22:00:02 GMT",
+     "source": "RFI"
+    },
     {
      "title": "2026, l’heure du bilan au Café des Sports !",
      "date": "Fri, 18 Dec 2026 17:51:56 GMT",
@@ -39,17 +44,12 @@
      "title": "Le PSG encore titré, Luis Enrique toujours au sommet !",
      "date": "Thu, 17 Dec 2026 17:26:10 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Handball: en Guinée, une qualification au Mondial, mais des entraînements sur un parking",
-     "date": "Thu, 17 Dec 2026 16:04:58 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-19T01:13:43.014Z",
+   "updated": "2026-12-19T07:48:00.375Z",
    "items": [
     {
      "title": "Africa CDC: le directeur de l’agence sanitaire se défend de multiples accusations avant une décision sur sa reconduction",
@@ -62,79 +62,79 @@
      "source": "RFI"
     },
     {
-     "title": "Changement climatique: les premiers financements du fonds pertes et dommages sont «une goutte d’eau»",
-     "date": "Fri, 18 Dec 2026 18:00:06 GMT",
+     "title": "Bénin: trois hommes écopent de 20 ans de prison dans une affaire de graves violences contre une femme",
+     "date": "Sat, 19 Dec 2026 05:07:17 GMT",
      "source": "RFI"
     },
     {
-     "title": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
-     "date": "Thu, 17 Dec 2026 21:35:44 GMT",
+     "title": "Législatives au Cameroun: la candidature de l'opposant Maurice Kamto rejetée",
+     "date": "Sat, 19 Dec 2026 04:04:59 GMT",
      "source": "RFI"
     },
     {
-     "title": "La Gambie, nouveau point de départ de la migration irrégulière en Afrique de l’Ouest?",
-     "date": "Fri, 18 Dec 2026 04:02:51 GMT",
+     "title": "Au Kenya, six Iraniens reconnus coupables de trafic de drogue",
+     "date": "Sat, 19 Dec 2026 07:37:25 GMT",
      "source": "RFI"
     },
     {
-     "title": "Boxe: le Franco-Congolais Anaclet Wamba, ancien champion du monde, retrouvé mort en Bretagne",
-     "date": "Fri, 18 Dec 2026 08:55:37 GMT",
+     "title": "Auguste Bernard Kouemo Yanghu: «Je voulais montrer Yaoundé telle qu'elle se déploie»",
+     "date": "Sat, 19 Dec 2026 05:58:12 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
-     "date": "Fri, 18 Dec 2026 04:05:46 GMT",
+     "title": "Le droit reprend son souffle au nord, il s’étouffe au sud",
+     "date": "Sat, 19 Dec 2026 07:19:56 GMT",
      "source": "RFI"
     },
     {
-     "title": "Afrique du Sud: le juge chargé du dossier Kemi Seba se retire, l’audience de nouveau reportée",
-     "date": "Fri, 18 Dec 2026 04:01:22 GMT",
+     "title": "RDC: le mandat de la Monusco renouvelé pour un an dans le Sud-Kivu",
+     "date": "Sat, 19 Dec 2026 04:02:05 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-19T01:13:43.014Z",
+   "updated": "2026-12-19T07:48:00.375Z",
    "items": [
+    {
+     "title": "Le droit reprend son souffle au nord, il s’étouffe au sud",
+     "date": "Sat, 19 Dec 2026 07:19:56 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Vote à 16 ans: ces pays l’autorisent déjà, la France va-t-elle suivre?",
+     "date": "Sat, 19 Dec 2026 07:11:46 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "De la Belgique à la France, tour d'actualité des médias francophones",
+     "date": "Sat, 19 Dec 2026 06:11:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La Joconde en BD, l’aventure politique et artistique d’une icône planétaire",
+     "date": "Sat, 19 Dec 2026 06:00:44 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Manger les images",
+     "date": "Sat, 19 Dec 2026 06:00:42 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "«Le supplément du samedi» du 19 décembre 2026",
+     "date": "Sat, 19 Dec 2026 06:00:40 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Papier peint et révolutions : poésie, raï et mémoire des années 80",
+     "date": "Sat, 19 Dec 2026 06:00:37 GMT",
+     "source": "RFI"
+    },
     {
      "title": "L'année bilan du transport de marchandises",
      "date": "Fri, 18 Dec 2026 23:41:06 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Les nouveaux habits de la propagande à l'ère du numérique, mythe et réalité",
-     "date": "Fri, 18 Dec 2026 17:20:35 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Comment RFI choisit-elle les journalistes qui couvrent les conflits?",
-     "date": "Fri, 18 Dec 2026 17:00:36 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "G20 de Miami: la désinformation au sommet",
-     "date": "Fri, 18 Dec 2026 10:34:21 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: l’hommage à Ginette Kolinka, l’une des dernières survivantes de la Shoah",
-     "date": "Fri, 18 Dec 2026 10:18:34 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Intelligence artificielle: le «début de la fin du monde» fixé au 15 juin 2027",
-     "date": "Fri, 18 Dec 2026 08:00:33 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Candidature émirienne à l'ONU: «Une bataille pour l'âme des Nations unies», alerte Human Rights Watch",
-     "date": "Fri, 18 Dec 2026 06:09:59 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Voix de femmes avec Fatou N'Diaye, première influenceuse beauté et mode noire en France",
-     "date": "Fri, 18 Dec 2026 06:00:36 GMT",
      "source": "RFI"
     }
    ]

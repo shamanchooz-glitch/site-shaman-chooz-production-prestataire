@@ -1,141 +1,141 @@
 {
- "updated": "2026-12-19T07:48:00.375Z",
+ "updated": "2026-12-19T14:03:29.265Z",
  "cats": {
   "sport": {
-   "source": "RFI",
-   "updated": "2026-12-19T07:48:00.375Z",
+   "source": "Le Monde",
+   "updated": "2026-12-19T14:03:29.265Z",
    "items": [
     {
-     "title": "Euro de hand : héroïques, les Bleues s'offrent la Norvège et une place en finale",
-     "date": "Fri, 18 Dec 2026 22:00:02 GMT",
-     "source": "RFI"
+     "title": "CAN 2028 : l’Afrique ne sait toujours pas où se déroulera la compétition",
+     "date": "Sat, 19 Dec 2026 14:00:07 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "2026, l’heure du bilan au Café des Sports !",
-     "date": "Fri, 18 Dec 2026 17:51:56 GMT",
-     "source": "RFI"
+     "title": "Budget 2027 : le mouvement sportif français s’inquiète du sort réservé au Pass’Sport",
+     "date": "Sat, 19 Dec 2026 02:32:41 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Ligue Europa: L'UEFA a la main lourde, l'OM conteste",
-     "date": "Fri, 18 Dec 2026 15:20:07 GMT",
-     "source": "RFI"
+     "title": "Euro de handball : les Bleues, dans un chaos parfait, détrônent les favorites norvégiennes, et retrouvent la finale",
+     "date": "Sat, 19 Dec 2026 01:47:14 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Présidence de la Fifa: le président de la Liga, Javier Tebas, soutient le Français Philippe Diallo",
-     "date": "Fri, 18 Dec 2026 10:00:47 GMT",
-     "source": "RFI"
+     "title": "France-Norvège : revivez l’exploit des Bleues, qui détrônent les Norvégiennes, tenantes du titre et filent en finale de l’Euro",
+     "date": "Fri, 18 Dec 2026 18:30:00 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Football: les matches des Mondiaux 2030 et 2034 en accès payant sur Netflix aux Etats-Unis",
-     "date": "Fri, 18 Dec 2026 09:18:19 GMT",
-     "source": "RFI"
+     "title": "Après les incidents contre le Levski Sofia, l’Olympique de Marseille menacé d’exclusion des Coupes d’Europe",
+     "date": "Fri, 18 Dec 2026 17:10:13 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Boxe: le Franco-Congolais Anaclet Wamba, ancien champion du monde, retrouvé mort en Bretagne",
-     "date": "Fri, 18 Dec 2026 08:55:37 GMT",
-     "source": "RFI"
+     "title": "France-Norvège : à l’Euro de handball, les Bleues en opération « commando » pour une place en finale",
+     "date": "Fri, 18 Dec 2026 16:30:04 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Boxe: Martin Bakolé accueilli en héros à Kinshasa après sa victoire face à Deontay Wilder",
-     "date": "Fri, 18 Dec 2026 08:30:44 GMT",
-     "source": "RFI"
+     "title": "Le bizutage dans le sport, un tabou tenace : « Des parents nous disent “OK, c’est un jeu de cons” mais ont du mal à comprendre que c’est un délit pénal »",
+     "date": "Thu, 17 Dec 2026 18:30:06 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Le PSG encore titré, Luis Enrique toujours au sommet !",
-     "date": "Thu, 17 Dec 2026 17:26:10 GMT",
-     "source": "RFI"
+     "title": "JO 2030 : Salomon habillera les organisateurs, les volontaires et les porteurs de la flamme des Jeux d’hiver dans les Alpes françaises",
+     "date": "Thu, 17 Dec 2026 17:59:50 +0100",
+     "source": "Le Monde"
     }
    ]
   },
   "infos": {
-   "source": "RFI",
-   "updated": "2026-12-19T07:48:00.375Z",
+   "source": "BBC Afrique",
+   "updated": "2026-12-19T14:03:29.265Z",
    "items": [
     {
-     "title": "Africa CDC: le directeur de l’agence sanitaire se défend de multiples accusations avant une décision sur sa reconduction",
-     "date": "Fri, 18 Dec 2026 17:04:20 GMT",
-     "source": "RFI"
+     "title": "« Nous pensions qu’elle allait mourir » : Le bébé sauvé par de minuscules poumons de donneur",
+     "date": "Sat, 19 Dec 2026 13:32:06 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "Dans la bataille pour le contrôle du géant des boissons Castel, de nouveaux acteurs familiaux montent au créneau",
-     "date": "Fri, 18 Dec 2026 17:15:50 GMT",
-     "source": "RFI"
+     "title": "Je crois que mon injection contraceptive m'a laissé avec quatre tumeurs au cerveau",
+     "date": "Sat, 19 Dec 2026 11:09:11 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "Bénin: trois hommes écopent de 20 ans de prison dans une affaire de graves violences contre une femme",
-     "date": "Sat, 19 Dec 2026 05:07:17 GMT",
-     "source": "RFI"
+     "title": "Pourquoi les pays arabes en veulent-ils à Trump ?",
+     "date": "Sat, 19 Dec 2026 09:24:25 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "Législatives au Cameroun: la candidature de l'opposant Maurice Kamto rejetée",
-     "date": "Sat, 19 Dec 2026 04:04:59 GMT",
-     "source": "RFI"
+     "title": "Affaire Baltasar Engonga en Guinée équatoriale : l'ancien haut fonctionnaire libéré de prison",
+     "date": "Fri, 18 Dec 2026 14:46:54 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "Au Kenya, six Iraniens reconnus coupables de trafic de drogue",
-     "date": "Sat, 19 Dec 2026 07:37:25 GMT",
-     "source": "RFI"
+     "title": "Les tâches invisibles liées à Noël retombent parfois injustement sur les femmes. Voici comment se répartir équitablement la charge de ces préparatifs magiques",
+     "date": "Fri, 18 Dec 2026 16:53:08 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "Auguste Bernard Kouemo Yanghu: «Je voulais montrer Yaoundé telle qu'elle se déploie»",
-     "date": "Sat, 19 Dec 2026 05:58:12 GMT",
-     "source": "RFI"
+     "title": "Pourquoi des entreprises chinoises embauchent-elles de jeunes Africains pour jouer aux jeux vidéo ?",
+     "date": "Fri, 18 Dec 2026 08:52:00 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "Le droit reprend son souffle au nord, il s’étouffe au sud",
-     "date": "Sat, 19 Dec 2026 07:19:56 GMT",
-     "source": "RFI"
+     "title": "\"Une façon de célébrer la présence\" : ce que les réinterprétations aux formes arrondies des chefs-d'œuvre classiques par Botero nous apprennent sur l'histoire de l'art",
+     "date": "Fri, 18 Dec 2026 14:26:09 GMT",
+     "source": "BBC Afrique"
     },
     {
-     "title": "RDC: le mandat de la Monusco renouvelé pour un an dans le Sud-Kivu",
-     "date": "Sat, 19 Dec 2026 04:02:05 GMT",
-     "source": "RFI"
+     "title": "« Apologie de la trahison » : le psychanalyste qui normalise le désir d'être infidèle à son partenaire",
+     "date": "Fri, 18 Dec 2026 11:44:06 GMT",
+     "source": "BBC Afrique"
     }
    ]
   },
   "geopolitique": {
-   "source": "RFI",
-   "updated": "2026-12-19T07:48:00.375Z",
+   "source": "Le Monde",
+   "updated": "2026-12-19T14:03:29.265Z",
    "items": [
     {
-     "title": "Le droit reprend son souffle au nord, il s’étouffe au sud",
-     "date": "Sat, 19 Dec 2026 07:19:56 GMT",
-     "source": "RFI"
+     "title": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+     "date": "Sat, 19 Dec 2026 14:00:11 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Vote à 16 ans: ces pays l’autorisent déjà, la France va-t-elle suivre?",
-     "date": "Sat, 19 Dec 2026 07:11:46 GMT",
-     "source": "RFI"
+     "title": "CAN 2028 : l’Afrique ne sait toujours pas où se déroulera la compétition",
+     "date": "Sat, 19 Dec 2026 14:00:07 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "De la Belgique à la France, tour d'actualité des médias francophones",
-     "date": "Sat, 19 Dec 2026 06:11:07 GMT",
-     "source": "RFI"
+     "title": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
+     "date": "Sat, 19 Dec 2026 13:06:22 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "La Joconde en BD, l’aventure politique et artistique d’une icône planétaire",
-     "date": "Sat, 19 Dec 2026 06:00:44 GMT",
-     "source": "RFI"
+     "title": "EN DIRECT, guerre en Ukraine : l’Union européenne condamne des attaques de drones russes contre des navires marchands près des côtes roumaines",
+     "date": "Sat, 19 Dec 2026 12:29:23 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Manger les images",
-     "date": "Sat, 19 Dec 2026 06:00:42 GMT",
-     "source": "RFI"
+     "title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
+     "date": "Sat, 19 Dec 2026 12:28:54 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "«Le supplément du samedi» du 19 décembre 2026",
-     "date": "Sat, 19 Dec 2026 06:00:40 GMT",
-     "source": "RFI"
+     "title": "A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien",
+     "date": "Sat, 19 Dec 2026 12:18:53 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "Papier peint et révolutions : poésie, raï et mémoire des années 80",
-     "date": "Sat, 19 Dec 2026 06:00:37 GMT",
-     "source": "RFI"
+     "title": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
+     "date": "Sat, 19 Dec 2026 10:00:09 +0100",
+     "source": "Le Monde"
     },
     {
-     "title": "L'année bilan du transport de marchandises",
-     "date": "Fri, 18 Dec 2026 23:41:06 GMT",
-     "source": "RFI"
+     "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+     "date": "Sat, 19 Dec 2026 09:40:24 +0100",
+     "source": "Le Monde"
     }
    ]
   }

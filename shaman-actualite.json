@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T01:59:05.565Z",
+ "updated": "2026-12-21T08:46:30.770Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-21T01:59:05.565Z",
+   "updated": "2026-12-21T08:46:30.770Z",
    "items": [
     {
      "title": "Boxe: désillusion pour Tony Yoka, tombé K.O. contre Jarrell Miller",
@@ -49,7 +49,7 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-21T01:59:05.565Z",
+   "updated": "2026-12-21T08:46:30.770Z",
    "items": [
     {
      "title": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
@@ -57,46 +57,56 @@
      "source": "RFI"
     },
     {
-     "title": "Guinée équatoriale: Ruslan Obiang Nsue, fils du président, libéré de prison sous conditions",
-     "date": "Sun, 20 Dec 2026 19:30:36 GMT",
+     "title": "Uranium dans les mines en RDC: Félix Tshisekedi exige des mesures immédiates de radioprotection",
+     "date": "Mon, 21 Dec 2026 03:53:52 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause",
-     "date": "Sun, 20 Dec 2026 18:25:06 GMT",
+     "title": "Élections au Nigeria: le parti au pouvoir en meeting sans Bola Tinubu à Kano, bastion de l'opposition",
+     "date": "Mon, 21 Dec 2026 04:19:33 GMT",
      "source": "RFI"
     },
     {
-     "title": "Soudan: des frappes de drones font plusieurs morts dans un camp de déplacés du Darfour",
-     "date": "Sun, 20 Dec 2026 19:08:20 GMT",
+     "title": "À la Une: les premières élections sénatoriales de Guinée",
+     "date": "Mon, 21 Dec 2026 08:38:10 GMT",
      "source": "RFI"
     },
     {
-     "title": "Ligue des champions CAF: Colombe Sportive ne gagne toujours pas, Wiliete arrache sa première victoire",
-     "date": "Sun, 20 Dec 2026 20:22:49 GMT",
+     "title": "Côte d'Ivoire: l'homme d'affaires Michel Moumini Bictogo incarcéré dans une affaire de mine d'or clandestine",
+     "date": "Mon, 21 Dec 2026 04:14:21 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
-     "date": "Sat, 19 Dec 2026 19:34:05 GMT",
+     "title": "Kenya: à Nairobi, le bidonville de Kibera lourdement impacté par la pénurie d'eau dans la capitale",
+     "date": "Mon, 21 Dec 2026 05:01:36 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le Nigeria, deuxième pays aux conflits les plus meurtriers au monde, selon l'ONG Acled",
-     "date": "Sun, 20 Dec 2026 04:12:40 GMT",
+     "title": "Mali: les autorités interdissent d'exercice 22 associations locales",
+     "date": "Mon, 21 Dec 2026 04:14:25 GMT",
      "source": "RFI"
     },
     {
-     "title": "Cameroun: l'invalidation de la liste de Maurice Kamto pour défaut de «composante sociologique» fait débat",
-     "date": "Sun, 20 Dec 2026 05:07:35 GMT",
+     "title": "Maroc-Israël: «Un renforcement clair et net des relations», selon le chercheur Sébastien Boussois",
+     "date": "Mon, 21 Dec 2026 06:12:48 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-21T01:59:05.565Z",
+   "updated": "2026-12-21T08:46:30.770Z",
    "items": [
+    {
+     "title": "À la Une: la démonstration de force du Hezbollah à Beyrouth, au Liban",
+     "date": "Mon, 21 Dec 2026 08:45:03 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "ONU: «Les États-Unis et surtout la Russie bloquent le processus» de succession du secrétaire général",
+     "date": "Mon, 21 Dec 2026 07:22:46 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
      "date": "Sun, 20 Dec 2026 08:25:54 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Entreprendre à l'étranger: comment choisir le bon visa?",
      "date": "Sat, 19 Dec 2026 15:57:35 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Chine, l'empire qu'on quitte», de l'auteur Zhang Zhulin",
-     "date": "Sat, 19 Dec 2026 15:41:56 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: Luigi Mangione condamné à 35 ans de prison par la justice américaine",
-     "date": "Sat, 19 Dec 2026 08:35:09 GMT",
      "source": "RFI"
     }
    ]

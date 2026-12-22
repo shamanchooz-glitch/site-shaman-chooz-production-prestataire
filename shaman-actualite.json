@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-22T08:46:24.936Z",
+ "updated": "2026-12-22T16:40:42.132Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-22T08:46:24.936Z",
+   "updated": "2026-12-22T16:40:42.132Z",
    "items": [
+    {
+     "title": "Handballeur star de la RDC, Gauthier Mvumbi prend sa retraite: «L'important, c'est que j'ai été moi-même»",
+     "date": "Tue, 22 Dec 2026 13:12:19 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Boxe: désillusion pour Tony Yoka, tombé K.O. contre Jarrell Miller",
      "date": "Sun, 20 Dec 2026 22:50:24 GMT",
@@ -39,31 +44,41 @@
      "title": "Bundesliga: le Bayer Leverkusen prend les commandes devant Dortmund et le Bayern",
      "date": "Sat, 19 Dec 2026 21:00:18 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "«Il n'y avait pas le choix»: la judokate française Romane Dicko obligée à passer un test de féminité en vue des JO 2028",
-     "date": "Sat, 19 Dec 2026 18:18:43 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-22T08:46:24.936Z",
+   "updated": "2026-12-22T16:40:42.132Z",
    "items": [
     {
-     "title": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
-     "date": "Tue, 22 Dec 2026 02:20:04 GMT",
+     "title": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
+     "date": "Tue, 22 Dec 2026 12:33:01 GMT",
      "source": "RFI"
     },
     {
-     "title": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
-     "date": "Mon, 21 Dec 2026 15:19:03 GMT",
+     "title": "«Saddam Haftar aspire à devenir l'homme fort de toute la Libye», selon le chercheur Hasni Abidi",
+     "date": "Tue, 22 Dec 2026 16:09:48 GMT",
      "source": "RFI"
     },
     {
-     "title": "Guerre au Soudan: le Conseil de sécurité de l’ONU appelle à protéger les civils",
-     "date": "Tue, 22 Dec 2026 03:55:39 GMT",
+     "title": "En Libye, la nomination de Saddam Haftar à la tête de l'armée suscite des échos contrastés",
+     "date": "Tue, 22 Dec 2026 15:05:20 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Afrique du Sud: le bras droit de Kemi Seba reste en détention, ses deux avocats libérés sous caution",
+     "date": "Tue, 22 Dec 2026 13:36:45 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Procès Bolloré: l'opposant togolais Jean-Pierre Fabre demande des comptes à Faure Gnassingbé",
+     "date": "Tue, 22 Dec 2026 10:11:12 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Législatives au Cameroun: la candidature de l'homme d'affaires Steven Nbienou enflamme la toile",
+     "date": "Tue, 22 Dec 2026 12:49:53 GMT",
      "source": "RFI"
     },
     {
@@ -72,31 +87,31 @@
      "source": "RFI"
     },
     {
-     "title": "Le groupe chinois Hongtai veut relancer trafic lacustre sur le lac Malawi",
-     "date": "Tue, 22 Dec 2026 04:12:36 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Icône de la pop égyptienne, «El-King» Mohamed Mounir est mort à l'âge de 72 ans",
-     "date": "Mon, 21 Dec 2026 17:29:27 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Côte d'Ivoire: avec l'annulation de l'élection de Tidjane Thiam, le PDCI «traverse une zone de turbulences»",
-     "date": "Tue, 22 Dec 2026 06:19:50 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Tchad: plus de 500 enseignants accusés d'abandon de poste seront privés de salaires",
-     "date": "Mon, 21 Dec 2026 22:52:37 GMT",
+     "title": "Sénégal: le prêt de 2 milliards de dollars du FMI, première étape pour retrouver la confiance des investisseurs",
+     "date": "Tue, 22 Dec 2026 15:47:33 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-22T08:46:24.936Z",
+   "updated": "2026-12-22T16:40:42.132Z",
    "items": [
+    {
+     "title": "Restriction des exportations de puces électroniques: «un enjeu considérable aussi bien pour l'Europe que pour la Chine»",
+     "date": "Tue, 22 Dec 2026 14:53:28 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "30 et 31 juillet 2026: retour sur la crise migratoire de Ceuta",
+     "date": "Tue, 22 Dec 2026 10:52:53 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: la diplomate Catherine Pollard envisagée pour prendre la tête de l'ONU par intérim",
+     "date": "Tue, 22 Dec 2026 09:21:03 GMT",
+     "source": "RFI"
+    },
     {
      "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
      "date": "Mon, 21 Dec 2026 21:48:04 GMT",
@@ -120,21 +135,6 @@
     {
      "title": "Journée mondiale de la solidarité: le don à travers le monde, une affaire de culture",
      "date": "Sun, 20 Dec 2026 07:29:14 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Masculinisme: derrière les influenceurs, un business bien rodé",
-     "date": "Sun, 20 Dec 2026 07:00:58 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "«Le supplément du dimanche» du 20 décembre 2026",
-     "date": "Sun, 20 Dec 2026 06:00:38 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Dans la Genève internationale",
-     "date": "Sun, 20 Dec 2026 02:00:36 GMT",
      "source": "RFI"
     }
    ]

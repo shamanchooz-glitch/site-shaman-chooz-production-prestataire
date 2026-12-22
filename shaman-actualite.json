@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T01:20:52.583Z",
+ "updated": "2026-12-22T08:46:24.936Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-22T01:20:52.583Z",
+   "updated": "2026-12-22T08:46:24.936Z",
    "items": [
     {
      "title": "Boxe: désillusion pour Tony Yoka, tombé K.O. contre Jarrell Miller",
@@ -49,16 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-22T01:20:52.583Z",
+   "updated": "2026-12-22T08:46:24.936Z",
    "items": [
+    {
+     "title": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+     "date": "Tue, 22 Dec 2026 02:20:04 GMT",
+     "source": "RFI"
+    },
     {
      "title": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
      "date": "Mon, 21 Dec 2026 15:19:03 GMT",
      "source": "RFI"
     },
     {
-     "title": "Nigeria: 27 morts dans une fusillade entre des «bandits» et une milice d'autodéfense",
-     "date": "Mon, 21 Dec 2026 21:51:34 GMT",
+     "title": "Guerre au Soudan: le Conseil de sécurité de l’ONU appelle à protéger les civils",
+     "date": "Tue, 22 Dec 2026 03:55:39 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Égypte: découverte d'une tombe liée à la famille de Ramsès II",
+     "date": "Tue, 22 Dec 2026 08:39:44 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Le groupe chinois Hongtai veut relancer trafic lacustre sur le lac Malawi",
+     "date": "Tue, 22 Dec 2026 04:12:36 GMT",
      "source": "RFI"
     },
     {
@@ -67,35 +82,20 @@
      "source": "RFI"
     },
     {
+     "title": "Côte d'Ivoire: avec l'annulation de l'élection de Tidjane Thiam, le PDCI «traverse une zone de turbulences»",
+     "date": "Tue, 22 Dec 2026 06:19:50 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Tchad: plus de 500 enseignants accusés d'abandon de poste seront privés de salaires",
      "date": "Mon, 21 Dec 2026 22:52:37 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Afrique du Sud: à Johannesburg, la pièce de théâtre «Alice au pays des merveilles» en version pantomime",
-     "date": "Mon, 21 Dec 2026 23:00:38 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
-     "date": "Mon, 21 Dec 2026 23:00:36 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Retard, bousculades, interruption... la fête gâchée au concert du rappeur Tiakola à Abidjan",
-     "date": "Mon, 21 Dec 2026 14:54:38 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
-     "date": "Mon, 21 Dec 2026 14:41:06 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-22T01:20:52.583Z",
+   "updated": "2026-12-22T08:46:24.936Z",
    "items": [
     {
      "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",

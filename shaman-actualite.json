@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-23T09:50:33.807Z",
+ "updated": "2026-12-23T17:12:45.379Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-23T09:50:33.807Z",
+   "updated": "2026-12-23T17:12:45.379Z",
    "items": [
+    {
+     "title": "Boxe: «Cédric Doumbé sait construire une histoire», estime le promoteur de Jake Paul",
+     "date": "Wed, 23 Dec 2026 09:06:03 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Handballeur star de la RDC, Gauthier Mvumbi prend sa retraite: «L'important, c'est que j'ai été moi-même»",
      "date": "Tue, 22 Dec 2026 13:12:19 GMT",
@@ -39,17 +44,12 @@
      "title": "MMA: les Français à la fête au PFL Lyon, avec une couronne pour Taylor Lapilus",
      "date": "Sat, 19 Dec 2026 21:56:05 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Bundesliga: le Bayer Leverkusen prend les commandes devant Dortmund et le Bayern",
-     "date": "Sat, 19 Dec 2026 21:00:18 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-23T09:50:33.807Z",
+   "updated": "2026-12-23T17:12:45.379Z",
    "items": [
     {
      "title": "L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
@@ -57,23 +57,18 @@
      "source": "RFI"
     },
     {
-     "title": "Niger: deux ONG dénoncent l'ordre d'expulsion visant les nomades arabes Mahamid",
-     "date": "Wed, 23 Dec 2026 03:48:48 GMT",
+     "title": "Législatives au Cameroun: des victoires pour l'opposition au Conseil constitutionnel, malgré le rejet de la liste Kamto",
+     "date": "Wed, 23 Dec 2026 11:36:02 GMT",
      "source": "RFI"
     },
     {
-     "title": "Expulsée vers le Ghana par l'ICE, une femme d'origine guinéenne bientôt de retour aux États-Unis",
-     "date": "Wed, 23 Dec 2026 03:40:03 GMT",
+     "title": "Enlèvements, détentions arbitraires, tortures: une plainte déposée en Belgique cible Félix Tshisekedi et son frère",
+     "date": "Wed, 23 Dec 2026 12:03:22 GMT",
      "source": "RFI"
     },
     {
-     "title": "Tchad: la Commission nationale des droits de l'homme se penche sur les conditions de garde à vue",
-     "date": "Wed, 23 Dec 2026 05:11:26 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Prêt de 2 milliards de dollars du FMI au Sénégal: «Une étape importante pour le pays»",
-     "date": "Wed, 23 Dec 2026 06:25:52 GMT",
+     "title": "Madagascar: l’État affiche son intention d’exploiter et de transformer l'uranium",
+     "date": "Wed, 23 Dec 2026 12:41:40 GMT",
      "source": "RFI"
     },
     {
@@ -87,15 +82,20 @@
      "source": "RFI"
     },
     {
-     "title": "Prêt du FMI au Sénégal: Ousmane Sonko et le Pastef sont sur la réserve",
-     "date": "Tue, 22 Dec 2026 20:09:44 GMT",
+     "title": "Kenya: un hommage rendu aux militants des droits humains victimes de répression sur le continent africain",
+     "date": "Wed, 23 Dec 2026 11:48:58 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Côte d'Ivoire: les agents de sécurité privés dénoncent la précarité de leurs conditions de travail",
+     "date": "Wed, 23 Dec 2026 13:02:50 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-23T09:50:33.807Z",
+   "updated": "2026-12-23T17:12:45.379Z",
    "items": [
     {
      "title": "Restriction des exportations de puces électroniques: «un enjeu considérable aussi bien pour l'Europe que pour la Chine»",

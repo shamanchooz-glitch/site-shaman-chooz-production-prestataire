@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T03:11:48.405Z",
+ "updated": "2026-12-24T11:23:57.863Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-24T03:11:48.405Z",
+   "updated": "2026-12-24T11:23:57.863Z",
    "items": [
     {
      "title": "Boxe: «Cédric Doumbé sait construire une histoire», estime le promoteur de Jake Paul",
@@ -49,11 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-24T03:11:48.405Z",
+   "updated": "2026-12-24T11:23:57.863Z",
    "items": [
+    {
+     "title": "Tchad: arrestation du général Brahim Oki Dagache, haut responsable de la lutte antijihadiste",
+     "date": "Thu, 24 Dec 2026 05:01:36 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Burundi: des experts de l’ONU se «préoccupent» de l’arrestation de réfugiés banyamulenge fuyant l’est de la RDC",
+     "date": "Thu, 24 Dec 2026 05:47:23 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
      "date": "Thu, 24 Dec 2026 00:24:15 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Législatives au Cameroun: après les recours devant le Conseil constitutionnel, les partis lancent leurs campagnes",
+     "date": "Thu, 24 Dec 2026 07:58:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Présidentielle au Nigeria: à trois semaines du scrutin, la candidature de l’opposant Atiku Abubakar invalidée en appel",
+     "date": "Thu, 24 Dec 2026 09:18:42 GMT",
      "source": "RFI"
     },
     {
@@ -62,41 +82,31 @@
      "source": "RFI"
     },
     {
-     "title": "Afrique du Sud: à Johannesburg, le maire coupe l'eau et l'électricité du consulat du Nigeria pour factures impayées",
-     "date": "Wed, 23 Dec 2026 23:42:32 GMT",
+     "title": "Sénégal: l'accord avec le FMI rassure Abidjan, mais les défis économiques restent nombreux",
+     "date": "Thu, 24 Dec 2026 03:39:38 GMT",
      "source": "RFI"
     },
     {
-     "title": "Ouganda: le parti au pouvoir adoube Muhoozi Kainerugaba, fils du président Museveni, pour la présidentielle de 2031",
-     "date": "Wed, 23 Dec 2026 20:12:01 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Afrique du Sud: une fusillade près de Johannesburg fait neuf morts sur fond d'orpaillage illégal",
-     "date": "Wed, 23 Dec 2026 21:58:18 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Au Sénégal, acheter les cadeaux de Noël sur les réseaux sociaux pour gagner du temps",
-     "date": "Wed, 23 Dec 2026 23:19:36 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Législatives au Cameroun: des victoires pour l'opposition au Conseil constitutionnel, malgré le rejet de la liste Kamto",
-     "date": "Wed, 23 Dec 2026 11:36:02 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Madagascar: l’État affiche son intention d’exploiter et de transformer l'uranium",
-     "date": "Wed, 23 Dec 2026 12:41:40 GMT",
+     "title": "La Miss France 2014 Flora Coquerel s'engage contre «le désert médical du nord-ouest du Bénin»",
+     "date": "Thu, 24 Dec 2026 06:35:04 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-24T03:11:48.405Z",
+   "updated": "2026-12-24T11:23:57.863Z",
    "items": [
+    {
+     "title": "Secrétaire général de l’ONU : pourquoi aucun candidat ne fait consensus?",
+     "date": "Thu, 24 Dec 2026 08:55:01 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: la trêve de Noël entre l’Ukraine et la Russie sera-t-elle respectée?",
+     "date": "Thu, 24 Dec 2026 08:45:41 GMT",
+     "source": "RFI"
+    },
     {
      "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
      "date": "Wed, 23 Dec 2026 20:38:25 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "À la Une: la démonstration de force du Hezbollah à Beyrouth, au Liban",
      "date": "Mon, 21 Dec 2026 08:45:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "ONU: «Les États-Unis et surtout la Russie bloquent le processus» de succession du secrétaire général",
-     "date": "Mon, 21 Dec 2026 07:22:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
-     "date": "Sun, 20 Dec 2026 08:25:54 GMT",
      "source": "RFI"
     }
    ]

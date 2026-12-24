@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T22:50:57.536Z",
+ "updated": "2026-12-24T03:11:48.405Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-23T22:50:57.536Z",
+   "updated": "2026-12-24T03:11:48.405Z",
    "items": [
     {
      "title": "Boxe: «Cédric Doumbé sait construire une histoire», estime le promoteur de Jake Paul",
@@ -49,11 +49,21 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-23T22:50:57.536Z",
+   "updated": "2026-12-24T03:11:48.405Z",
    "items": [
     {
-     "title": "L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
-     "date": "Wed, 23 Dec 2026 09:03:11 GMT",
+     "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
+     "date": "Thu, 24 Dec 2026 00:24:15 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: le gouvernement et la CNDH réagissent aux accusations d'enlèvements, détentions arbitraires et tortures",
+     "date": "Wed, 23 Dec 2026 23:50:02 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Afrique du Sud: à Johannesburg, le maire coupe l'eau et l'électricité du consulat du Nigeria pour factures impayées",
+     "date": "Wed, 23 Dec 2026 23:42:32 GMT",
      "source": "RFI"
     },
     {
@@ -62,40 +72,30 @@
      "source": "RFI"
     },
     {
-     "title": "Législatives au Cameroun: des victoires pour l'opposition au Conseil constitutionnel, malgré le rejet de la liste Kamto",
-     "date": "Wed, 23 Dec 2026 11:36:02 GMT",
+     "title": "Afrique du Sud: une fusillade près de Johannesburg fait neuf morts sur fond d'orpaillage illégal",
+     "date": "Wed, 23 Dec 2026 21:58:18 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: une plainte déposée en Belgique pour enlèvements, détentions arbitraires et tortures",
-     "date": "Wed, 23 Dec 2026 12:03:22 GMT",
+     "title": "Au Sénégal, acheter les cadeaux de Noël sur les réseaux sociaux pour gagner du temps",
+     "date": "Wed, 23 Dec 2026 23:19:36 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Législatives au Cameroun: des victoires pour l'opposition au Conseil constitutionnel, malgré le rejet de la liste Kamto",
+     "date": "Wed, 23 Dec 2026 11:36:02 GMT",
      "source": "RFI"
     },
     {
      "title": "Madagascar: l’État affiche son intention d’exploiter et de transformer l'uranium",
      "date": "Wed, 23 Dec 2026 12:41:40 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Nigeria: la justice écarte le parti d'opposition NDC de la course au gouvernorat de l'État de Kano",
-     "date": "Wed, 23 Dec 2026 05:36:32 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: des milliers de déplacés fuient les combats à Sange, dans le Sud-Kivu",
-     "date": "Wed, 23 Dec 2026 06:34:17 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Kenya: un hommage rendu aux militants des droits humains victimes de répression sur le continent africain",
-     "date": "Wed, 23 Dec 2026 11:48:58 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-23T22:50:57.536Z",
+   "updated": "2026-12-24T03:11:48.405Z",
    "items": [
     {
      "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",

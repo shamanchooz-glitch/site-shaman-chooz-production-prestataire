@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-25T05:49:38.453Z",
+ "updated": "2026-12-25T13:35:11.312Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-25T05:49:38.453Z",
+   "updated": "2026-12-25T13:35:11.312Z",
    "items": [
+    {
+     "title": "Retour sur les grands moments sportifs de l'année 2026",
+     "date": "Fri, 25 Dec 2026 08:49:35 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Au Japon, la Fédération de keirin, victime d'une cyberattaque, annule ses épreuves",
      "date": "Thu, 24 Dec 2026 13:27:29 GMT",
@@ -39,17 +44,12 @@
      "title": "Football: Arsenal l'emporte contre Manchester United, qui passera Noël dernier de Premier League",
      "date": "Sun, 20 Dec 2026 18:29:36 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Amour l'arbitre : dans la tête des femmes et des hommes en noir",
-     "date": "Sun, 20 Dec 2026 09:00:36 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-25T05:49:38.453Z",
+   "updated": "2026-12-25T13:35:11.312Z",
    "items": [
     {
      "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
@@ -57,46 +57,66 @@
      "source": "RFI"
     },
     {
-     "title": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
-     "date": "Fri, 25 Dec 2026 00:15:51 GMT",
+     "title": "RDC: le président ordonne une enquête sur des accusations de détentions arbitraires et de tortures",
+     "date": "Fri, 25 Dec 2026 09:45:33 GMT",
      "source": "RFI"
     },
     {
-     "title": "Burkina Faso: des dizaines de civils tués dans des villages du sud-est du pays",
-     "date": "Thu, 24 Dec 2026 20:14:42 GMT",
+     "title": "L'Italie craint une augmentation de la pression migratoire depuis la Libye",
+     "date": "Fri, 25 Dec 2026 10:43:40 GMT",
      "source": "RFI"
     },
     {
-     "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
-     "date": "Thu, 24 Dec 2026 22:48:20 GMT",
+     "title": "Comores: la nouvelle loi sur l’entrée et le séjour des étrangers promulguée",
+     "date": "Fri, 25 Dec 2026 11:27:55 GMT",
      "source": "RFI"
     },
     {
-     "title": "Guinée-Bissau: le général Horta N'Tam gracie les militaires accusés de coup d'État",
-     "date": "Fri, 25 Dec 2026 03:35:01 GMT",
+     "title": "Gabon: un nouveau barrage hydroélectrique inauguré pour réduire les coupures d'électricité à Libreville",
+     "date": "Fri, 25 Dec 2026 10:56:56 GMT",
      "source": "RFI"
     },
     {
-     "title": "Afrique du Sud: la foudre tue six personnes pendant un match de football dans le nord du pays",
-     "date": "Thu, 24 Dec 2026 23:20:54 GMT",
+     "title": "Cameroun: Joséphine Atangana plaide pour l'agroécologie à la COP31, face au changement climatique",
+     "date": "Fri, 25 Dec 2026 10:50:00 GMT",
      "source": "RFI"
     },
     {
-     "title": "Cameroun: un dispositif anti-choléra mis en place à Yaoundé",
-     "date": "Fri, 25 Dec 2026 03:45:01 GMT",
+     "title": "Léon XIV et l'Afrique: sur la démocratie, «la force de ses propos est assez inédite»",
+     "date": "Fri, 25 Dec 2026 06:05:19 GMT",
      "source": "RFI"
     },
     {
-     "title": "Bénin: rachat de l'opérateur Celtiis, «une opération gagnant-gagnant» pour Maroc Telecom et l'État",
-     "date": "Fri, 25 Dec 2026 00:35:06 GMT",
+     "title": "Rétrospective: le foot africain dans tous ses états en 2026",
+     "date": "Fri, 25 Dec 2026 07:54:16 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-25T05:49:38.453Z",
+   "updated": "2026-12-25T13:35:11.312Z",
    "items": [
+    {
+     "title": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+     "date": "Fri, 25 Dec 2026 13:34:42 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L’intelligence artificielle va-t-elle remplacer les journalistes?",
+     "date": "Fri, 25 Dec 2026 11:22:30 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: fallait-il une nouvelle série «Harry Potter»?",
+     "date": "Fri, 25 Dec 2026 08:24:24 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Retour sur l'année 2026: en Afrique, multiplication des accords migratoires avec les États-Unis",
+     "date": "Fri, 25 Dec 2026 07:15:52 GMT",
+     "source": "RFI"
+    },
     {
      "title": "De Rome à Bethléem, les appels à la paix au cœur des prières de Noël",
      "date": "Fri, 25 Dec 2026 05:47:24 GMT",
@@ -115,26 +135,6 @@
     {
      "title": "À la Une: la trêve de Noël entre l’Ukraine et la Russie sera-t-elle respectée?",
      "date": "Thu, 24 Dec 2026 08:45:41 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
-     "date": "Wed, 23 Dec 2026 20:38:25 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Restriction des exportations de puces électroniques: «un enjeu considérable aussi bien pour l'Europe que pour la Chine»",
-     "date": "Tue, 22 Dec 2026 14:53:28 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "30 et 31 juillet 2026: retour sur la crise migratoire de Ceuta",
-     "date": "Tue, 22 Dec 2026 10:52:53 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: la diplomate Catherine Pollard envisagée pour prendre la tête de l'ONU par intérim",
-     "date": "Tue, 22 Dec 2026 09:21:03 GMT",
      "source": "RFI"
     }
    ]

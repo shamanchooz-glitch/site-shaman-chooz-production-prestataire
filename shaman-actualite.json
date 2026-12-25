@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T19:45:44.626Z",
+ "updated": "2026-12-25T23:54:08.656Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-25T19:45:44.626Z",
+   "updated": "2026-12-25T23:54:08.656Z",
    "items": [
     {
      "title": "Retour sur les grands moments sportifs de l'année 2026",
@@ -49,11 +49,26 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-25T19:45:44.626Z",
+   "updated": "2026-12-25T23:54:08.656Z",
    "items": [
+    {
+     "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+     "date": "Fri, 25 Dec 2026 22:44:23 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Ouganda: Mugisha Muntu, ex-chef de l'armée et opposant, a été libéré",
+     "date": "Fri, 25 Dec 2026 22:48:22 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Soudan: l'armée accuse les paramilitaires des FSR d'avoir attaqué depuis l'Éthiopie",
      "date": "Fri, 25 Dec 2026 16:54:17 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Côte d'Ivoire: à Abidjan, les fêtes de fin d'année se passent aussi dans la solitude",
+     "date": "Fri, 25 Dec 2026 23:04:02 GMT",
      "source": "RFI"
     },
     {
@@ -75,27 +90,12 @@
      "title": "Côte d’Ivoire: les activités du PDCI-RDA provisoirement suspendues par la justice",
      "date": "Fri, 25 Dec 2026 13:39:50 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "L'Italie craint une augmentation de la pression migratoire depuis la Libye",
-     "date": "Fri, 25 Dec 2026 10:43:40 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Comores: la nouvelle loi sur l’entrée et le séjour des étrangers promulguée",
-     "date": "Fri, 25 Dec 2026 11:27:55 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Rwanda: des zones humides urbaines rénovées pour limiter les inondations à Kigali",
-     "date": "Fri, 25 Dec 2026 12:32:49 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-25T19:45:44.626Z",
+   "updated": "2026-12-25T23:54:08.656Z",
    "items": [
     {
      "title": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",

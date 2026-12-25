@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T23:26:12.224Z",
+ "updated": "2026-12-25T05:49:38.453Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-24T23:26:12.224Z",
+   "updated": "2026-12-25T05:49:38.453Z",
    "items": [
     {
      "title": "Au Japon, la Fédération de keirin, victime d'une cyberattaque, annule ses épreuves",
@@ -49,7 +49,7 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-24T23:26:12.224Z",
+   "updated": "2026-12-25T05:49:38.453Z",
    "items": [
     {
      "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
@@ -57,13 +57,8 @@
      "source": "RFI"
     },
     {
-     "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
-     "date": "Thu, 24 Dec 2026 22:48:20 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: une enquête anti-corruption ouverte après des propos d'Ousmane Sonko",
-     "date": "Thu, 24 Dec 2026 15:56:27 GMT",
+     "title": "Sénégal: Ousmane Sonko réagit à l’ouverture de l'enquête anti-corruption à son encontre",
+     "date": "Fri, 25 Dec 2026 00:15:51 GMT",
      "source": "RFI"
     },
     {
@@ -72,31 +67,41 @@
      "source": "RFI"
     },
     {
-     "title": "Tchad: arrestation du général Brahim Oki Dagache, haut responsable de la lutte antijihadiste",
-     "date": "Thu, 24 Dec 2026 05:01:36 GMT",
+     "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+     "date": "Thu, 24 Dec 2026 22:48:20 GMT",
      "source": "RFI"
     },
     {
-     "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
-     "date": "Thu, 24 Dec 2026 00:24:15 GMT",
+     "title": "Guinée-Bissau: le général Horta N'Tam gracie les militaires accusés de coup d'État",
+     "date": "Fri, 25 Dec 2026 03:35:01 GMT",
      "source": "RFI"
     },
     {
-     "title": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
-     "date": "Thu, 24 Dec 2026 11:41:31 GMT",
+     "title": "Afrique du Sud: la foudre tue six personnes pendant un match de football dans le nord du pays",
+     "date": "Thu, 24 Dec 2026 23:20:54 GMT",
      "source": "RFI"
     },
     {
-     "title": "Kenya: la suspension par la police des soirées chrétiennes «Pulpit Kwa Street» suscite l’incompréhension",
-     "date": "Thu, 24 Dec 2026 14:15:14 GMT",
+     "title": "Cameroun: un dispositif anti-choléra mis en place à Yaoundé",
+     "date": "Fri, 25 Dec 2026 03:45:01 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Bénin: rachat de l'opérateur Celtiis, «une opération gagnant-gagnant» pour Maroc Telecom et l'État",
+     "date": "Fri, 25 Dec 2026 00:35:06 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-24T23:26:12.224Z",
+   "updated": "2026-12-25T05:49:38.453Z",
    "items": [
+    {
+     "title": "De Rome à Bethléem, les appels à la paix au cœur des prières de Noël",
+     "date": "Fri, 25 Dec 2026 05:47:24 GMT",
+     "source": "RFI"
+    },
     {
      "title": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
      "date": "Thu, 24 Dec 2026 15:41:24 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "À la Une: la diplomate Catherine Pollard envisagée pour prendre la tête de l'ONU par intérim",
      "date": "Tue, 22 Dec 2026 09:21:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
-     "date": "Mon, 21 Dec 2026 21:48:04 GMT",
      "source": "RFI"
     }
    ]

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T05:43:02.299Z",
+ "updated": "2026-12-26T12:52:16.993Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-26T05:43:02.299Z",
+   "updated": "2026-12-26T12:52:16.993Z",
    "items": [
     {
      "title": "Retour sur les grands moments sportifs de l'année 2026",
@@ -49,8 +49,13 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-26T05:43:02.299Z",
+   "updated": "2026-12-26T12:52:16.993Z",
    "items": [
+    {
+     "title": "Tchad: au moins 56 soldats tués dans des combats avec les terroristes de Boko Haram",
+     "date": "Sat, 26 Dec 2026 08:32:06 GMT",
+     "source": "RFI"
+    },
     {
      "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
      "date": "Sat, 26 Dec 2026 01:09:24 GMT",
@@ -67,6 +72,11 @@
      "source": "RFI"
     },
     {
+     "title": "Du Bronx à La Nouvelle-Orléans, la cuisine ouest-africaine gagne les tables des États-Unis",
+     "date": "Sat, 26 Dec 2026 06:17:30 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
      "date": "Fri, 25 Dec 2026 22:44:23 GMT",
      "source": "RFI"
@@ -80,23 +90,18 @@
      "title": "Ouganda: Mugisha Muntu, ex-chef de l'armée et opposant, a été libéré",
      "date": "Fri, 25 Dec 2026 22:48:22 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Aux Comores, la menace d'une année blanche plane toujours sur l'université publique",
-     "date": "Sat, 26 Dec 2026 02:08:07 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Algérie: le chef d'état-major en visite au Niger pour renforcer la coopération militaire avec Niamey",
-     "date": "Sat, 26 Dec 2026 01:32:25 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-26T05:43:02.299Z",
+   "updated": "2026-12-26T12:52:16.993Z",
    "items": [
+    {
+     "title": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
+     "date": "Sat, 26 Dec 2026 09:45:14 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
      "date": "Fri, 25 Dec 2026 13:34:42 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "Secrétaire général de l’ONU : pourquoi aucun candidat ne fait consensus?",
      "date": "Thu, 24 Dec 2026 08:55:01 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: la trêve de Noël entre l’Ukraine et la Russie sera-t-elle respectée?",
-     "date": "Thu, 24 Dec 2026 08:45:41 GMT",
      "source": "RFI"
     }
    ]

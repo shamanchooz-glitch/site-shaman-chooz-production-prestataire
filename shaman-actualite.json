@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T23:54:08.656Z",
+ "updated": "2026-12-26T05:43:02.299Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-25T23:54:08.656Z",
+   "updated": "2026-12-26T05:43:02.299Z",
    "items": [
     {
      "title": "Retour sur les grands moments sportifs de l'année 2026",
@@ -49,16 +49,11 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-25T23:54:08.656Z",
+   "updated": "2026-12-26T05:43:02.299Z",
    "items": [
     {
-     "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
-     "date": "Fri, 25 Dec 2026 22:44:23 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ouganda: Mugisha Muntu, ex-chef de l'armée et opposant, a été libéré",
-     "date": "Fri, 25 Dec 2026 22:48:22 GMT",
+     "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+     "date": "Sat, 26 Dec 2026 01:09:24 GMT",
      "source": "RFI"
     },
     {
@@ -67,35 +62,40 @@
      "source": "RFI"
     },
     {
-     "title": "Côte d'Ivoire: à Abidjan, les fêtes de fin d'année se passent aussi dans la solitude",
-     "date": "Fri, 25 Dec 2026 23:04:02 GMT",
+     "title": "Gabon: les autorités annoncent l'expulsion prochaine d'une centaine de sans-papiers",
+     "date": "Sat, 26 Dec 2026 01:10:33 GMT",
      "source": "RFI"
     },
     {
-     "title": "Inondations meurtrières à Kinshasa: «La RDC est aussi un pays victime du changement climatique»",
-     "date": "Fri, 25 Dec 2026 16:01:27 GMT",
+     "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+     "date": "Fri, 25 Dec 2026 22:44:23 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
-     "date": "Thu, 24 Dec 2026 21:48:27 GMT",
+     "title": "Burkina Faso: un influent pasteur enlevé par des «hommes armés non identifiés» à Ouagadougou",
+     "date": "Sat, 26 Dec 2026 01:10:16 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: le président ordonne une enquête sur des accusations de détentions arbitraires et de tortures",
-     "date": "Fri, 25 Dec 2026 09:45:33 GMT",
+     "title": "Ouganda: Mugisha Muntu, ex-chef de l'armée et opposant, a été libéré",
+     "date": "Fri, 25 Dec 2026 22:48:22 GMT",
      "source": "RFI"
     },
     {
-     "title": "Côte d’Ivoire: les activités du PDCI-RDA provisoirement suspendues par la justice",
-     "date": "Fri, 25 Dec 2026 13:39:50 GMT",
+     "title": "Aux Comores, la menace d'une année blanche plane toujours sur l'université publique",
+     "date": "Sat, 26 Dec 2026 02:08:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Algérie: le chef d'état-major en visite au Niger pour renforcer la coopération militaire avec Niamey",
+     "date": "Sat, 26 Dec 2026 01:32:25 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-25T23:54:08.656Z",
+   "updated": "2026-12-26T05:43:02.299Z",
    "items": [
     {
      "title": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",

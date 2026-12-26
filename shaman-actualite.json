@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T12:52:16.993Z",
+ "updated": "2026-12-26T18:00:25.993Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-26T12:52:16.993Z",
+   "updated": "2026-12-26T18:00:25.993Z",
    "items": [
     {
      "title": "Retour sur les grands moments sportifs de l'année 2026",
@@ -49,7 +49,7 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-26T12:52:16.993Z",
+   "updated": "2026-12-26T18:00:25.993Z",
    "items": [
     {
      "title": "Tchad: au moins 56 soldats tués dans des combats avec les terroristes de Boko Haram",
@@ -59,6 +59,16 @@
     {
      "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
      "date": "Sat, 26 Dec 2026 01:09:24 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Sahara occidental: avec le départ de la Mission onusienne, le déminage du territoire mis à mal",
+     "date": "Sat, 26 Dec 2026 13:46:53 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Rétrospective 2026: Yan Diomandé, l’international ivoirien qui a bien grandi",
+     "date": "Sat, 26 Dec 2026 17:08:53 GMT",
      "source": "RFI"
     },
     {
@@ -80,22 +90,12 @@
      "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
      "date": "Fri, 25 Dec 2026 22:44:23 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Burkina Faso: un influent pasteur enlevé par des «hommes armés non identifiés» à Ouagadougou",
-     "date": "Sat, 26 Dec 2026 01:10:16 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Ouganda: Mugisha Muntu, ex-chef de l'armée et opposant, a été libéré",
-     "date": "Fri, 25 Dec 2026 22:48:22 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-26T12:52:16.993Z",
+   "updated": "2026-12-26T18:00:25.993Z",
    "items": [
     {
      "title": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",

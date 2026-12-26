@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T18:00:25.993Z",
+ "updated": "2026-12-26T21:42:10.877Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-26T18:00:25.993Z",
+   "updated": "2026-12-26T21:42:10.877Z",
    "items": [
     {
      "title": "Retour sur les grands moments sportifs de l'année 2026",
@@ -49,16 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-26T18:00:25.993Z",
+   "updated": "2026-12-26T21:42:10.877Z",
    "items": [
     {
-     "title": "Tchad: au moins 56 soldats tués dans des combats avec les terroristes de Boko Haram",
-     "date": "Sat, 26 Dec 2026 08:32:06 GMT",
+     "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+     "date": "Sat, 26 Dec 2026 21:33:03 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Tchad: des hommages aux soldats tchadiens après les affrontements meurtriers contre Boko Haram",
+     "date": "Sat, 26 Dec 2026 18:53:04 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Nigeria: des dizaines de morts après des mouvements de foule lors de distributions alimentaires",
+     "date": "Sat, 26 Dec 2026 18:27:11 GMT",
      "source": "RFI"
     },
     {
      "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
      "date": "Sat, 26 Dec 2026 01:09:24 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Maroc: le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
+     "date": "Sat, 26 Dec 2026 19:29:29 GMT",
      "source": "RFI"
     },
     {
@@ -72,30 +87,15 @@
      "source": "RFI"
     },
     {
-     "title": "Soudan: l'armée accuse les paramilitaires des FSR d'avoir attaqué depuis l'Éthiopie",
-     "date": "Fri, 25 Dec 2026 16:54:17 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Gabon: les autorités annoncent l'expulsion prochaine d'une centaine de sans-papiers",
-     "date": "Sat, 26 Dec 2026 01:10:33 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Du Bronx à La Nouvelle-Orléans, la cuisine ouest-africaine gagne les tables des États-Unis",
-     "date": "Sat, 26 Dec 2026 06:17:30 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
-     "date": "Fri, 25 Dec 2026 22:44:23 GMT",
+     "title": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
+     "date": "Sat, 26 Dec 2026 19:04:38 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-26T18:00:25.993Z",
+   "updated": "2026-12-26T21:42:10.877Z",
    "items": [
     {
      "title": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",

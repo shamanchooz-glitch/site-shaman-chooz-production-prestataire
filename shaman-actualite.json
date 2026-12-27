@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T01:26:09.756Z",
+ "updated": "2026-12-27T08:43:05.737Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-27T01:26:09.756Z",
+   "updated": "2026-12-27T08:43:05.737Z",
    "items": [
     {
      "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
@@ -49,16 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-27T01:26:09.756Z",
+   "updated": "2026-12-27T08:43:05.737Z",
    "items": [
+    {
+     "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+     "date": "Sun, 27 Dec 2026 03:08:03 GMT",
+     "source": "RFI"
+    },
     {
      "title": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
      "date": "Sat, 26 Dec 2026 22:41:35 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
-     "date": "Sat, 26 Dec 2026 21:33:03 GMT",
+     "title": "Expulsés du Niger, leur pays natal, des nomades arabes Mahamid témoignent: «Rien n'a été épargné»",
+     "date": "Sun, 27 Dec 2026 05:33:11 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Sahara occidental: quelles conséquences économiques après le retrait de la Mission onusienne?",
+     "date": "Sun, 27 Dec 2026 03:15:58 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: les enquêteurs sur les accusations de détentions arbitraires et de tortures refoulés",
+     "date": "Sun, 27 Dec 2026 03:32:18 GMT",
      "source": "RFI"
     },
     {
@@ -67,35 +82,20 @@
      "source": "RFI"
     },
     {
-     "title": "Nigeria: des dizaines de morts après des mouvements de foule lors de distributions alimentaires",
-     "date": "Sat, 26 Dec 2026 18:27:11 GMT",
+     "title": "«Ces opérations ne se font plus»: en Gambie, le difficile accès aux soins dans les zones reculées",
+     "date": "Sun, 27 Dec 2026 03:32:53 GMT",
      "source": "RFI"
     },
     {
-     "title": "Maroc: le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
-     "date": "Sat, 26 Dec 2026 19:29:29 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sahara occidental: avec le départ de la Mission onusienne, le déminage du territoire mis à mal",
-     "date": "Sat, 26 Dec 2026 13:46:53 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Rétrospective 2026: Yan Diomandé, l’international ivoirien qui a bien grandi",
-     "date": "Sat, 26 Dec 2026 17:08:53 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
-     "date": "Sat, 26 Dec 2026 19:04:38 GMT",
+     "title": "Dans le centre du Nigeria, le pari d'une école pour rapprocher chrétiens et musulmans",
+     "date": "Sun, 27 Dec 2026 03:18:37 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-27T01:26:09.756Z",
+   "updated": "2026-12-27T08:43:05.737Z",
    "items": [
     {
      "title": "Espace année zéro, où le risque d'une militarisation nucléaire en orbite",

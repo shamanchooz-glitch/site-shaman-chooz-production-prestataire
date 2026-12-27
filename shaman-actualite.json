@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-27T08:43:05.737Z",
+ "updated": "2026-12-27T16:03:17.160Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-27T08:43:05.737Z",
+   "updated": "2026-12-27T16:03:17.160Z",
    "items": [
+    {
+     "title": "En garde ! Mondial Sports à la découverte de l’escrime",
+     "date": "Sun, 27 Dec 2026 09:00:02 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
      "date": "Sat, 26 Dec 2026 22:15:19 GMT",
@@ -39,20 +44,15 @@
      "title": "Premier League: la relégation «n'arrivera pas» à Manchester United, promet Bruno Fernandes",
      "date": "Sun, 20 Dec 2026 20:41:12 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Handball: les Bleues écrasent l'Allemagne et remportent leur deuxième Euro",
-     "date": "Sun, 20 Dec 2026 18:40:53 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-27T08:43:05.737Z",
+   "updated": "2026-12-27T16:03:17.160Z",
    "items": [
     {
-     "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+     "title": "Cameroun: de nombreux morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
      "date": "Sun, 27 Dec 2026 03:08:03 GMT",
      "source": "RFI"
     },
@@ -64,6 +64,11 @@
     {
      "title": "Expulsés du Niger, leur pays natal, des nomades arabes Mahamid témoignent: «Rien n'a été épargné»",
      "date": "Sun, 27 Dec 2026 05:33:11 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Mauritanie: tensions à Nouakchott autour du sit-in d'un orpailleur, l'opposition dénonce l'agression d'une députée",
+     "date": "Sun, 27 Dec 2026 11:44:59 GMT",
      "source": "RFI"
     },
     {
@@ -85,18 +90,18 @@
      "title": "«Ces opérations ne se font plus»: en Gambie, le difficile accès aux soins dans les zones reculées",
      "date": "Sun, 27 Dec 2026 03:32:53 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Dans le centre du Nigeria, le pari d'une école pour rapprocher chrétiens et musulmans",
-     "date": "Sun, 27 Dec 2026 03:18:37 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-27T08:43:05.737Z",
+   "updated": "2026-12-27T16:03:17.160Z",
    "items": [
+    {
+     "title": "Fêtes de fin d'année: les programmes télévisés incontournables dans le monde",
+     "date": "Sun, 27 Dec 2026 09:29:09 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Espace année zéro, où le risque d'une militarisation nucléaire en orbite",
      "date": "Sat, 26 Dec 2026 23:00:01 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "De Rome à Bethléem, les appels à la paix au cœur des prières de Noël",
      "date": "Fri, 25 Dec 2026 05:47:24 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
-     "date": "Thu, 24 Dec 2026 15:41:24 GMT",
      "source": "RFI"
     }
    ]

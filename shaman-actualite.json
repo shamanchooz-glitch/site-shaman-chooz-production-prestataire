@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T00:57:47.587Z",
+ "updated": "2026-12-28T07:59:20.236Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-28T00:57:47.587Z",
+   "updated": "2026-12-28T07:59:20.236Z",
    "items": [
     {
      "title": "Boxing Day: l'immense bol d'air pour Manchester United, Arsenal se fait piéger à Crystal Palace",
@@ -49,11 +49,21 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-28T00:57:47.587Z",
+   "updated": "2026-12-28T07:59:20.236Z",
    "items": [
     {
      "title": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
      "date": "Sun, 27 Dec 2026 19:59:32 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Zambie: la société civile se mobilise contre la suppression de la limite des mandats présidentiels",
+     "date": "Mon, 28 Dec 2026 06:09:22 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Sahara occidental: à Laâyoune, la fin du mandat de la Minurso suscite des inquiétudes",
+     "date": "Mon, 28 Dec 2026 03:45:42 GMT",
      "source": "RFI"
     },
     {
@@ -62,13 +72,8 @@
      "source": "RFI"
     },
     {
-     "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
-     "date": "Sun, 27 Dec 2026 16:07:59 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sone Aluko devient le premier Africain à diriger une équipe de Premier League",
-     "date": "Sun, 27 Dec 2026 21:21:46 GMT",
+     "title": "Algérie: fin des échanges entre le Niger et le Tchad après la mort de soldats tchadiens dans des affrontements avec Boko Haram",
+     "date": "Mon, 28 Dec 2026 06:42:54 GMT",
      "source": "RFI"
     },
     {
@@ -77,25 +82,20 @@
      "source": "RFI"
     },
     {
-     "title": "Soudan du Sud: rester dans des camps ou retourner en ville, le dilemme des déplacés de Malakal [2/2]",
-     "date": "Sun, 27 Dec 2026 23:00:01 GMT",
+     "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+     "date": "Sun, 27 Dec 2026 16:07:59 GMT",
      "source": "RFI"
     },
     {
-     "title": "Le sélectionneur de la Guinée, Paulo Duarte, démissionne sur fond de salaires impayés",
-     "date": "Sun, 27 Dec 2026 22:11:49 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Rétrospective 2026: CAN, Mondial et départ de Petkovic, l'année compliquée pour les Fennecs",
-     "date": "Sun, 27 Dec 2026 18:46:52 GMT",
+     "title": "Présidentielle au Nigeria: à trois semaines du scrutin, la candidature d'Atiku Abubakar reste incertaine",
+     "date": "Mon, 28 Dec 2026 03:39:24 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-28T00:57:47.587Z",
+   "updated": "2026-12-28T07:59:20.236Z",
    "items": [
     {
      "title": "Fêtes de fin d'année: les programmes télévisés incontournables dans le monde",

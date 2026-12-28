@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-28T07:59:20.236Z",
+ "updated": "2026-12-28T18:56:04.370Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-28T07:59:20.236Z",
+   "updated": "2026-12-28T18:56:04.370Z",
    "items": [
+    {
+     "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
+     "date": "Mon, 28 Dec 2026 10:57:46 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Boxing Day: l'immense bol d'air pour Manchester United, Arsenal se fait piéger à Crystal Palace",
      "date": "Sun, 27 Dec 2026 21:44:49 GMT",
@@ -39,64 +44,64 @@
      "title": "Handballeur star de la RDC, Gauthier Mvumbi prend sa retraite: «L'important, c'est que j'ai été moi-même»",
      "date": "Tue, 22 Dec 2026 13:12:19 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Boxe: désillusion pour Tony Yoka, tombé K.O. contre Jarrell Miller",
-     "date": "Sun, 20 Dec 2026 22:50:24 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-28T07:59:20.236Z",
+   "updated": "2026-12-28T18:56:04.370Z",
    "items": [
     {
-     "title": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
-     "date": "Sun, 27 Dec 2026 19:59:32 GMT",
+     "title": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
+     "date": "Mon, 28 Dec 2026 16:03:39 GMT",
      "source": "RFI"
     },
     {
-     "title": "Zambie: la société civile se mobilise contre la suppression de la limite des mandats présidentiels",
-     "date": "Mon, 28 Dec 2026 06:09:22 GMT",
+     "title": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+     "date": "Mon, 28 Dec 2026 14:24:26 GMT",
      "source": "RFI"
     },
     {
-     "title": "Sahara occidental: à Laâyoune, la fin du mandat de la Minurso suscite des inquiétudes",
-     "date": "Mon, 28 Dec 2026 03:45:42 GMT",
+     "title": "Est de la RDC: les bombardements se poursuivent autour de la cité de Sange, les efforts humanitaires se multiplient",
+     "date": "Mon, 28 Dec 2026 13:19:24 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
-     "date": "Sun, 27 Dec 2026 23:04:00 GMT",
+     "title": "Attaque meurtrière contre l’armée tchadienne: «JAS opère dans une terrain qu’il connaît bien»",
+     "date": "Mon, 28 Dec 2026 14:50:43 GMT",
      "source": "RFI"
     },
     {
-     "title": "Algérie: fin des échanges entre le Niger et le Tchad après la mort de soldats tchadiens dans des affrontements avec Boko Haram",
-     "date": "Mon, 28 Dec 2026 06:42:54 GMT",
+     "title": "CAN 2027: malgré les doutes sur les préparatifs, Patrice Motsepe réaffirme sa confiance",
+     "date": "Mon, 28 Dec 2026 16:16:30 GMT",
      "source": "RFI"
     },
     {
-     "title": "Est de la RDC: à Uvira, les combats perturbent l'approvisionnement des marchés et font flamber les prix",
-     "date": "Sun, 27 Dec 2026 22:40:42 GMT",
+     "title": "Sénégal: mobilisation contre la condamnation à mort d’une ressortissante pour meurtre en Arabie saoudite",
+     "date": "Mon, 28 Dec 2026 10:07:11 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
-     "date": "Sun, 27 Dec 2026 16:07:59 GMT",
+     "title": "Cameroun: la recherche des responsables se poursuit après la bousculade mortelle au concert de Tiakola",
+     "date": "Mon, 28 Dec 2026 13:50:05 GMT",
      "source": "RFI"
     },
     {
-     "title": "Présidentielle au Nigeria: à trois semaines du scrutin, la candidature d'Atiku Abubakar reste incertaine",
-     "date": "Mon, 28 Dec 2026 03:39:24 GMT",
+     "title": "Les travailleurs kényans de l’IA mis en lumière par un documentaire projeté à Nairobi",
+     "date": "Mon, 28 Dec 2026 14:30:01 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-28T07:59:20.236Z",
+   "updated": "2026-12-28T18:56:04.370Z",
    "items": [
+    {
+     "title": "À la Une: les États-Unis intensifient la pression sur Cuba",
+     "date": "Mon, 28 Dec 2026 08:56:38 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Fêtes de fin d'année: les programmes télévisés incontournables dans le monde",
      "date": "Sun, 27 Dec 2026 09:29:09 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "Retour sur l'année 2026: en Afrique, multiplication des accords migratoires avec les États-Unis",
      "date": "Fri, 25 Dec 2026 07:15:52 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "De Rome à Bethléem, les appels à la paix au cœur des prières de Noël",
-     "date": "Fri, 25 Dec 2026 05:47:24 GMT",
      "source": "RFI"
     }
    ]

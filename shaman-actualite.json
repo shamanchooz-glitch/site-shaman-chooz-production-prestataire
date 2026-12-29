@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T18:56:04.370Z",
+ "updated": "2026-12-29T02:20:45.420Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-28T18:56:04.370Z",
+   "updated": "2026-12-29T02:20:45.420Z",
    "items": [
     {
      "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
@@ -49,11 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-28T18:56:04.370Z",
+   "updated": "2026-12-29T02:20:45.420Z",
    "items": [
+    {
+     "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+     "date": "Mon, 28 Dec 2026 21:33:01 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye",
+     "date": "Mon, 28 Dec 2026 19:01:09 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente",
+     "date": "Mon, 28 Dec 2026 20:39:56 GMT",
+     "source": "RFI"
+    },
     {
      "title": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
      "date": "Mon, 28 Dec 2026 16:03:39 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Angola: à Benguela, huit mois après les inondations, les sinistrés ni indemnisés, ni relogés",
+     "date": "Mon, 28 Dec 2026 23:00:05 GMT",
      "source": "RFI"
     },
     {
@@ -62,41 +82,26 @@
      "source": "RFI"
     },
     {
-     "title": "Est de la RDC: les bombardements se poursuivent autour de la cité de Sange, les efforts humanitaires se multiplient",
-     "date": "Mon, 28 Dec 2026 13:19:24 GMT",
+     "title": "Affaire Air Guinée: le procès de l'opposant Cellou Dalein Diallo renvoyé à mars 2027",
+     "date": "Mon, 28 Dec 2026 21:58:09 GMT",
      "source": "RFI"
     },
     {
-     "title": "Attaque meurtrière contre l’armée tchadienne: «JAS opère dans une terrain qu’il connaît bien»",
-     "date": "Mon, 28 Dec 2026 14:50:43 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "CAN 2027: malgré les doutes sur les préparatifs, Patrice Motsepe réaffirme sa confiance",
-     "date": "Mon, 28 Dec 2026 16:16:30 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: mobilisation contre la condamnation à mort d’une ressortissante pour meurtre en Arabie saoudite",
-     "date": "Mon, 28 Dec 2026 10:07:11 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Cameroun: la recherche des responsables se poursuit après la bousculade mortelle au concert de Tiakola",
-     "date": "Mon, 28 Dec 2026 13:50:05 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Les travailleurs kényans de l’IA mis en lumière par un documentaire projeté à Nairobi",
-     "date": "Mon, 28 Dec 2026 14:30:01 GMT",
+     "title": "Avec de nouvelles variétés de thé, le Kenya espère conquérir de nouveaux marchés",
+     "date": "Mon, 28 Dec 2026 23:00:02 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-28T18:56:04.370Z",
+   "updated": "2026-12-29T02:20:45.420Z",
    "items": [
+    {
+     "title": "ONU: les attaques contre les personnes LGBTQ+ menacent aussi la démocratie, alerte Volker Türk",
+     "date": "Mon, 28 Dec 2026 19:41:00 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: les États-Unis intensifient la pression sur Cuba",
      "date": "Mon, 28 Dec 2026 08:56:38 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "À la Une: fallait-il une nouvelle série «Harry Potter»?",
      "date": "Fri, 25 Dec 2026 08:24:24 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Retour sur l'année 2026: en Afrique, multiplication des accords migratoires avec les États-Unis",
-     "date": "Fri, 25 Dec 2026 07:15:52 GMT",
      "source": "RFI"
     }
    ]

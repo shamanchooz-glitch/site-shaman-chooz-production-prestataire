@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T10:48:09.068Z",
+ "updated": "2026-12-29T18:45:46.015Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-29T10:48:09.068Z",
+   "updated": "2026-12-29T18:45:46.015Z",
    "items": [
     {
      "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
@@ -49,8 +49,13 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-29T10:48:09.068Z",
+   "updated": "2026-12-29T18:45:46.015Z",
    "items": [
+    {
+     "title": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+     "date": "Tue, 29 Dec 2026 18:04:39 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs",
      "date": "Tue, 29 Dec 2026 03:00:46 GMT",
@@ -72,6 +77,11 @@
      "source": "RFI"
     },
     {
+     "title": "En Tunisie, former des médiateurs culturels pour promouvoir une histoire et un patrimoine foisonnants",
+     "date": "Tue, 29 Dec 2026 12:43:45 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
      "date": "Mon, 28 Dec 2026 21:33:01 GMT",
      "source": "RFI"
@@ -80,22 +90,12 @@
      "title": "Soudan: Khartoum qualifie l'Éthiopie d'«État agresseur», des milliers de déplacés dans l'État de Gedaref",
      "date": "Tue, 29 Dec 2026 03:06:09 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente",
-     "date": "Mon, 28 Dec 2026 20:39:56 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: à Kinshasa, la Première ministre au chevet des victimes des inondations",
-     "date": "Tue, 29 Dec 2026 02:59:42 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-29T10:48:09.068Z",
+   "updated": "2026-12-29T18:45:46.015Z",
    "items": [
     {
      "title": "À la Une: Donald Trump seul contre tous",

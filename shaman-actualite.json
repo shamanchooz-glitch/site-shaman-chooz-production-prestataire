@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-30T07:51:09.494Z",
+ "updated": "2026-12-30T15:59:41.189Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-30T07:51:09.494Z",
+   "updated": "2026-12-30T15:59:41.189Z",
    "items": [
+    {
+     "title": "Football: le gardien de Santos, Diogenes, décédé après un accident de bateau",
+     "date": "Wed, 30 Dec 2026 11:00:04 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Rétrospective: une année de chutes et de rebonds pour la cycliste mauricienne Kim Le Court-Pienaar",
+     "date": "Wed, 30 Dec 2026 10:31:22 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Premier League: Manchester City freiné, Leeds au pied du podium",
+     "date": "Tue, 29 Dec 2026 22:52:31 GMT",
+     "source": "RFI"
+    },
     {
      "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
      "date": "Mon, 28 Dec 2026 10:57:46 GMT",
@@ -29,31 +44,21 @@
      "title": "Retour sur les grands moments sportifs de l'année 2026",
      "date": "Fri, 25 Dec 2026 08:49:35 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Au Japon, la Fédération de keirin, victime d'une cyberattaque, annule ses épreuves",
-     "date": "Thu, 24 Dec 2026 13:27:29 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Boxe: «Cédric Doumbé sait construire une histoire», estime le promoteur de Jake Paul",
-     "date": "Wed, 23 Dec 2026 09:06:03 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Handballeur star de la RDC, Gauthier Mvumbi prend sa retraite: «L'important, c'est que j'ai été moi-même»",
-     "date": "Tue, 22 Dec 2026 13:12:19 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-30T07:51:09.494Z",
+   "updated": "2026-12-30T15:59:41.189Z",
    "items": [
     {
-     "title": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
-     "date": "Tue, 29 Dec 2026 20:22:45 GMT",
+     "title": "République du Congo: la libération des opposants Mokoko et Salissa saluée par leurs proches et la société civile",
+     "date": "Wed, 30 Dec 2026 14:05:26 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Vatican: le pape accepte «la démission» de l'archevêque de Rabat, accusé de violences sexuelles",
+     "date": "Wed, 30 Dec 2026 11:39:36 GMT",
      "source": "RFI"
     },
     {
@@ -67,36 +72,41 @@
      "source": "RFI"
     },
     {
-     "title": "Soudan: le chef de la diplomatie libyenne en visite à Khartoum, une première depuis 2023",
-     "date": "Wed, 30 Dec 2026 03:21:06 GMT",
+     "title": "Soudan du Sud: l’ONG MSF a dû fermer temporairement deux autres hôpitaux dans l’est du pays",
+     "date": "Wed, 30 Dec 2026 11:18:30 GMT",
      "source": "RFI"
     },
     {
-     "title": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
-     "date": "Tue, 29 Dec 2026 18:04:39 GMT",
+     "title": "Au Nigeria, des panneaux solaires chinois de plus en plus incontournables",
+     "date": "Wed, 30 Dec 2026 11:23:23 GMT",
      "source": "RFI"
     },
     {
-     "title": "Attaques jihadistes au lac Tchad: «Nous sommes quasiment seuls dans cette lutte», selon Ndjamena",
-     "date": "Wed, 30 Dec 2026 06:50:13 GMT",
+     "title": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+     "date": "Tue, 29 Dec 2026 20:22:45 GMT",
      "source": "RFI"
     },
     {
-     "title": "Maurice salue le choix du Kenya pour le prochain sommet du Commonwealth, plutôt que les Maldives",
-     "date": "Wed, 30 Dec 2026 04:27:02 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "RDC: où sont passés les présumés détenus du Palais de marbre?",
-     "date": "Tue, 29 Dec 2026 22:44:13 GMT",
+     "title": "Côte d’Ivoire: comment la filière caoutchouc s’adapte au nouveau règlement européen contre la déforestation",
+     "date": "Wed, 30 Dec 2026 13:02:13 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-30T07:51:09.494Z",
+   "updated": "2026-12-30T15:59:41.189Z",
    "items": [
+    {
+     "title": "À la Une: le régime cubain va-t-il tomber?",
+     "date": "Wed, 30 Dec 2026 09:12:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Économie mondiale: «Ce serait une erreur d'attendre la fin du mandat de Trump en espérant retrouver le monde d'avant»",
+     "date": "Wed, 30 Dec 2026 08:32:49 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: Donald Trump seul contre tous",
      "date": "Tue, 29 Dec 2026 09:56:39 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
      "date": "Sat, 26 Dec 2026 09:45:14 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
-     "date": "Fri, 25 Dec 2026 13:34:42 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "L’intelligence artificielle va-t-elle remplacer les journalistes?",
-     "date": "Fri, 25 Dec 2026 11:22:30 GMT",
      "source": "RFI"
     }
    ]

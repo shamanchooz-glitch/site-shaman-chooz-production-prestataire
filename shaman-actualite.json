@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T00:29:33.362Z",
+ "updated": "2026-12-30T07:51:09.494Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-30T00:29:33.362Z",
+   "updated": "2026-12-30T07:51:09.494Z",
    "items": [
     {
      "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
@@ -49,11 +49,16 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-30T00:29:33.362Z",
+   "updated": "2026-12-30T07:51:09.494Z",
    "items": [
     {
-     "title": "Congo-Brazzaville: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+     "title": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
      "date": "Tue, 29 Dec 2026 20:22:45 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Madagascar: 13 personnes accusées de tentative de meurtre contre le président toujours en attente d’un procès",
+     "date": "Wed, 30 Dec 2026 06:57:25 GMT",
      "source": "RFI"
     },
     {
@@ -62,40 +67,35 @@
      "source": "RFI"
     },
     {
+     "title": "Soudan: le chef de la diplomatie libyenne en visite à Khartoum, une première depuis 2023",
+     "date": "Wed, 30 Dec 2026 03:21:06 GMT",
+     "source": "RFI"
+    },
+    {
      "title": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
      "date": "Tue, 29 Dec 2026 18:04:39 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Attaques jihadistes au lac Tchad: «Nous sommes quasiment seuls dans cette lutte», selon Ndjamena",
+     "date": "Wed, 30 Dec 2026 06:50:13 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Maurice salue le choix du Kenya pour le prochain sommet du Commonwealth, plutôt que les Maldives",
+     "date": "Wed, 30 Dec 2026 04:27:02 GMT",
      "source": "RFI"
     },
     {
      "title": "RDC: où sont passés les présumés détenus du Palais de marbre?",
      "date": "Tue, 29 Dec 2026 22:44:13 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga",
-     "date": "Tue, 29 Dec 2026 21:29:32 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Nigeria: 41 morts dans l'accident d'un camion surchargé dans l'État de Niger",
-     "date": "Tue, 29 Dec 2026 22:31:50 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs",
-     "date": "Tue, 29 Dec 2026 03:00:46 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
-     "date": "Tue, 29 Dec 2026 06:25:13 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-30T00:29:33.362Z",
+   "updated": "2026-12-30T07:51:09.494Z",
    "items": [
     {
      "title": "À la Une: Donald Trump seul contre tous",

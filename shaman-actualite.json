@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-30T15:59:41.189Z",
+ "updated": "2026-12-30T22:00:04.748Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-30T15:59:41.189Z",
+   "updated": "2026-12-30T22:00:04.748Z",
    "items": [
+    {
+     "title": "Basket: Cooper Flagg, la nouvelle étoile américaine de la NBA",
+     "date": "Wed, 30 Dec 2026 16:29:30 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Football: le gardien de Santos, Diogenes, décédé après un accident de bateau",
      "date": "Wed, 30 Dec 2026 11:00:04 GMT",
@@ -39,21 +44,21 @@
      "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
      "date": "Sat, 26 Dec 2026 22:15:19 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Retour sur les grands moments sportifs de l'année 2026",
-     "date": "Fri, 25 Dec 2026 08:49:35 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-30T15:59:41.189Z",
+   "updated": "2026-12-30T22:00:04.748Z",
    "items": [
     {
      "title": "République du Congo: la libération des opposants Mokoko et Salissa saluée par leurs proches et la société civile",
      "date": "Wed, 30 Dec 2026 14:05:26 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "CAN 2027: Omar Daf remplace Claude Le Roy à la tête de la sélection de la République du Congo",
+     "date": "Wed, 30 Dec 2026 20:39:21 GMT",
      "source": "RFI"
     },
     {
@@ -85,17 +90,12 @@
      "title": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
      "date": "Tue, 29 Dec 2026 20:22:45 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Côte d’Ivoire: comment la filière caoutchouc s’adapte au nouveau règlement européen contre la déforestation",
-     "date": "Wed, 30 Dec 2026 13:02:13 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-30T15:59:41.189Z",
+   "updated": "2026-12-30T22:00:04.748Z",
    "items": [
     {
      "title": "À la Une: le régime cubain va-t-il tomber?",

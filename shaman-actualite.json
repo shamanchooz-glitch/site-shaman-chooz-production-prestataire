@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T02:33:55.285Z",
+ "updated": "2026-12-31T10:39:34.313Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-31T02:33:55.285Z",
+   "updated": "2026-12-31T10:39:34.313Z",
    "items": [
     {
      "title": "Basket: Cooper Flagg, la nouvelle étoile américaine de la NBA",
@@ -49,11 +49,31 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-31T02:33:55.285Z",
+   "updated": "2026-12-31T10:39:34.313Z",
    "items": [
+    {
+     "title": "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
+     "date": "Thu, 31 Dec 2026 10:13:31 GMT",
+     "source": "RFI"
+    },
     {
      "title": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
      "date": "Wed, 30 Dec 2026 22:27:07 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Quatre mois de détention de Moussa Kaka au Niger: «Que le début de 2027 soit le moment de sa libération»",
+     "date": "Thu, 31 Dec 2026 08:04:02 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Moussa Kaka «est une voix connue et respectée dans la région du Sahel», dit le chercheur Seidik Abba",
+     "date": "Thu, 31 Dec 2026 06:48:33 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
+     "date": "Thu, 31 Dec 2026 03:39:07 GMT",
      "source": "RFI"
     },
     {
@@ -62,41 +82,31 @@
      "source": "RFI"
     },
     {
-     "title": "CAN 2027: Omar Daf remplace Claude Le Roy à la tête de la sélection de la République du Congo",
-     "date": "Wed, 30 Dec 2026 20:39:21 GMT",
+     "title": "Rétrospectives: les Lions de l’Atlas du Maroc, une année au goût d’inachevé",
+     "date": "Thu, 31 Dec 2026 06:20:23 GMT",
      "source": "RFI"
     },
     {
-     "title": "Soudan: des images satellites témoignent de l'ampleur de l'attaque des FSR à Qadarif",
-     "date": "Thu, 31 Dec 2026 00:40:05 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Madagascar: 13 personnes accusées de tentative de meurtre contre le président toujours en attente d’un procès",
-     "date": "Wed, 30 Dec 2026 06:57:25 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Produits africains et fêtes de fin d'année: Madagascar veut relancer sa production de café [4/5]",
-     "date": "Wed, 30 Dec 2026 23:41:51 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Vatican: le pape accepte «la démission» de l'archevêque de Rabat, accusé de violences sexuelles",
-     "date": "Wed, 30 Dec 2026 11:39:36 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Le poisson à l'étouffée, un repas de choix sur les tables gabonaises pour fêter la fin d'année",
-     "date": "Wed, 30 Dec 2026 23:18:57 GMT",
+     "title": "[Édition 2026] Portraits d'artistes en un mot, un geste, un silence",
+     "date": "Thu, 31 Dec 2026 08:51:43 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-31T02:33:55.285Z",
+   "updated": "2026-12-31T10:39:34.313Z",
    "items": [
+    {
+     "title": "Fin de la Finul: quel avenir pour les «casques bleus» de l’ONU?",
+     "date": "Thu, 31 Dec 2026 09:47:40 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "À la Une: l’heure du bilan pour Emmanuel Macron",
+     "date": "Thu, 31 Dec 2026 08:16:21 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: le régime cubain va-t-il tomber?",
      "date": "Wed, 30 Dec 2026 09:12:13 GMT",
@@ -125,16 +135,6 @@
     {
      "title": "Fêtes de fin d'année: les programmes télévisés incontournables dans le monde",
      "date": "Sun, 27 Dec 2026 09:29:09 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Espace année zéro, où le risque d'une militarisation nucléaire en orbite",
-     "date": "Sat, 26 Dec 2026 23:00:01 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
-     "date": "Sat, 26 Dec 2026 09:45:14 GMT",
      "source": "RFI"
     }
    ]

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T22:00:04.748Z",
+ "updated": "2026-12-31T02:33:55.285Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-30T22:00:04.748Z",
+   "updated": "2026-12-31T02:33:55.285Z",
    "items": [
     {
      "title": "Basket: Cooper Flagg, la nouvelle étoile américaine de la NBA",
@@ -49,8 +49,13 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-30T22:00:04.748Z",
+   "updated": "2026-12-31T02:33:55.285Z",
    "items": [
+    {
+     "title": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
+     "date": "Wed, 30 Dec 2026 22:27:07 GMT",
+     "source": "RFI"
+    },
     {
      "title": "République du Congo: la libération des opposants Mokoko et Salissa saluée par leurs proches et la société civile",
      "date": "Wed, 30 Dec 2026 14:05:26 GMT",
@@ -62,8 +67,8 @@
      "source": "RFI"
     },
     {
-     "title": "Vatican: le pape accepte «la démission» de l'archevêque de Rabat, accusé de violences sexuelles",
-     "date": "Wed, 30 Dec 2026 11:39:36 GMT",
+     "title": "Soudan: des images satellites témoignent de l'ampleur de l'attaque des FSR à Qadarif",
+     "date": "Thu, 31 Dec 2026 00:40:05 GMT",
      "source": "RFI"
     },
     {
@@ -72,30 +77,25 @@
      "source": "RFI"
     },
     {
-     "title": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
-     "date": "Tue, 29 Dec 2026 23:31:02 GMT",
+     "title": "Produits africains et fêtes de fin d'année: Madagascar veut relancer sa production de café [4/5]",
+     "date": "Wed, 30 Dec 2026 23:41:51 GMT",
      "source": "RFI"
     },
     {
-     "title": "Soudan du Sud: l’ONG MSF a dû fermer temporairement deux autres hôpitaux dans l’est du pays",
-     "date": "Wed, 30 Dec 2026 11:18:30 GMT",
+     "title": "Vatican: le pape accepte «la démission» de l'archevêque de Rabat, accusé de violences sexuelles",
+     "date": "Wed, 30 Dec 2026 11:39:36 GMT",
      "source": "RFI"
     },
     {
-     "title": "Au Nigeria, des panneaux solaires chinois de plus en plus incontournables",
-     "date": "Wed, 30 Dec 2026 11:23:23 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
-     "date": "Tue, 29 Dec 2026 20:22:45 GMT",
+     "title": "Le poisson à l'étouffée, un repas de choix sur les tables gabonaises pour fêter la fin d'année",
+     "date": "Wed, 30 Dec 2026 23:18:57 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-30T22:00:04.748Z",
+   "updated": "2026-12-31T02:33:55.285Z",
    "items": [
     {
      "title": "À la Une: le régime cubain va-t-il tomber?",

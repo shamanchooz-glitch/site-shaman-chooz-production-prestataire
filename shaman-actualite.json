@@ -1,12 +1,17 @@
 {
- "updated": "2027-01-01T00:22:54.395Z",
+ "updated": "2027-01-01T08:07:56.357Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2027-01-01T00:22:54.395Z",
+   "updated": "2027-01-01T08:07:56.357Z",
    "items": [
     {
-     "title": "MMA: que réserve l'année 2027 pour les combattants français et africains à l'UFC ?",
+     "title": "Quinze événements sportifs à ne pas manquer en 2027",
+     "date": "Fri, 01 Jan 2027 07:10:10 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "MMA: que réserve l'année 2027 pour les combattants français et africains à l'UFC?",
      "date": "Thu, 31 Dec 2026 20:00:39 GMT",
      "source": "RFI"
     },
@@ -39,64 +44,64 @@
      "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
      "date": "Mon, 28 Dec 2026 10:57:46 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Boxing Day: l'immense bol d'air pour Manchester United, Arsenal se fait piéger à Crystal Palace",
-     "date": "Sun, 27 Dec 2026 21:44:49 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2027-01-01T00:22:54.395Z",
+   "updated": "2027-01-01T08:07:56.357Z",
    "items": [
+    {
+     "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
+     "date": "Fri, 01 Jan 2027 04:58:26 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L'armée soudanaise détaille l'implication des Émirats arabes Unis et de l'Éthiopie dans le conflit",
+     "date": "Fri, 01 Jan 2027 05:45:18 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "RDC: «Ebola continue de se propager vers de nouvelles zones où les structures sanitaires sont peu préparées»",
+     "date": "Fri, 01 Jan 2027 06:01:06 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Décès de l’historien Gérard Prunier, fin connaisseur de l'Afrique: «Il ne cachait pas son point de vue»",
+     "date": "Fri, 01 Jan 2027 06:16:43 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
      "date": "Thu, 31 Dec 2026 21:25:01 GMT",
      "source": "RFI"
     },
     {
-     "title": "Mali: le président de la Jeunesse Tabital Pulaaku appréhendé à son tour par la sécurité d'État",
-     "date": "Thu, 31 Dec 2026 12:35:50 GMT",
+     "title": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+     "date": "Thu, 31 Dec 2026 23:27:47 GMT",
      "source": "RFI"
     },
     {
-     "title": "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
-     "date": "Thu, 31 Dec 2026 10:13:31 GMT",
+     "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
+     "date": "Fri, 01 Jan 2027 00:22:40 GMT",
      "source": "RFI"
     },
     {
-     "title": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
-     "date": "Wed, 30 Dec 2026 22:27:07 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Quatre mois de détention de Moussa Kaka au Niger: «Que le début de 2027 soit le moment de sa libération»",
-     "date": "Thu, 31 Dec 2026 08:04:02 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Moussa Kaka «est une voix connue et respectée dans la région du Sahel», dit le chercheur Seidik Abba",
-     "date": "Thu, 31 Dec 2026 06:48:33 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Afrique: des cyberattaques en hausse de 420% entre 2016 et 2025, selon une plateforme de veille stratégique",
-     "date": "Thu, 31 Dec 2026 11:07:11 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
-     "date": "Thu, 31 Dec 2026 03:39:07 GMT",
+     "title": "Sénégal: Ousmane Sonko met en cause le frère du président devant les enquêteurs de l'Ofnac",
+     "date": "Fri, 01 Jan 2027 03:22:05 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2027-01-01T00:22:54.395Z",
+   "updated": "2027-01-01T08:07:56.357Z",
    "items": [
+    {
+     "title": "Ces rendez-vous immanquables qui vont marquer 2027",
+     "date": "Fri, 01 Jan 2027 05:56:01 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
      "date": "Thu, 31 Dec 2026 23:35:20 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "ONU: les attaques contre les personnes LGBTQ+ menacent aussi la démocratie, alerte Volker Türk",
      "date": "Mon, 28 Dec 2026 19:41:00 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: les États-Unis intensifient la pression sur Cuba",
-     "date": "Mon, 28 Dec 2026 08:56:38 GMT",
      "source": "RFI"
     }
    ]

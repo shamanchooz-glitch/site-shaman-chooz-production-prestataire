@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-31T18:38:59.765Z",
+ "updated": "2027-01-01T00:22:54.395Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2026-12-31T18:38:59.765Z",
+   "updated": "2027-01-01T00:22:54.395Z",
    "items": [
+    {
+     "title": "MMA: que réserve l'année 2027 pour les combattants français et africains à l'UFC ?",
+     "date": "Thu, 31 Dec 2026 20:00:39 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ces sportives et sportifs français les plus attendus en 2027",
      "date": "Thu, 31 Dec 2026 12:20:52 GMT",
@@ -39,18 +44,18 @@
      "title": "Boxing Day: l'immense bol d'air pour Manchester United, Arsenal se fait piéger à Crystal Palace",
      "date": "Sun, 27 Dec 2026 21:44:49 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "En garde ! Mondial Sports à la découverte de l’escrime",
-     "date": "Sun, 27 Dec 2026 09:00:02 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2026-12-31T18:38:59.765Z",
+   "updated": "2027-01-01T00:22:54.395Z",
    "items": [
+    {
+     "title": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+     "date": "Thu, 31 Dec 2026 21:25:01 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Mali: le président de la Jeunesse Tabital Pulaaku appréhendé à son tour par la sécurité d'État",
      "date": "Thu, 31 Dec 2026 12:35:50 GMT",
@@ -85,18 +90,18 @@
      "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
      "date": "Thu, 31 Dec 2026 03:39:07 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Gambie: des avocats contestant l'éligibilité du président de la Cour suprême menacent de boycotter les tribunaux",
-     "date": "Thu, 31 Dec 2026 11:02:42 GMT",
-     "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2026-12-31T18:38:59.765Z",
+   "updated": "2027-01-01T00:22:54.395Z",
    "items": [
+    {
+     "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+     "date": "Thu, 31 Dec 2026 23:35:20 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Fin de la Finul: quel avenir pour les «casques bleus» de l’ONU?",
      "date": "Thu, 31 Dec 2026 09:47:40 GMT",
@@ -130,11 +135,6 @@
     {
      "title": "À la Une: les États-Unis intensifient la pression sur Cuba",
      "date": "Mon, 28 Dec 2026 08:56:38 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Fêtes de fin d'année: les programmes télévisés incontournables dans le monde",
-     "date": "Sun, 27 Dec 2026 09:29:09 GMT",
      "source": "RFI"
     }
    ]

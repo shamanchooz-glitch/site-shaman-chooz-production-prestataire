@@ -1,10 +1,15 @@
 {
- "updated": "2027-01-01T08:07:56.357Z",
+ "updated": "2027-01-01T17:18:34.484Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2027-01-01T08:07:56.357Z",
+   "updated": "2027-01-01T17:18:34.484Z",
    "items": [
+    {
+     "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
+     "date": "Fri, 01 Jan 2027 15:00:15 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Quinze événements sportifs à ne pas manquer en 2027",
      "date": "Fri, 01 Jan 2027 07:10:10 GMT",
@@ -39,21 +44,31 @@
      "title": "Premier League: Manchester City freiné, Leeds au pied du podium",
      "date": "Tue, 29 Dec 2026 22:52:31 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "RDC: à Kinshasa, le break tente de se faire une place sur scène",
-     "date": "Mon, 28 Dec 2026 10:57:46 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2027-01-01T08:07:56.357Z",
+   "updated": "2027-01-01T17:18:34.484Z",
    "items": [
     {
-     "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
-     "date": "Fri, 01 Jan 2027 04:58:26 GMT",
+     "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
+     "date": "Fri, 01 Jan 2027 15:00:15 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
+     "date": "Fri, 01 Jan 2027 12:48:32 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Tunisie: la centrale syndicale veut mobiliser en 2027 face «à la gravité des défis pour les travailleurs»",
+     "date": "Fri, 01 Jan 2027 12:42:12 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
+     "date": "Fri, 01 Jan 2027 12:07:05 GMT",
      "source": "RFI"
     },
     {
@@ -62,41 +77,41 @@
      "source": "RFI"
     },
     {
-     "title": "RDC: «Ebola continue de se propager vers de nouvelles zones où les structures sanitaires sont peu préparées»",
-     "date": "Fri, 01 Jan 2027 06:01:06 GMT",
+     "title": "Guinée: pour 2027, un budget en forte hausse",
+     "date": "Fri, 01 Jan 2027 10:11:10 GMT",
      "source": "RFI"
     },
     {
-     "title": "Décès de l’historien Gérard Prunier, fin connaisseur de l'Afrique: «Il ne cachait pas son point de vue»",
-     "date": "Fri, 01 Jan 2027 06:16:43 GMT",
+     "title": "Cameroun: «La paix doit régner avant, pendant et après les élections», déclare Paul Biya pour 2027",
+     "date": "Fri, 01 Jan 2027 09:21:09 GMT",
      "source": "RFI"
     },
     {
-     "title": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
-     "date": "Thu, 31 Dec 2026 21:25:01 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
-     "date": "Thu, 31 Dec 2026 23:27:47 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
-     "date": "Fri, 01 Jan 2027 00:22:40 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: Ousmane Sonko met en cause le frère du président devant les enquêteurs de l'Ofnac",
-     "date": "Fri, 01 Jan 2027 03:22:05 GMT",
+     "title": "Madagascar: le chef de l’État promet de ne «pas flancher» contre la corruption et évoque la suite de la transition",
+     "date": "Fri, 01 Jan 2027 09:39:18 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2027-01-01T08:07:56.357Z",
+   "updated": "2027-01-01T17:18:34.484Z",
    "items": [
+    {
+     "title": "À la Une: la planète fête une nouvelle année pleine d’incertitudes",
+     "date": "Fri, 01 Jan 2027 09:04:19 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "[2] Émission spéciale: vos vœux pour l'année 2027",
+     "date": "Fri, 01 Jan 2027 08:40:55 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "[1] Émission spéciale: vos vœux pour l'année 2027",
+     "date": "Fri, 01 Jan 2027 08:10:55 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Ces rendez-vous immanquables qui vont marquer 2027",
      "date": "Fri, 01 Jan 2027 05:56:01 GMT",
@@ -120,21 +135,6 @@
     {
      "title": "À la Une: le régime cubain va-t-il tomber?",
      "date": "Wed, 30 Dec 2026 09:12:13 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Économie mondiale: «Ce serait une erreur d'attendre la fin du mandat de Trump en espérant retrouver le monde d'avant»",
-     "date": "Wed, 30 Dec 2026 08:32:49 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: Donald Trump seul contre tous",
-     "date": "Tue, 29 Dec 2026 09:56:39 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "ONU: les attaques contre les personnes LGBTQ+ menacent aussi la démocratie, alerte Volker Türk",
-     "date": "Mon, 28 Dec 2026 19:41:00 GMT",
      "source": "RFI"
     }
    ]

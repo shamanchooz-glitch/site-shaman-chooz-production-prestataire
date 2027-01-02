@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T23:30:02.331Z",
+ "updated": "2027-01-02T05:56:22.367Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2027-01-01T23:30:02.331Z",
+   "updated": "2027-01-02T05:56:22.367Z",
    "items": [
     {
      "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
@@ -49,53 +49,53 @@
   },
   "infos": {
    "source": "RFI",
-   "updated": "2027-01-01T23:30:02.331Z",
+   "updated": "2027-01-02T05:56:22.367Z",
    "items": [
+    {
+     "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+     "date": "Fri, 01 Jan 2027 22:19:14 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Guinée: le mouvement présidentiel largement majoritaire du premier Sénat de l'histoire du pays",
+     "date": "Sat, 02 Jan 2027 05:32:09 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "La Somalie s'inquiète des conséquences de l'interdiction américaine des transferts d'argent",
+     "date": "Sat, 02 Jan 2027 05:47:39 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
+     "date": "Sat, 02 Jan 2027 03:52:24 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
      "date": "Fri, 01 Jan 2027 19:02:22 GMT",
      "source": "RFI"
     },
     {
-     "title": "Arthur Sales, joueur du Mamelodi Sundowns, est mort deux semaines après un choc violent à l'entraînement",
-     "date": "Fri, 01 Jan 2027 17:30:39 GMT",
+     "title": "Niger: le président Tiani accorde un délai supplémentaire d'une semaine à la communauté Mahamid pour quitter le pays",
+     "date": "Sat, 02 Jan 2027 03:52:38 GMT",
      "source": "RFI"
     },
     {
-     "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
-     "date": "Fri, 01 Jan 2027 15:00:15 GMT",
+     "title": "Mali: Assimi Goïta annonce pour la seconde fois des concertations sur les partis politiques",
+     "date": "Sat, 02 Jan 2027 03:51:53 GMT",
      "source": "RFI"
     },
     {
-     "title": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
-     "date": "Fri, 01 Jan 2027 12:48:32 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Tunisie: la centrale syndicale veut mobiliser en 2027 face «à la gravité des défis pour les travailleurs»",
-     "date": "Fri, 01 Jan 2027 12:42:12 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
-     "date": "Fri, 01 Jan 2027 12:07:05 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "L'armée soudanaise détaille l'implication des Émirats arabes Unis et de l'Éthiopie dans le conflit",
-     "date": "Fri, 01 Jan 2027 05:45:18 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Guinée: pour 2027, un budget en forte hausse",
-     "date": "Fri, 01 Jan 2027 10:11:10 GMT",
+     "title": "Liberia: l'ancienne vice-présidente Jewel Howard-Taylor de retour en prison, accusée de trafic de drogue",
+     "date": "Fri, 01 Jan 2027 21:38:40 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2027-01-01T23:30:02.331Z",
+   "updated": "2027-01-02T05:56:22.367Z",
    "items": [
     {
      "title": "À la Une: la planète fête une nouvelle année pleine d’incertitudes",

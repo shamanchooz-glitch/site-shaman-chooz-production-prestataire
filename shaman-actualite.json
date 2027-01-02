@@ -1,10 +1,20 @@
 {
- "updated": "2027-01-02T05:56:22.367Z",
+ "updated": "2027-01-02T13:30:52.271Z",
  "cats": {
   "sport": {
    "source": "RFI",
-   "updated": "2027-01-02T05:56:22.367Z",
+   "updated": "2027-01-02T13:30:52.271Z",
    "items": [
+    {
+     "title": "Mort du footballeur Steve Stacey, premier professionnel d'origine noire américaine au Royaume-Uni",
+     "date": "Sat, 02 Jan 2027 10:15:49 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Dakar 2027: comment la géopolitique redessine encore la carte du rallye",
+     "date": "Sat, 02 Jan 2027 06:29:21 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
      "date": "Fri, 01 Jan 2027 15:00:15 GMT",
@@ -34,51 +44,31 @@
      "title": "Football: le gardien de Santos, Diogenes, décédé après un accident de bateau",
      "date": "Wed, 30 Dec 2026 11:00:04 GMT",
      "source": "RFI"
-    },
-    {
-     "title": "Rétrospective: une année de chutes et de rebonds pour la cycliste mauricienne Kim Le Court-Pienaar",
-     "date": "Wed, 30 Dec 2026 10:31:22 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Premier League: Manchester City freiné, Leeds au pied du podium",
-     "date": "Tue, 29 Dec 2026 22:52:31 GMT",
-     "source": "RFI"
     }
    ]
   },
   "infos": {
    "source": "RFI",
-   "updated": "2027-01-02T05:56:22.367Z",
+   "updated": "2027-01-02T13:30:52.271Z",
    "items": [
+    {
+     "title": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+     "date": "Sat, 02 Jan 2027 09:30:23 GMT",
+     "source": "RFI"
+    },
     {
      "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
      "date": "Fri, 01 Jan 2027 22:19:14 GMT",
      "source": "RFI"
     },
     {
-     "title": "Guinée: le mouvement présidentiel largement majoritaire du premier Sénat de l'histoire du pays",
-     "date": "Sat, 02 Jan 2027 05:32:09 GMT",
+     "title": "Dakar 2027: comment la géopolitique redessine encore la carte du rallye",
+     "date": "Sat, 02 Jan 2027 06:29:21 GMT",
      "source": "RFI"
     },
     {
-     "title": "La Somalie s'inquiète des conséquences de l'interdiction américaine des transferts d'argent",
-     "date": "Sat, 02 Jan 2027 05:47:39 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
-     "date": "Sat, 02 Jan 2027 03:52:24 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
-     "date": "Fri, 01 Jan 2027 19:02:22 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Niger: le président Tiani accorde un délai supplémentaire d'une semaine à la communauté Mahamid pour quitter le pays",
-     "date": "Sat, 02 Jan 2027 03:52:38 GMT",
+     "title": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
+     "date": "Sat, 02 Jan 2027 06:11:39 GMT",
      "source": "RFI"
     },
     {
@@ -87,16 +77,46 @@
      "source": "RFI"
     },
     {
-     "title": "Liberia: l'ancienne vice-présidente Jewel Howard-Taylor de retour en prison, accusée de trafic de drogue",
-     "date": "Fri, 01 Jan 2027 21:38:40 GMT",
+     "title": "Guinée: le mouvement présidentiel largement majoritaire du premier Sénat de l'histoire du pays",
+     "date": "Sat, 02 Jan 2027 05:32:09 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
+     "date": "Sat, 02 Jan 2027 03:52:24 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "L'UE appelle à renouer avec l'AES: «Il s'agit avant tout de ne pas abandonner le Sahel aux autres puissances»",
+     "date": "Sat, 02 Jan 2027 06:31:18 GMT",
      "source": "RFI"
     }
    ]
   },
   "geopolitique": {
    "source": "RFI",
-   "updated": "2027-01-02T05:56:22.367Z",
+   "updated": "2027-01-02T13:30:52.271Z",
    "items": [
+    {
+     "title": "À la Une: les États-Unis et Israël relancent la guerre contre l’Iran",
+     "date": "Sat, 02 Jan 2027 09:12:08 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
+     "date": "Sat, 02 Jan 2027 09:06:58 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Frappes israélo-américaines sur l'Iran: «Un vrai test pour la nouvelle secrétaire générale de l'ONU»",
+     "date": "Sat, 02 Jan 2027 08:05:51 GMT",
+     "source": "RFI"
+    },
+    {
+     "title": "Édition spéciale consacrée au prix du journalisme des Médias francophones publics [2/2]",
+     "date": "Sat, 02 Jan 2027 07:01:28 GMT",
+     "source": "RFI"
+    },
     {
      "title": "À la Une: la planète fête une nouvelle année pleine d’incertitudes",
      "date": "Fri, 01 Jan 2027 09:04:19 GMT",
@@ -115,26 +135,6 @@
     {
      "title": "Ces rendez-vous immanquables qui vont marquer 2027",
      "date": "Fri, 01 Jan 2027 05:56:01 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
-     "date": "Thu, 31 Dec 2026 23:35:20 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "Fin de la Finul: quel avenir pour les «casques bleus» de l’ONU?",
-     "date": "Thu, 31 Dec 2026 09:47:40 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: l’heure du bilan pour Emmanuel Macron",
-     "date": "Thu, 31 Dec 2026 08:16:21 GMT",
-     "source": "RFI"
-    },
-    {
-     "title": "À la Une: le régime cubain va-t-il tomber?",
-     "date": "Wed, 30 Dec 2026 09:12:13 GMT",
      "source": "RFI"
     }
    ]
